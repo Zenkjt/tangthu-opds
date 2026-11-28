@@ -52,7 +52,15 @@ function fileInfo(item) {
   return `${formatted} · ${mimeFor(item)} · Modified: ${item.modified || ""}`;
 }
 
-function renderFeed({ title, id, updated, folders, books, page, branchId, feedPath }) {
+function renderFeed({ title, id, updated, folders, books, page, branchId, feedPath, downloadBaseURL }) {
+  const sortByName = (a, b) => {
+    const left = String(a.name || "").toLowerCase();
+    const right = String(b.name || "").toLowerCase();
+    return left < right ? -1 : left > right ? 1 : 0;
+  };
+  folders.sort(sortByName);
+  books.sort(sortByName);
+
   const pages = Math.max(1, Math.ceil(books.length / PAGE_SIZE));
   const current = Math.min(Math.max(1, page), pages);
   const start = (current - 1) * PAGE_SIZE;
@@ -70,7 +78,7 @@ function renderFeed({ title, id, updated, folders, books, page, branchId, feedPa
   }
   for (const item of chunk) {
     const modified = item.modified || updated || new Date().toISOString();
-    const acquisition = `https://drive.usercontent.google.com/download?id=${encodeURIComponent(item.id)}&export=download&confirm=t`;
+    const acquisition = `${downloadBaseURL}/download/${encodeURIComponent(item.id)}`;
     xml += `<entry><title>${xmlEscape(item.name)}</title><id>${xmlEscape(`urn:tangthu:file:${item.id}`)}</id>` +
       `<updated>${xmlEscape(modified)}</updated><content type="text">${xmlEscape(fileInfo(item))}</content>` +
       `<link rel="http://opds-spec.org/acquisition" href="${xmlEscape(acquisition)}" length="${Number(item.size || 0)}" mtime="${xmlEscape(modified)}" type="${xmlEscape(mimeFor(item))}"/></entry>`;
@@ -86,20 +94,26 @@ async function serveOPDS(request, env, url) {
     "Access-Control-Allow-Origin": "*"
   };
 
+  const catalog = await readJSON(env.BUCKET, "opds/branches.json");
+  if (!catalog || !Array.isArray(catalog.branches)) {
+    return new Response("OPDS catalog is not published", { status: 503, headers });
+  }
+  if (!catalog.download_base_url) {
+    return new Response("OPDS download worker is not configured", { status: 503, headers });
+  }
+
   if (path === "/opds" || path === "/opds/index.xml") {
-    const catalog = await readJSON(env.BUCKET, "opds/branches.json");
-    if (!catalog || !Array.isArray(catalog.branches)) {
-      return new Response("OPDS catalog is not published", { status: 503, headers });
-    }
     const now = new Date().toISOString();
     let xml = feedStart("TÀNG THƯ", "urn:tangthu:catalog", now);
     const orderedBranches = catalog.branches.slice().sort((a, b) => {
       const aName = String(a.name || "").trim();
       const bName = String(b.name || "").trim();
-      const aVN = /^VN/i.test(aName);
-      const bVN = /^VN/i.test(bName);
+      const aVN = aName.startsWith("VN");
+      const bVN = bName.startsWith("VN");
       if (aVN !== bVN) return aVN ? -1 : 1;
-      return aName.localeCompare(bName, "vi", { sensitivity: "base" });
+      const left = aName.toLowerCase();
+      const right = bName.toLowerCase();
+      return left < right ? -1 : left > right ? 1 : 0;
     });
     for (const branch of orderedBranches) {
       const href = `${PUBLIC_BASE}/opds/branch/${safeSegment(branch.id)}/index.xml`;
@@ -137,7 +151,8 @@ async function serveOPDS(request, env, url) {
   const xml = renderFeed({
     title, id: `urn:tangthu:shelf:${branchId}:folder:${parentId}`,
     updated: index.updated_at, folders, books, page, branchId,
-    feedPath: `/opds/branch/${safeSegment(branchId)}/${safeSegment(leaf)}`
+    feedPath: `/opds/branch/${safeSegment(branchId)}/${safeSegment(leaf)}`,
+    downloadBaseURL: String(catalog.download_base_url).replace(/\/+$/, "")
   });
   return new Response(xml, { headers });
 }
@@ -202,7 +217,6 @@ async function cleanupSnapshotGenerations(request, env, json, path) {
       .map(object => object.key)
       .filter(key => typeof key === "string" && key.startsWith(generationsPrefix) && !key.startsWith(keepPrefix));
 
-    // R2 accepts up to 1,000 keys per bulk delete; list pages are capped at 1,000.
     if (oldKeys.length) {
       await env.BUCKET.delete(oldKeys);
       deleted += oldKeys.length;
