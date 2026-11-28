@@ -626,13 +626,14 @@ function driveCheckContinuation() {
           PRIORITY_EXECUTION_SLICE_MS, PRIORITY_EXECUTION_SLICE_MS, sliceStart);
       } else {
         result = scanPriorityShelf_(branch, entry, sliceStart, false,
-          PRIORITY_EXECUTION_SLICE_MS, PRIORITY_EXECUTION_SLICE_MS, sliceStart);
+          PRIORITY_EXECUTION_SLICE_MS, PRIORITY_EXECUTION_SLICE_MS, sliceStart,
+          false); // L3 publishes only one complete manifest after Full Scan.
       }
     } catch (err) {
       job.error_count = Number(job.error_count || 0) + 1;
       job.last_error = String(err);
       job.status = job.error_count >= 5 ? 'paused_error' : 'retry_wait';
-      var recoveredQueue = queuePublishedSnapshot_(state, id, entry, jobType !== 'refresh');
+      var recoveredQueue = jobType === 'refresh' ? queuePublishedSnapshot_(state, id, entry, false) : false;
       if (jobType === 'refresh') setRefreshStatus_(state, job.job_id, {status:job.status, error_count:job.error_count, last_error:job.last_error});
       savePriorityState_(state);
       if (recoveredQueue) priorityLog_('PARTIAL QUEUE RECOVERED AFTER CONTINUATION ERROR | branch=' + id);
@@ -652,7 +653,7 @@ function driveCheckContinuation() {
     var elapsed = Date.now() - sliceStart;
     job.shelf_used_ms = Number(job.shelf_used_ms || 0) + elapsed;
     if (!result.completed) {
-      var partialQueued = queuePublishedSnapshot_(state, id, entry, jobType !== 'refresh');
+      var partialQueued = jobType === 'refresh' ? queuePublishedSnapshot_(state, id, entry, false) : false;
       if (jobType === 'l3' && job.shelf_used_ms >= PRIORITY_SHELF_BUDGET_MS) {
         job.shelf_used_ms = 0;
         job.pause_reason = '15m_shelf_budget';
@@ -1154,7 +1155,8 @@ function hasPendingPriorityScan_(entry) {
   return !!(entry.scan_queue || entry.full_scan_queue || entry.scan_folder_id || entry.full_scan_folder_id || entry.scan_page_token || entry.full_scan_page_token);
 }
 
-function scanPriorityShelf_(branch, entry, shelfStartedAt, forceFull, shelfBudgetMs, globalBudgetMs, globalStartedAt) {
+function scanPriorityShelf_(branch, entry, shelfStartedAt, forceFull, shelfBudgetMs, globalBudgetMs, globalStartedAt, publishPartialManifest) {
+  if (publishPartialManifest !== false) publishPartialManifest = true;
   var apiKey = PropertiesService.getScriptProperties().getProperty('TANGTHU_GOOGLE_API_KEY');
   if (!apiKey) throw new Error('Apps Script chưa được cấu hình TANGTHU_GOOGLE_API_KEY.');
 
@@ -1164,7 +1166,7 @@ function scanPriorityShelf_(branch, entry, shelfStartedAt, forceFull, shelfBudge
       total_size: Number(entry.total_size_work || 0),
       max_modified_time: String(entry.max_modified_work || '')
     };
-    return scanPriorityFull_(branch, entry, shelfStartedAt, apiKey, resumedQuick, shelfBudgetMs, globalBudgetMs, globalStartedAt);
+    return scanPriorityFull_(branch, entry, shelfStartedAt, apiKey, resumedQuick, shelfBudgetMs, globalBudgetMs, globalStartedAt, publishPartialManifest);
   }
 
   // Initial baseline is a single resumable FULL scan. Do not spend a second
@@ -1175,7 +1177,7 @@ function scanPriorityShelf_(branch, entry, shelfStartedAt, forceFull, shelfBudge
       ' | snapshot=' + (entry.snapshot_available ? 'RESUME' : 'NEW'));
     return scanPriorityFull_(branch, entry, shelfStartedAt, apiKey,
       {item_count:0,total_size:0,max_modified_time:''},
-      shelfBudgetMs, globalBudgetMs, globalStartedAt);
+      shelfBudgetMs, globalBudgetMs, globalStartedAt, publishPartialManifest);
   }
 
   var quick = scanPriorityQuick_(branch, entry, shelfStartedAt, apiKey, shelfBudgetMs, globalBudgetMs, globalStartedAt);
@@ -1203,7 +1205,7 @@ function scanPriorityShelf_(branch, entry, shelfStartedAt, forceFull, shelfBudge
     ' | reason=' + (forceFull ? 'forced' : (entry.baseline_complete ? 'quick_changed' : 'baseline'))
   );
 
-  return scanPriorityFull_(branch, entry, shelfStartedAt, apiKey, quick, shelfBudgetMs, globalBudgetMs, globalStartedAt);
+  return scanPriorityFull_(branch, entry, shelfStartedAt, apiKey, quick, shelfBudgetMs, globalBudgetMs, globalStartedAt, publishPartialManifest);
 }
 
 function scanPriorityQuick_(branch, entry, shelfStartedAt, apiKey, shelfBudgetMs, globalBudgetMs, globalStartedAt) {
@@ -1615,7 +1617,11 @@ function queuePublishedSnapshot_(state, shelfId, entry, enqueue) {
 }
 
 
-function scanPriorityFull_(branch, entry, shelfStartedAt, apiKey, quick, shelfBudgetMs, globalBudgetMs, globalStartedAt) {
+function scanPriorityFull_(branch, entry, shelfStartedAt, apiKey, quick, shelfBudgetMs, globalBudgetMs, globalStartedAt, publishPartialManifest) {
+  if (publishPartialManifest !== false) publishPartialManifest = true;
+  if (!publishPartialManifest) {
+    priorityLog_('R2 PARTIAL MANIFEST DISABLED | branch=' + branch.id + ' | publish=full_only');
+  }
   /*
    * Full scan is resumable at Drive API page level.
    * Script Properties stores only queue/visited + current folder/page token
@@ -1652,8 +1658,8 @@ function scanPriorityFull_(branch, entry, shelfStartedAt, apiKey, quick, shelfBu
     entry.full_scan_page_token = '';
     entry.full_rows = null;
 
-    // Keep the currently published manifest active until the first page of
-    // this generation is committed and its partial manifest is published.
+    // Keep the currently published manifest active while this generation is scanned.
+    // L3 mode does not publish this generation until the Full Scan is complete.
     entry.snapshot_page_file_ids = [];
     entry.snapshot_previous_page_file_ids = [];
     entry.r2_snapshot_published_page_count = 0;
@@ -1668,7 +1674,7 @@ function scanPriorityFull_(branch, entry, shelfStartedAt, apiKey, quick, shelfBu
 
   // Recover a page PUT that succeeded before its manifest PUT failed.
   var partialPublished = false;
-  if (Number(entry.r2_snapshot_published_page_count || 0) < entry.r2_snapshot_page_keys.length) {
+  if (publishPartialManifest && Number(entry.r2_snapshot_published_page_count || 0) < entry.r2_snapshot_page_keys.length) {
     r2SnapshotPublishManifest_(branch, entry, false);
     entry.r2_snapshot_published_page_count = entry.r2_snapshot_page_keys.length;
     entry.snapshot_available = true;
@@ -1676,7 +1682,7 @@ function scanPriorityFull_(branch, entry, shelfStartedAt, apiKey, quick, shelfBu
     priorityLog_('R2 PARTIAL MANIFEST RECOVERED | branch=' + branch.id +
       ' | pages=' + entry.r2_snapshot_published_page_count);
   }
-  partialPublished = Number(entry.r2_snapshot_published_page_count || 0) >
+  partialPublished = publishPartialManifest && Number(entry.r2_snapshot_published_page_count || 0) >
     Number(entry.r2_snapshot_queued_page_count || 0);
 
   var queue = entry.full_scan_queue || [String(branch.root_folder_id)];
@@ -1783,8 +1789,8 @@ function scanPriorityFull_(branch, entry, shelfStartedAt, apiKey, quick, shelfBu
       currentFolderId = '';
     }
 
-    // Persist the advanced cursor before publishing the manifest. A failed
-    // manifest PUT is recovered on the next execution without duplicating pages.
+    // Persist the advanced cursor before any optional partial-manifest publication.
+    // In L3 mode, the manifest is deliberately withheld until Full Scan completes.
     entry.full_scan_queue = queue;
     entry.full_visited = visited;
     entry.full_digest_work = digestBytesToHex_(digest);
@@ -1793,7 +1799,7 @@ function scanPriorityFull_(branch, entry, shelfStartedAt, apiKey, quick, shelfBu
     entry.full_scan_page_token = currentPageToken;
     entry.full_rows = null;
 
-    if (pageWritten) {
+    if (pageWritten && publishPartialManifest) {
       r2SnapshotPublishManifest_(branch, entry, false);
       entry.r2_snapshot_published_page_count = entry.r2_snapshot_page_keys.length;
       entry.snapshot_available = true;
