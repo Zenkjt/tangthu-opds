@@ -544,19 +544,19 @@ function getRefreshStatus(body) {
   var jobId = String((body || {}).job_id || '').trim();
   var branchId = String((body || {}).branch_id || '').trim();
   if (!jobId) return {ok:false, error:'Thiếu job_id.'};
-  var lock = LockService.getScriptLock();
-  if (!lock.tryLock(5000)) return {ok:false, error:'Hệ thống đang cập nhật trạng thái; hãy thử lại.'};
+
   try {
     var config = readConfig_();
     var enabled = config.branches.filter(function(b) { return b.enabled; });
     var state = loadPriorityState_(enabled);
     var job = (state.refresh_status || {})[jobId] || null;
+
     if (!job || (branchId && String(job.branch_id || '') !== branchId)) {
       return {ok:true, found:false};
     }
     return {ok:true, found:true, job:JSON.parse(JSON.stringify(job))};
-  } finally {
-    lock.releaseLock();
+  } catch (err) {
+    return {ok:false, error:String(err)};
   }
 }
 
