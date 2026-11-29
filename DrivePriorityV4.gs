@@ -13,7 +13,8 @@ var PRIORITY_STATE_KEY = 'TANGTHU_DRIVE_PRIORITY_STATE_V2';
 var PARTIAL_BUILD_QUEUE_TOKEN_KEY = 'TANGTHU_BUILD_SYNC_TOKEN';
 var PRIORITY_LOCK_MS = 30000;
 var PRIORITY_EXECUTION_SLICE_MS = 50 * 1000;
-var PRIORITY_SHELF_BUDGET_MS = 15 * 60 * 1000;
+var PRIORITY_SHELF_BUDGET_MS = 15 * 60 * 1000; // L3 only; manual Refresh has no shelf-time cap.
+var REFRESH_COOLDOWN_MS = 60 * 1000;
 var PRIORITY_CONTINUATION_HANDLER = 'driveCheckContinuation';
 
 var PRIORITY_INTERVAL_MS = {
@@ -182,6 +183,7 @@ function driveCheckPriority() {
     // Load the complete state first: loadPriorityState_ prunes entries that
     // are not in its argument. L3 belongs to its own weekly scheduler.
     var state = loadPriorityState_(allEnabled);
+    retryPendingSnapshotCleanup_(allEnabled, state);
     var enabled = allEnabled.filter(function(b) {
       return Number(state.branches[String(b.id)].priority || 1) <= 2;
     });
@@ -284,7 +286,9 @@ function driveCheckPriority() {
         // A failed/ambiguous PUT is retried on the next run using the same R2 key.
         state.cursor = cursor;
         try {
+          var recoveredQueue = queuePublishedSnapshot_(state, id, e);
           savePriorityState_(state);
+          if (recoveredQueue) priorityLog_('PARTIAL QUEUE RECOVERED AFTER ERROR | branch=' + id);
           priorityLog_('ERROR CHECKPOINT SAVED | branch=' + id +
             ' | generation=' + String(e.r2_snapshot_generation_id || '-') +
             ' | pages=' + ((e.r2_snapshot_page_keys || []).length) +
@@ -300,12 +304,14 @@ function driveCheckPriority() {
       // The shelf budget is local to this shelf. Checkpoint and move the cursor;
       // do NOT return from the execution. This is the key V4 behavior.
       if (!result.completed) {
-        // The active R2 manifest still points to the last complete generation.
-        // A partial generation is private staging data and must not trigger a build.
-        priorityLog_('PARTIAL SNAPSHOT STAGED ' + String(branch.display_name || id) +
-          ' | active_snapshot_preserved=' + !!e.snapshot_available +
-          ' | staged_items=' + Number(e.snapshot_item_count || 0) +
-          ' | staged_pages=' + (e.r2_snapshot_page_keys || []).length);
+        var partialQueued = queuePublishedSnapshot_(state, id, e);
+        if (partialQueued && changed.indexOf(id) < 0) changed.push(id);
+        priorityLog_('PARTIAL SNAPSHOT ' + (partialQueued ? 'PUBLISHED + QUEUED' : 'UNCHANGED') +
+          ' ' + String(branch.display_name || id) +
+          ' | snapshot_available=' + !!e.snapshot_available +
+          ' | complete=' + !!e.snapshot_complete +
+          ' | items=' + Number(e.snapshot_item_count || 0) +
+          ' | pages=' + (e.r2_snapshot_page_keys || []).length);
         state.cursor = (cursor + 1) % enabled.length;
         savePriorityState_(state);
         priorityLog_(
@@ -322,6 +328,7 @@ function driveCheckPriority() {
       checked.push(id);
       processed++;
 
+      var snapshotPublicationQueued = queuePublishedSnapshot_(state, id, e);
       var wasChanged = !!result.confirmed_changed;
       var snapshotBootstrapped = !hadSnapshotBeforeScan && !!e.snapshot_available;
       e.fingerprint = result.fingerprint;
@@ -393,6 +400,11 @@ function driveCheckPriority() {
         );
       }
 
+      if (result.full_scan) applyLargeShelfPriority_(e, id, branch.display_name);
+
+      if ((wasChanged || snapshotBootstrapped) && !snapshotPublicationQueued) {
+        enqueuePartialBuildShelf_(state, id);
+      }
       state.cursor = (cursor + 1) % enabled.length;
       savePriorityState_(state);
       cursor = state.cursor;
@@ -406,7 +418,6 @@ function driveCheckPriority() {
     }
 
     state.cursor = cursor;
-    changed.forEach(function(id) { enqueuePartialBuildShelf_(state, id); });
     savePriorityState_(state);
     priorityLog_('PARTIAL BUILD QUEUE | pending=' + Object.keys(state.pending_partial_build).length +
       ' | added=' + changed.length + ' | ids=' + changed.join(','));
@@ -501,6 +512,55 @@ function driveCheckPriorityL3() {
   } finally { lock.releaseLock(); }
 }
 
+function pruneRefreshStatus_(state) {
+  var rows = state.refresh_status || {};
+  var keys = Object.keys(rows).sort(function(a, b) {
+    return String((rows[a] || {}).updated_at || (rows[a] || {}).created_at || '').localeCompare(
+      String((rows[b] || {}).updated_at || (rows[b] || {}).created_at || '')
+    );
+  });
+  var removable = keys.filter(function(id) {
+    var status = String((rows[id] || {}).status || '');
+    return ['queued', 'running', 'retry_wait', 'dispatch_pending'].indexOf(status) < 0;
+  });
+  while (keys.length > 100 && removable.length) {
+    var id = removable.shift();
+    delete rows[id];
+    keys = keys.filter(function(key) { return key !== id; });
+  }
+  state.refresh_status = rows;
+}
+
+function setRefreshStatus_(state, jobId, patch) {
+  if (!jobId) return;
+  if (!state.refresh_status || typeof state.refresh_status !== 'object') state.refresh_status = {};
+  var current = state.refresh_status[jobId] || {job_id:String(jobId)};
+  Object.keys(patch || {}).forEach(function(key) { current[key] = patch[key]; });
+  current.updated_at = new Date().toISOString();
+  state.refresh_status[jobId] = current;
+  pruneRefreshStatus_(state);
+}
+
+function getRefreshStatus(body) {
+  var jobId = String((body || {}).job_id || '').trim();
+  var branchId = String((body || {}).branch_id || '').trim();
+  if (!jobId) return {ok:false, error:'Thiếu job_id.'};
+
+  try {
+    var config = readConfig_();
+    var enabled = config.branches.filter(function(b) { return b.enabled; });
+    var state = loadPriorityState_(enabled);
+    var job = (state.refresh_status || {})[jobId] || null;
+
+    if (!job || (branchId && String(job.branch_id || '') !== branchId)) {
+      return {ok:true, found:false};
+    }
+    return {ok:true, found:true, job:JSON.parse(JSON.stringify(job))};
+  } catch (err) {
+    return {ok:false, error:String(err)};
+  }
+}
+
 function driveCheckContinuation() {
   var lock = LockService.getScriptLock();
   if (!lock.tryLock(PRIORITY_LOCK_MS)) {
@@ -512,18 +572,26 @@ function driveCheckContinuation() {
     var config = readConfig_();
     var enabled = config.branches.filter(function(b){ return b.enabled; });
     var state = loadPriorityState_(enabled);
+    retryPendingSnapshotCleanup_(enabled, state);
     var refreshQueue = Array.isArray(state.refresh_queue) ? state.refresh_queue : [];
     var l3Job = state.l3_job;
-    var jobType = refreshQueue.length ? 'refresh' : (l3Job && l3Job.status !== 'done' ? 'l3' : '');
+    var refreshIndex = refreshQueue.findIndex(function(item) {
+      return String((item || {}).status || '') !== 'paused_error';
+    });
+    // An active L3 cycle always continues before manual Refresh jobs.
+    // A paused L3 job must not block unrelated Refresh requests indefinitely.
+    var l3Runnable = !!(l3Job && ['queued', 'running', 'retry_wait'].indexOf(String(l3Job.status || '')) >= 0);
+    var jobType = l3Runnable ? 'l3' : (refreshIndex >= 0 ? 'refresh' : '');
     if (!jobType) {
       delete state.continuation_pending;
       savePriorityState_(state);
-      return {ok:true, idle:true};
+      removePriorityContinuationTriggers_();
+      return {ok:true, idle:true, paused_refresh_jobs:refreshQueue.length};
     }
 
     var id, branch, entry, job;
     if (jobType === 'refresh') {
-      job = refreshQueue[0]; id = String(job.branch_id);
+      job = refreshQueue[refreshIndex]; id = String(job.branch_id);
     } else {
       job = l3Job;
       if (!job.current_id) job.current_id = String(job.queue[job.index] || '');
@@ -533,11 +601,16 @@ function driveCheckContinuation() {
     entry = state.branches[id];
     if (!branch || !entry || !branch.enabled) {
       priorityLog_('CONTINUATION DROP | type=' + jobType + ' | branch=' + id + ' | reason=missing_or_disabled');
-      if (jobType === 'refresh') refreshQueue.shift();
-      else { job.index++; job.current_id=''; job.shelf_used_ms=0; }
+      if (jobType === 'refresh') {
+        refreshQueue.splice(refreshIndex, 1);
+        setRefreshStatus_(state, job.job_id, {branch_id:id, status:'failed', last_error:'Tủ không còn hoạt động.'});
+      } else { job.index++; job.current_id=''; job.shelf_used_ms=0; }
       state.refresh_queue = refreshQueue; savePriorityState_(state);
       schedulePriorityContinuation_();
       return {ok:true, dropped:true, branch_id:id};
+    }
+    if (jobType === 'refresh') {
+      setRefreshStatus_(state, job.job_id, {branch_id:id, status:'running', error_count:Number(job.error_count || 0)});
     }
 
     var sliceStart = Date.now();
@@ -553,14 +626,26 @@ function driveCheckContinuation() {
           PRIORITY_EXECUTION_SLICE_MS, PRIORITY_EXECUTION_SLICE_MS, sliceStart);
       } else {
         result = scanPriorityShelf_(branch, entry, sliceStart, false,
-          PRIORITY_EXECUTION_SLICE_MS, PRIORITY_EXECUTION_SLICE_MS, sliceStart);
+          PRIORITY_EXECUTION_SLICE_MS, PRIORITY_EXECUTION_SLICE_MS, sliceStart,
+          false); // L3 publishes only one complete manifest after Full Scan.
       }
     } catch (err) {
       job.error_count = Number(job.error_count || 0) + 1;
       job.last_error = String(err);
       job.status = job.error_count >= 5 ? 'paused_error' : 'retry_wait';
+      var recoveredQueue = jobType === 'refresh' ? queuePublishedSnapshot_(state, id, entry, false) : false;
+      if (jobType === 'refresh') setRefreshStatus_(state, job.job_id, {status:job.status, error_count:job.error_count, last_error:job.last_error});
       savePriorityState_(state);
-      if (job.error_count < 5) schedulePriorityContinuation_();
+      if (recoveredQueue) priorityLog_('PARTIAL QUEUE RECOVERED AFTER CONTINUATION ERROR | branch=' + id);
+      var otherRefreshRunnable = refreshQueue.some(function(item, index) {
+        return index !== refreshIndex && String((item || {}).status || '') !== 'paused_error';
+      });
+      var l3RunnableAfterError = !!(l3Job && ['queued', 'running', 'retry_wait'].indexOf(String(l3Job.status || '')) >= 0);
+      if (job.error_count < 5 || otherRefreshRunnable || l3RunnableAfterError) {
+        schedulePriorityContinuation_();
+      } else {
+        removePriorityContinuationTriggers_();
+      }
       priorityLog_('CONTINUATION ERROR | type=' + jobType + ' | branch=' + id + ' | retry=' + job.error_count + '/5 | ' + String(err));
       throw err;
     }
@@ -568,24 +653,32 @@ function driveCheckContinuation() {
     var elapsed = Date.now() - sliceStart;
     job.shelf_used_ms = Number(job.shelf_used_ms || 0) + elapsed;
     if (!result.completed) {
-      if (job.shelf_used_ms >= PRIORITY_SHELF_BUDGET_MS) {
+      var partialQueued = jobType === 'refresh' ? queuePublishedSnapshot_(state, id, entry, false) : false;
+      if (jobType === 'l3' && job.shelf_used_ms >= PRIORITY_SHELF_BUDGET_MS) {
         job.shelf_used_ms = 0;
         job.pause_reason = '15m_shelf_budget';
         priorityLog_('SHELF YIELD 15M | type=' + jobType + ' | branch=' + id + ' | checkpoint saved');
       }
-      if (jobType === 'refresh') state.refresh_queue = refreshQueue;
-      else { job.status='running'; job.current_id=id; }
+      if (jobType === 'refresh') {
+        state.refresh_queue = refreshQueue;
+        setRefreshStatus_(state, job.job_id, {status:'running', error_count:Number(job.error_count || 0)});
+      } else { job.status='running'; job.current_id=id; }
       savePriorityState_(state);
       schedulePriorityContinuation_();
       return {ok:true, queued:true, type:jobType, branch_id:id, shelf_elapsed_ms:job.shelf_used_ms};
     }
 
+    var snapshotPublicationQueued = queuePublishedSnapshot_(state, id, entry, jobType !== 'refresh');
     priorityFinalizeShelf_(entry, result, hadSnapshot, jobType, id);
-    var shelfNeedsPartialBuild = !!result.confirmed_changed || !hadSnapshot;
-    if (shelfNeedsPartialBuild) enqueuePartialBuildShelf_(state, id);
+    var shelfNeedsPartialBuild = !!result.confirmed_changed || !hadSnapshot || snapshotPublicationQueued;
+    if (jobType !== 'refresh' && shelfNeedsPartialBuild && !snapshotPublicationQueued) enqueuePartialBuildShelf_(state, id);
     if (jobType === 'refresh') {
-      refreshQueue.shift(); state.refresh_queue = refreshQueue;
-      priorityLog_('REFRESH COMPLETE | branch=' + id + ' | changed=' + !!result.confirmed_changed + ' | partial_build_queued=' + shelfNeedsPartialBuild);
+      refreshQueue.splice(refreshIndex, 1); state.refresh_queue = refreshQueue;
+      setRefreshStatus_(state, job.job_id, {
+        branch_id:id, status:shelfNeedsPartialBuild ? 'dispatch_pending' : 'completed',
+        changed:!!shelfNeedsPartialBuild, build_dispatched:false, error_count:0, last_error:''
+      });
+      priorityLog_('REFRESH COMPLETE | branch=' + id + ' | changed=' + !!result.confirmed_changed + ' | isolated_build=' + shelfNeedsPartialBuild);
     } else {
       job.checked.push(id);
       if (shelfNeedsPartialBuild) {
@@ -596,7 +689,23 @@ function driveCheckContinuation() {
       priorityLog_('L3 SHELF COMPLETE | branch=' + id + ' | changed=' + !!result.confirmed_changed + ' | next=' + job.index + '/' + job.queue.length);
     }
     savePriorityState_(state);
-    if (refreshQueue.length || (l3Job && l3Job.status !== 'done')) schedulePriorityContinuation_();
+    if (jobType === 'refresh' && shelfNeedsPartialBuild) {
+      try {
+        dispatchPartialBuildWorkflow_({branch_id:id, shelf_id:id});
+        setRefreshStatus_(state, job.job_id, {status:'completed', changed:true, build_dispatched:true, last_error:''});
+        priorityLog_('REFRESH SINGLE BUILD DISPATCHED | branch=' + id + ' | job=' + String(job.job_id || '-'));
+      } catch (dispatchError) {
+        enqueuePartialBuildShelf_(state, id);
+        setRefreshStatus_(state, job.job_id, {status:'dispatch_error', changed:true, build_dispatched:false, last_error:String(dispatchError)});
+        priorityLog_('REFRESH DISPATCH FAILED; FALLBACK QUEUED | branch=' + id + ' | ' + String(dispatchError));
+      }
+      savePriorityState_(state);
+    }
+    var hasRunnableRefresh = refreshQueue.some(function(item) {
+      return String((item || {}).status || '') !== 'paused_error';
+    });
+    var l3RunnableAfterJob = !!(l3Job && ['queued', 'running', 'retry_wait'].indexOf(String(l3Job.status || '')) >= 0);
+    if (hasRunnableRefresh || l3RunnableAfterJob) schedulePriorityContinuation_();
     else removePriorityContinuationTriggers_();
     return {ok:true, completed:true, type:jobType, branch_id:id};
   } finally { lock.releaseLock(); }
@@ -630,6 +739,22 @@ function priorityFinalizeShelf_(entry, result, hadSnapshot, jobType, id) {
       if (Number(entry.priority || 1) === 2 && entry.no_change_streak >= 10) entry.priority = 3;
     }
   }
+  if (result.full_scan) applyLargeShelfPriority_(entry, id, '');
+}
+
+// Classify a large shelf once, after a successful Full Scan. The marker keeps
+// the size rule from undoing the existing L3 -> L2 activity promotion later.
+function applyLargeShelfPriority_(entry, id, shelfName) {
+  var itemCount = Number(entry.item_count || 0);
+  if (itemCount <= 1000 || entry.large_shelf_auto_l3) return false;
+
+  var oldPriority = Number(entry.priority || 1);
+  entry.large_shelf_auto_l3 = true;
+  entry.priority = 3;
+  entry.locked = false;
+  priorityLog_('LARGE SHELF AUTO-DEMOTED | shelf=' + String(shelfName || id) +
+    ' | items=' + itemCount + ' | L' + oldPriority + ' -> L3');
+  return true;
 }
 
 function schedulePriorityContinuation_() {
@@ -646,37 +771,90 @@ function removePriorityContinuationTriggers_() {
   });
 }
 
+// Manual Refresh must not trust an old continuation trigger: it may be disabled.
+// Replace it with a fresh one-shot trigger so the newly queued job can start.
+function scheduleRefreshContinuation_() {
+  var triggers = ScriptApp.getProjectTriggers();
+  for (var i = 0; i < triggers.length; i++) {
+    if (triggers[i].getHandlerFunction() === PRIORITY_CONTINUATION_HANDLER) {
+      ScriptApp.deleteTrigger(triggers[i]);
+    }
+  }
+  ScriptApp.newTrigger(PRIORITY_CONTINUATION_HANDLER)
+    .timeBased().after(60 * 1000).create();
+  priorityLog_('REFRESH CONTINUATION REARMED | delay=60s');
+}
+
 function reloadShelf(e) {
   var body = e && e.action ? e : {};
   var id = String(body.branch_id || body.shelf_id || '').trim();
   if (!id) return {ok:false, error:'Thiếu branch_id.'};
   var lock = LockService.getScriptLock();
-  if (!lock.tryLock(PRIORITY_LOCK_MS)) return {ok:false, queued:true, error:'Hệ thống đang xử lý tác vụ khác; hãy thử lại.'};
+  if (!lock.tryLock(PRIORITY_LOCK_MS)) return {ok:false, busy:true, queued:false, error:'Hệ thống đang xử lý tác vụ khác; Refresh chưa được xếp hàng. Hãy thử lại sau.'};
   try {
     var config = readConfig_();
     var branch = findBranchById_(config, id);
     if (!branch || !branch.enabled) return {ok:false, error:'Không tìm thấy tủ sách đang hoạt động.'};
     var enabled = config.branches.filter(function(b){return b.enabled;});
     var state = loadPriorityState_(enabled);
+    var entry = state.branches[id];
+
+    // Manual Refresh is not available for L3 shelves.
+    if (Number(entry && entry.priority || 1) === 3) {
+      priorityLog_('REFRESH REJECTED | L3 shelf=' + id);
+      return {ok:false, rejected:true, branch_id:id, error:'Refresh không áp dụng cho tủ L3.'};
+    }
+
+    // Reject immediately while any L3 cycle is queued or running.
+    var l3Job = state.l3_job;
+    var l3Active = !!(l3Job && ['queued', 'running', 'retry_wait'].indexOf(String(l3Job.status || '')) >= 0);
+    if (l3Active) {
+      priorityLog_('REFRESH REJECTED | L3 cycle active | shelf=' + id);
+      return {ok:false, busy:true, rejected:true, branch_id:id, error:'Chu kỳ L3 đang chạy. Refresh bị từ chối; hãy thử lại sau khi L3 kết thúc.'};
+    }
+
     var queue = Array.isArray(state.refresh_queue) ? state.refresh_queue : [];
     var existingJob = queue.filter(function(j){return String(j.branch_id) === id;})[0];
     if (existingJob) {
+      if (!existingJob.job_id) existingJob.job_id = Utilities.getUuid();
       existingJob.error_count = 0; existingJob.status = 'queued';
-      savePriorityState_(state); schedulePriorityContinuation_();
-      return {ok:true, queued:true, duplicate:true, branch_id:id, display_name:branch.display_name};
+      var existingStatus = (state.refresh_status || {})[existingJob.job_id];
+      setRefreshStatus_(state, existingJob.job_id, {
+        branch_id:id, status:'queued', changed:false, build_dispatched:false,
+        created_at:existingStatus && existingStatus.created_at || existingJob.created_at || new Date().toISOString(),
+        error_count:0, last_error:''
+      });
+      savePriorityState_(state); scheduleRefreshContinuation_();
+      return {ok:true, queued:true, duplicate:true, job_id:existingJob.job_id, branch_id:id, display_name:branch.display_name};
     }
-    // Do not run Refresh concurrently with an L3 job already holding this shelf.
-    if (state.l3_job && state.l3_job.status !== 'done' &&
-        (state.l3_job.queue || []).slice(Number(state.l3_job.index || 0)).indexOf(id) >= 0) {
-      return {ok:false, busy:true, branch_id:id, message:'Tủ đang thuộc chu kỳ L3 hiện hành; hãy Refresh sau khi chu kỳ này kết thúc.'};
+
+    // Global cooldown prevents rapid consecutive manual Refresh requests.
+    var now = Date.now();
+    var initialBaseline = !entry || !entry.snapshot_available;
+    var lastRefreshAt = Number(state.refresh_last_requested_at || 0);
+    var cooldownRemaining = REFRESH_COOLDOWN_MS - (now - lastRefreshAt);
+    if (!initialBaseline && lastRefreshAt && cooldownRemaining > 0) {
+      var waitSeconds = Math.ceil(cooldownRemaining / 1000);
+      priorityLog_('REFRESH REJECTED | cooldown=' + waitSeconds + 's | shelf=' + id);
+      return {ok:false, cooldown:true, branch_id:id,
+        error:'Refresh vừa được yêu cầu gần đây. Vui lòng đợi ' + waitSeconds + ' giây rồi thử lại.'};
     }
-    queue.push({branch_id:id, status:'queued', shelf_used_ms:0, created_at:new Date().toISOString()});
+
+    var jobId = Utilities.getUuid();
+    var createdAt = new Date(now).toISOString();
+    queue.push({job_id:jobId, branch_id:id, status:'queued', shelf_used_ms:0, error_count:0, created_at:createdAt});
     state.refresh_queue = queue;
+    // A first-time baseline is not a manual Refresh and must not reset the global cooldown.
+    if (!initialBaseline) state.refresh_last_requested_at = now;
+    setRefreshStatus_(state, jobId, {
+      branch_id:id, status:'queued', changed:false, build_dispatched:false,
+      created_at:createdAt, error_count:0, last_error:''
+    });
     savePriorityState_(state);
-    schedulePriorityContinuation_();
-    priorityLog_('REFRESH QUEUED | branch=' + id + ' | name=' + String(branch.display_name || id));
-    return {ok:true, queued:true, branch_id:id, display_name:branch.display_name,
-      message:'Đã đưa Refresh vào hàng đợi. Quét full sẽ tự tiếp tục theo checkpoint, tối đa 15 phút xử lý mỗi đợt.'};
+    scheduleRefreshContinuation_();
+    priorityLog_('REFRESH QUEUED | branch=' + id + ' | job=' + jobId + ' | name=' + String(branch.display_name || id));
+    return {ok:true, queued:true, job_id:jobId, branch_id:id, display_name:branch.display_name,
+      message:'Đã đưa Refresh vào hàng đợi. Full Scan sẽ tự tiếp tục theo checkpoint; mỗi lát chạy tối đa 50 giây, không giới hạn tổng thời gian quét.'};
   } finally { lock.releaseLock(); }
 }
 
@@ -781,6 +959,7 @@ function loadPriorityState_(enabled) {
   if (!state.pending_partial_build || typeof state.pending_partial_build !== 'object') state.pending_partial_build = {};
   if (state.cursor == null) state.cursor = 0;
   if (!Array.isArray(state.refresh_queue)) state.refresh_queue = [];
+  if (!state.refresh_status || typeof state.refresh_status !== 'object') state.refresh_status = {};
 
   var valid = {};
   enabled.forEach(function(b){
@@ -978,7 +1157,8 @@ function hasPendingPriorityScan_(entry) {
   return !!(entry.scan_queue || entry.full_scan_queue || entry.scan_folder_id || entry.full_scan_folder_id || entry.scan_page_token || entry.full_scan_page_token);
 }
 
-function scanPriorityShelf_(branch, entry, shelfStartedAt, forceFull, shelfBudgetMs, globalBudgetMs, globalStartedAt) {
+function scanPriorityShelf_(branch, entry, shelfStartedAt, forceFull, shelfBudgetMs, globalBudgetMs, globalStartedAt, publishPartialManifest) {
+  if (publishPartialManifest !== false) publishPartialManifest = true;
   var apiKey = PropertiesService.getScriptProperties().getProperty('TANGTHU_GOOGLE_API_KEY');
   if (!apiKey) throw new Error('Apps Script chưa được cấu hình TANGTHU_GOOGLE_API_KEY.');
 
@@ -988,7 +1168,7 @@ function scanPriorityShelf_(branch, entry, shelfStartedAt, forceFull, shelfBudge
       total_size: Number(entry.total_size_work || 0),
       max_modified_time: String(entry.max_modified_work || '')
     };
-    return scanPriorityFull_(branch, entry, shelfStartedAt, apiKey, resumedQuick, shelfBudgetMs, globalBudgetMs, globalStartedAt);
+    return scanPriorityFull_(branch, entry, shelfStartedAt, apiKey, resumedQuick, shelfBudgetMs, globalBudgetMs, globalStartedAt, publishPartialManifest);
   }
 
   // Initial baseline is a single resumable FULL scan. Do not spend a second
@@ -999,7 +1179,7 @@ function scanPriorityShelf_(branch, entry, shelfStartedAt, forceFull, shelfBudge
       ' | snapshot=' + (entry.snapshot_available ? 'RESUME' : 'NEW'));
     return scanPriorityFull_(branch, entry, shelfStartedAt, apiKey,
       {item_count:0,total_size:0,max_modified_time:''},
-      shelfBudgetMs, globalBudgetMs, globalStartedAt);
+      shelfBudgetMs, globalBudgetMs, globalStartedAt, publishPartialManifest);
   }
 
   var quick = scanPriorityQuick_(branch, entry, shelfStartedAt, apiKey, shelfBudgetMs, globalBudgetMs, globalStartedAt);
@@ -1027,7 +1207,7 @@ function scanPriorityShelf_(branch, entry, shelfStartedAt, forceFull, shelfBudge
     ' | reason=' + (forceFull ? 'forced' : (entry.baseline_complete ? 'quick_changed' : 'baseline'))
   );
 
-  return scanPriorityFull_(branch, entry, shelfStartedAt, apiKey, quick, shelfBudgetMs, globalBudgetMs, globalStartedAt);
+  return scanPriorityFull_(branch, entry, shelfStartedAt, apiKey, quick, shelfBudgetMs, globalBudgetMs, globalStartedAt, publishPartialManifest);
 }
 
 function scanPriorityQuick_(branch, entry, shelfStartedAt, apiKey, shelfBudgetMs, globalBudgetMs, globalStartedAt) {
@@ -1314,7 +1494,76 @@ function r2SnapshotPublishManifest_(branch, entry, complete) {
   priorityLog_('R2 SNAPSHOT PUBLISHED | branch=' + branch.id +
     ' | generation=' + generation + ' | pages=' + manifest.page_count +
     ' | items=' + manifest.item_count);
+
+  // Rotate old generations only after the complete manifest is safely published.
+  // A failed cleanup is persisted and retried by a later priority/continuation run.
+  if (complete === true) {
+    entry.r2_snapshot_cleanup_pending_generation = generation;
+    if (r2SnapshotCleanupOldGenerations_(branch, generation)) {
+      delete entry.r2_snapshot_cleanup_pending_generation;
+    }
+  }
   return true;
+}
+
+function r2SnapshotCleanupOldGenerations_(branch, generation) {
+  var props = PropertiesService.getScriptProperties();
+  var baseUrl = String(props.getProperty('TANGTHU_R2_API_URL') || '').replace(/\/+$/, '');
+  var token = String(props.getProperty('TANGTHU_R2_API_TOKEN') || '');
+  var branchId = String(branch.id || '');
+  generation = String(generation || '');
+  if (!baseUrl || !token || !branchId || !generation) {
+    priorityLog_('R2 CLEANUP DEFERRED | missing API config or identifiers | branch=' + branchId);
+    return false;
+  }
+
+  var url = baseUrl + '/v1/snapshots/' + encodeURIComponent(branchId) + '/cleanup';
+  var payload = JSON.stringify({generation_id: generation});
+  var delays = [1000, 2000, 4000];
+  for (var attempt = 1; attempt <= 4; attempt++) {
+    try {
+      var response = UrlFetchApp.fetch(url, {
+        method: 'post',
+        contentType: 'application/json',
+        payload: payload,
+        headers: {Authorization: 'Bearer ' + token},
+        muteHttpExceptions: true
+      });
+      var status = response.getResponseCode();
+      var body = response.getContentText().slice(0, 1000);
+      if (status >= 200 && status < 300) {
+        priorityLog_('R2 CLEANUP OK | branch=' + branchId +
+          ' | generation=' + generation + ' | response=' + body);
+        return true;
+      }
+      var retryable = status === 408 || status === 429 || status >= 500;
+      priorityLog_('R2 CLEANUP HTTP ERROR | attempt=' + attempt + '/4' +
+        ' | HTTP=' + status + ' | retry=' + retryable +
+        ' | branch=' + branchId + ' | body=' + body);
+      if (!retryable || attempt === 4) return false;
+    } catch (err) {
+      priorityLog_('R2 CLEANUP TRANSPORT ERROR | attempt=' + attempt + '/4' +
+        ' | branch=' + branchId + ' | error=' + String(err).slice(0, 300));
+      if (attempt === 4) return false;
+    }
+    Utilities.sleep(delays[attempt - 1]);
+  }
+  return false;
+}
+
+function retryPendingSnapshotCleanup_(branches, state) {
+  var changed = false;
+  (branches || []).forEach(function(branch) {
+    var id = String(branch.id || '');
+    var entry = state.branches && state.branches[id];
+    var generation = String(entry && entry.r2_snapshot_cleanup_pending_generation || '');
+    if (!generation) return;
+    if (r2SnapshotCleanupOldGenerations_(branch, generation)) {
+      delete entry.r2_snapshot_cleanup_pending_generation;
+      changed = true;
+    }
+  });
+  if (changed) savePriorityState_(state);
 }
 
 function snapshotPersistPage_(branch, entry, folderId, files) {
@@ -1337,14 +1586,44 @@ function snapshotPersistPage_(branch, entry, folderId, files) {
       web_content_link: String(file.webContentLink || '')
     };
   });
-  if (!items.length) return;
+  if (!items.length) return false;
 
   r2SnapshotWritePage_(branch, entry, items);
   entry.snapshot_page_index = Number(entry.snapshot_page_index || 0) + 1;
   entry.snapshot_item_count = Number(entry.snapshot_item_count || 0) + items.length;
+  return true;
 }
 
-function scanPriorityFull_(branch, entry, shelfStartedAt, apiKey, quick, shelfBudgetMs, globalBudgetMs, globalStartedAt) {
+function queuePublishedSnapshot_(state, shelfId, entry, enqueue) {
+  var published = Number(entry.r2_snapshot_published_page_count || 0);
+  var queued = Number(entry.r2_snapshot_queued_page_count || 0);
+  var finalized = !!entry.r2_snapshot_finalized_pending_queue;
+  if (published <= queued && !finalized) return false;
+
+  if (enqueue === false) {
+    // Manual Refresh has its own single-shelf workflow; consume this queue marker
+    // without adding the shelf to the shared queue.
+    entry.r2_snapshot_queued_page_count = published;
+    entry.r2_snapshot_finalized_pending_queue = false;
+    priorityLog_('PARTIAL SNAPSHOT QUEUE SUPPRESSED FOR SINGLE BUILD | branch=' + shelfId +
+      ' | published_pages=' + published + ' | finalized=' + finalized);
+    return false;
+  }
+
+  enqueuePartialBuildShelf_(state, shelfId);
+  entry.r2_snapshot_queued_page_count = published;
+  entry.r2_snapshot_finalized_pending_queue = false;
+  priorityLog_('PARTIAL SNAPSHOT QUEUED | branch=' + shelfId +
+    ' | published_pages=' + published + ' | finalized=' + finalized);
+  return true;
+}
+
+
+function scanPriorityFull_(branch, entry, shelfStartedAt, apiKey, quick, shelfBudgetMs, globalBudgetMs, globalStartedAt, publishPartialManifest) {
+  if (publishPartialManifest !== false) publishPartialManifest = true;
+  if (!publishPartialManifest) {
+    priorityLog_('R2 PARTIAL MANIFEST DISABLED | branch=' + branch.id + ' | publish=full_only');
+  }
   /*
    * Full scan is resumable at Drive API page level.
    * Script Properties stores only queue/visited + current folder/page token
@@ -1381,16 +1660,33 @@ function scanPriorityFull_(branch, entry, shelfStartedAt, apiKey, quick, shelfBu
     entry.full_scan_page_token = '';
     entry.full_rows = null;
 
-    // Do not retain legacy Drive snapshot pointers in the active snapshot state.
+    // Keep the currently published manifest active while this generation is scanned.
+    // L3 mode does not publish this generation until the Full Scan is complete.
     entry.snapshot_page_file_ids = [];
     entry.snapshot_previous_page_file_ids = [];
-    entry.snapshot_available = false;
-    entry.snapshot_complete = false;
+    entry.r2_snapshot_published_page_count = 0;
+    entry.r2_snapshot_queued_page_count = 0;
+    entry.r2_snapshot_finalized_pending_queue = false;
 
     priorityLog_('R2 FRESH SCAN START | branch=' + branch.id +
       ' | generation=' + entry.r2_snapshot_generation_id + ' | old scan checkpoint discarded');
   }
   if (!Array.isArray(entry.r2_snapshot_page_keys)) entry.r2_snapshot_page_keys = [];
+  if (!isFinite(Number(entry.r2_snapshot_published_page_count))) entry.r2_snapshot_published_page_count = 0;
+
+  // Recover a page PUT that succeeded before its manifest PUT failed.
+  var partialPublished = false;
+  if (publishPartialManifest && Number(entry.r2_snapshot_published_page_count || 0) < entry.r2_snapshot_page_keys.length) {
+    r2SnapshotPublishManifest_(branch, entry, false);
+    entry.r2_snapshot_published_page_count = entry.r2_snapshot_page_keys.length;
+    entry.snapshot_available = true;
+    entry.snapshot_complete = false;
+    priorityLog_('R2 PARTIAL MANIFEST RECOVERED | branch=' + branch.id +
+      ' | pages=' + entry.r2_snapshot_published_page_count);
+  }
+  partialPublished = publishPartialManifest && Number(entry.r2_snapshot_published_page_count || 0) >
+    Number(entry.r2_snapshot_queued_page_count || 0);
+
   var queue = entry.full_scan_queue || [String(branch.root_folder_id)];
   var visited = entry.full_visited || {};
   var digest = hexToDigestBytes_(entry.full_digest_work || '');
@@ -1431,9 +1727,8 @@ function scanPriorityFull_(branch, entry, shelfStartedAt, apiKey, quick, shelfBu
       entry.full_scan_folder_id = currentFolderId;
       entry.full_scan_page_token = currentPageToken;
       entry.full_rows = null;
-      // Keep the current manifest untouched while the new generation is staged.
-      // Only the completed generation may replace the active manifest.
-      entry.snapshot_complete = false;
+      // The active manifest remains the previous complete snapshot until a
+      // new page has been committed and published below.
       priorityLog_('CHECKPOINT-FULL ' + String(branch.display_name || branch.id) +
         ' | rows=' + rowCount + ' | queue=' + queue.length +
         ' | folder=' + (currentFolderId || '-') +
@@ -1469,7 +1764,7 @@ function scanPriorityFull_(branch, entry, shelfStartedAt, apiKey, quick, shelfBu
     entry.full_scan_page_token = currentPageToken;
     entry.full_rows = null;
 
-    snapshotPersistPage_(branch, entry, currentFolderId, result.files || []);
+    var pageWritten = snapshotPersistPage_(branch, entry, currentFolderId, result.files || []);
 
     (result.files || []).forEach(function(file) {
       var row = {
@@ -1495,17 +1790,43 @@ function scanPriorityFull_(branch, entry, shelfStartedAt, apiKey, quick, shelfBu
       visited[currentFolderId] = true;
       currentFolderId = '';
     }
+
+    // Persist the advanced cursor before any optional partial-manifest publication.
+    // In L3 mode, the manifest is deliberately withheld until Full Scan completes.
+    entry.full_scan_queue = queue;
+    entry.full_visited = visited;
+    entry.full_digest_work = digestBytesToHex_(digest);
+    entry.full_count_work = rowCount;
+    entry.full_scan_folder_id = currentFolderId;
+    entry.full_scan_page_token = currentPageToken;
+    entry.full_rows = null;
+
+    if (pageWritten && publishPartialManifest) {
+      r2SnapshotPublishManifest_(branch, entry, false);
+      entry.r2_snapshot_published_page_count = entry.r2_snapshot_page_keys.length;
+      entry.snapshot_available = true;
+      entry.snapshot_complete = false;
+      partialPublished = true;
+      priorityLog_('R2 PARTIAL SNAPSHOT PUBLISHED | branch=' + branch.id +
+        ' | pages=' + entry.r2_snapshot_published_page_count +
+        ' | items=' + entry.snapshot_item_count);
+    }
   }
 
   var fingerprint = String(rowCount) + ':' + digestBytesToHex_(digest);
   var confirmedChanged = !!entry.fingerprint && fingerprint !== entry.fingerprint;
 
-  // R2 is the only snapshot destination. Publish only after the full scan ends.
+  // Publish the final state. A final queue version protects complete=true
+  // from an in-flight build that consumed an older partial manifest.
+  var partialGenerationFinalized = entry.r2_snapshot_page_keys.length > 0;
   r2SnapshotPublishManifest_(branch, entry, true);
   entry.snapshot_available = true;
   entry.snapshot_complete = true;
+  if (partialGenerationFinalized) entry.r2_snapshot_finalized_pending_queue = true;
   entry.r2_snapshot_generation_id = '';
   entry.r2_snapshot_page_keys = [];
+  entry.r2_snapshot_published_page_count = 0;
+  entry.r2_snapshot_queued_page_count = 0;
   entry.snapshot_previous_page_file_ids = [];
   priorityLog_('R2 SNAPSHOT ACTIVE | branch=' + branch.id + ' | snapshot stored only in R2');
 
@@ -1525,11 +1846,13 @@ function scanPriorityFull_(branch, entry, shelfStartedAt, apiKey, quick, shelfBu
 
   return {
     completed:true,
+    full_scan:true,
     confirmed_changed:confirmedChanged,
+    partial_published:partialPublished,
+    partial_generation_finalized:partialGenerationFinalized,
     fingerprint:fingerprint,
     item_count:rowCount,
     total_size:quick.total_size,
     max_modified_time:quick.max_modified_time
   };
 }
-
