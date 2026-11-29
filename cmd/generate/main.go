@@ -187,8 +187,14 @@ func loadShelfSnapshot(ctx context.Context, client *r2SnapshotClient, bc BranchC
 
 	var manifest SnapshotManifest
 	if err := client.getJSON(ctx, manifestKey, &manifest); err != nil {
-		// A newly registered shelf is part of the catalog immediately, even
-		// before its first scan has published a manifest. Render it as empty.
+		// A newly registered shelf has no manifest until its first Drive scan.
+		// Treat only that missing object (HTTP 404) as an empty initial shelf;
+		// authentication, network, and other R2 errors must still fail the build.
+		missingManifest := `GET R2 object "snapshots/` + bc.ID + `/manifest.json": HTTP 404:`
+		if strings.Contains(err.Error(), missingManifest) {
+			log.Printf("SNAPSHOT R2 shelf=%s manifest not found; publishing empty shelf", bc.ID)
+			return []FileEntry{}, bc.DisplayName, nil
+		}
 		return nil, "", fmt.Errorf("read R2 manifest for shelf %s: %w", bc.ID, err)
 	}
 	log.Printf("SNAPSHOT R2 shelf=%s manifest loaded: version=%d storage=%s branch=%s generation=%s pages=%d items=%d complete=%t",
