@@ -47,6 +47,7 @@ new_fn = r"""
     var setMessage=function(s){$('shelfMsg').textContent=s};
     var setFolder=function(s){$('folderInfo').textContent=s};
 
+
     var updateAction=function(){
       var name=$('shelfName').value.trim();
       var isDelete=!!state.found && name.toUpperCase()==='DELETE';
@@ -256,18 +257,18 @@ new_fn = r"""
             return;
           }
 
-          var updateNotice='Nội dung cập nhật tủ sách sẽ xuất hiện sau khoảng 3 đến 5 phút, bạn vui lòng đợi sau đó tải lại trang.';
+          if(!data.build_dispatched){
+            setMessage('Đã lưu thay đổi nhưng không kích hoạt được build: '+(data.build_error||'lỗi không xác định')+'. Hãy tải lại trang sau khi Full Build chạy.');
+            return;
+          }
 
           setMessage(action==='create'
-            ? 'Đã tạo tủ. '+updateNotice
+            ? 'Đã tạo tủ. Đang chờ website cập nhật, sau đó hệ thống sẽ tự quét tủ mới…'
             : action==='rename'
-              ? 'Đã đổi tên tủ. '+updateNotice
-              : 'Đã xóa tủ. '+updateNotice);
+              ? 'Đã đổi tên tủ. Đang chờ website cập nhật…'
+              : 'Đã xóa tủ. Đang chờ website cập nhật…');
 
-          setTimeout(function(){
-            closeModal();
-            location.reload();
-          },1800);
+          waitForCatalogMutation(apiUrl,setMessage,action,data.branch_id,data.display_name||name,0);
         })
         .catch(function(err){
           setMessage('Lỗi: '+String(err));
@@ -278,6 +279,98 @@ new_fn = r"""
         });
     };
   }
+
+  function waitForCatalogMutation(apiUrl,setMessage,action,branchId,expectedName,attempt){
+    attempt=attempt||0;
+    if(attempt>=120){
+      closeModal();
+      $('statusLeft').textContent='Đã lưu thay đổi nhưng website chưa deploy xong. Hãy tải lại trang sau ít phút.';
+      return;
+    }
+    fetch('catalog.json?mutation='+Date.now(),{cache:'no-store'})
+      .then(function(r){if(!r.ok)throw new Error('catalog '+r.status);return r.json();})
+      .then(function(catalog){
+        var shelf=(catalog.branches||[]).find(function(x){return String(x.id)===String(branchId)});
+        var ready=action==='create' ? !!shelf
+          : action==='rename' ? !!shelf && shelf.name===expectedName
+          : action==='delete' ? !shelf : false;
+        if(!ready){
+          retryCatalogMutation(apiUrl,setMessage,action,branchId,expectedName,attempt);
+          return;
+        }
+
+        if(action!=='create'){
+          closeModal();
+          location.reload();
+          return;
+        }
+
+        // Do not expose or scan a new shelf until its catalog metadata and
+        // the corresponding empty root shard are both published and valid.
+        shelfMetadataReady(shelf).then(function(complete){
+          if(!complete){
+            retryCatalogMutation(apiUrl,setMessage,action,branchId,expectedName,attempt);
+            return;
+          }
+          publishNewShelf(apiUrl,catalog,shelf);
+        }).catch(function(){
+          retryCatalogMutation(apiUrl,setMessage,action,branchId,expectedName,attempt);
+        });
+      })
+      .catch(function(){
+        window.setTimeout(function(){waitForCatalogMutation(apiUrl,setMessage,action,branchId,expectedName,attempt+1);},5000);
+      });
+  }
+
+  function retryCatalogMutation(apiUrl,setMessage,action,branchId,expectedName,attempt){
+    setMessage('Đã lưu. Đang chờ metadata và dữ liệu tủ được xuất bản… ('+(attempt+1)+'/120)');
+    window.setTimeout(function(){waitForCatalogMutation(apiUrl,setMessage,action,branchId,expectedName,attempt+1);},5000);
+  }
+
+  function shelfMetadataReady(shelf){
+    if(!shelf || !shelf.id || !shelf.name || !shelf.root_folder_id ||
+       !(Number(shelf.shelf_no)>0) || !shelf.root_shard || !shelf.revision)return Promise.resolve(false);
+    var url=shelf.root_shard+'?metadata_check='+Date.now();
+    return fetch(url,{cache:'no-store'}).then(function(r){
+      if(!r.ok)throw new Error('root shard HTTP '+r.status);
+      return r.json();
+    }).then(function(root){
+      return !!root && Number(root.version)>=2 &&
+        String(root.branch_id)===String(shelf.id) &&
+        String(root.root_folder_id)===String(shelf.root_folder_id) &&
+        Array.isArray(root.root_shards) && Array.isArray(root.directories);
+    });
+  }
+
+  function publishNewShelf(apiUrl,catalog,shelf){
+    // The Full Build has published the complete empty shelf. Now use the
+    // existing per-shelf Refresh path for its first Drive scan.
+    var baseline=shelfSnapshot(shelf);
+    state.catalog=catalog;
+    if(!state.branch){state.branch=shelf.id;state.parent=shelf.root_folder_id;}
+    renderBranches();
+    renderContent();
+    closeModal();
+    $('statusLeft').textContent='Tủ mới đã xuất hiện. Đang đưa tủ vào hàng đợi quét Google Drive…';
+
+    fetch(apiUrl,{
+      method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},
+      body:JSON.stringify({action:'reload',branch_id:shelf.id})
+    }).then(function(r){return r.text().then(function(t){
+      var data={};try{data=JSON.parse(t||'{}');}catch(e){throw new Error('Apps Script trả về trạng thái Refresh không hợp lệ.');}
+      if(!r.ok)throw new Error('HTTP '+r.status);
+      return data;
+    });}).then(function(data){
+      if(!data.ok || !data.job_id){
+        $('statusLeft').textContent=data.error||'Tủ đã được tạo; hệ thống sẽ quét theo lịch ưu tiên.';
+        return;
+      }
+      pollRefreshJob(shelf,{disabled:true,textContent:'↻'},baseline,data.job_id,0);
+    }).catch(function(err){
+      $('statusLeft').textContent='Tủ đã được tạo; chưa xếp được Refresh ngay: '+String(err)+'. Hệ thống sẽ quét theo lịch ưu tiên.';
+    });
+  }
+
 """
 
 new_fn = new_fn.replace("__API_URL__", repr(APPS_SCRIPT_URL))
