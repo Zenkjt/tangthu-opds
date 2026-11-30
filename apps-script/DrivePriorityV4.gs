@@ -17,6 +17,10 @@ var PRIORITY_SHELF_BUDGET_MS = 15 * 60 * 1000; // L3 only; manual Refresh has no
 var REFRESH_COOLDOWN_MS = 60 * 1000;
 var PRIORITY_CONTINUATION_HANDLER = 'driveCheckContinuation';
 
+// New R2 snapshot generations use one page per 1,000 metadata items.
+var R2_SNAPSHOT_BATCH_TARGET_ITEMS_ = 1000;
+var R2_SNAPSHOT_BATCH_VERSION_ = 1;
+
 var PRIORITY_INTERVAL_MS = {
   1: 30 * 60 * 1000,
   2: 2 * 24 * 60 * 60 * 1000,
@@ -1524,6 +1528,19 @@ function snapshotPersistPage_(branch, entry, folderId, files) {
   return true;
 }
 
+/** Write one deterministic batch page without mutating checkpoint state. */
+function r2SnapshotWriteBatchPage_(branch, entry, pageIndex, items) {
+  var generation = String(entry.r2_snapshot_generation_id || '');
+  if (!generation) throw new Error('R2 batch snapshot chưa có generation_id.');
+  if (!Array.isArray(items) || !items.length || items.length > R2_SNAPSHOT_BATCH_TARGET_ITEMS_) {
+    throw new Error('R2 batch page có số item không hợp lệ: ' + (items && items.length));
+  }
+  var key = 'snapshots/' + String(branch.id) + '/generations/' + generation +
+    '/pages/page-' + ('000000' + pageIndex).slice(-6) + '.json';
+  r2SnapshotPut_(key, JSON.stringify({items: items}));
+  return key;
+}
+
 function queuePublishedSnapshot_(state, shelfId, entry, enqueue) {
   var published = Number(entry.r2_snapshot_published_page_count || 0);
   var queued = Number(entry.r2_snapshot_queued_page_count || 0);
@@ -1556,13 +1573,9 @@ function scanPriorityFull_(branch, entry, shelfStartedAt, apiKey, quick, shelfBu
   }
   /*
    * Full scan is resumable at Drive API page level.
-   * Script Properties stores only queue/visited + current folder/page token
-   * + the 32-byte digest accumulator, never the complete metadata row list.
+   * Existing in-flight generations retain their original per-folder page layout.
+   * Only newly-created generations use 1,000-item batch pages.
    */
-  // Start a completely new scan whenever there is no active R2 generation.
-  // This intentionally discards every legacy/in-flight scan cursor and starts
-  // again at the branch root. The checkpoint remains resumable after this
-  // fresh generation has been saved by the caller.
   if (!r2SnapshotEnabled_()) {
     throw new Error('R2 snapshot đang tắt. Không cho phép fallback ghi snapshot lên Google Drive.');
   }
@@ -1572,6 +1585,8 @@ function scanPriorityFull_(branch, entry, shelfStartedAt, apiKey, quick, shelfBu
     entry.r2_snapshot_page_keys = [];
     entry.snapshot_page_index = 0;
     entry.snapshot_item_count = 0;
+    entry.r2_snapshot_batch_version = R2_SNAPSHOT_BATCH_VERSION_;
+    entry.r2_snapshot_batch_buffer = [];
     entry.item_count_work = 0;
     entry.total_size_work = 0;
     entry.max_modified_work = '';
@@ -1598,11 +1613,35 @@ function scanPriorityFull_(branch, entry, shelfStartedAt, apiKey, quick, shelfBu
     entry.r2_snapshot_queued_page_count = 0;
     entry.r2_snapshot_finalized_pending_queue = false;
 
-    priorityLog_('R2 FRESH SCAN START | branch=' + branch.id +
-      ' | generation=' + entry.r2_snapshot_generation_id + ' | old scan checkpoint discarded');
+    priorityLog_('R2 FRESH BATCH SCAN START | branch=' + branch.id +
+      ' | generation=' + entry.r2_snapshot_generation_id +
+      ' | target_items_per_page=' + R2_SNAPSHOT_BATCH_TARGET_ITEMS_);
   }
   if (!Array.isArray(entry.r2_snapshot_page_keys)) entry.r2_snapshot_page_keys = [];
   if (!isFinite(Number(entry.r2_snapshot_published_page_count))) entry.r2_snapshot_published_page_count = 0;
+
+  // A generation without the batch marker was started by the previous V4
+  // writer. Let it finish in its original format; never mix page layouts.
+  var batchMode = Number(entry.r2_snapshot_batch_version || 0) === R2_SNAPSHOT_BATCH_VERSION_;
+  var batchBuffer = [];
+  if (batchMode) {
+    if (!Array.isArray(entry.r2_snapshot_batch_buffer)) {
+      if (Number(entry.snapshot_item_count || 0) !== Number(entry.full_count_work || 0)) {
+        throw new Error('R2 batch checkpoint thiếu buffer trong khi snapshot_item_count khác full_count_work.');
+      }
+      entry.r2_snapshot_batch_buffer = [];
+    }
+    batchBuffer = entry.r2_snapshot_batch_buffer.slice();
+    if (batchBuffer.length >= R2_SNAPSHOT_BATCH_TARGET_ITEMS_) {
+      throw new Error('R2 batch checkpoint buffer vượt ngưỡng.');
+    }
+    if (Number(entry.snapshot_page_index || 0) !== entry.r2_snapshot_page_keys.length) {
+      throw new Error('R2 batch checkpoint page index không khớp danh sách page keys.');
+    }
+    if (Number(entry.snapshot_item_count || 0) + batchBuffer.length !== Number(entry.full_count_work || 0)) {
+      throw new Error('R2 batch checkpoint item count không khớp: persisted + buffer != full_count_work.');
+    }
+  }
 
   // Recover a page PUT that succeeded before its manifest PUT failed.
   var partialPublished = false;
@@ -1639,11 +1678,17 @@ function scanPriorityFull_(branch, entry, shelfStartedAt, apiKey, quick, shelfBu
     rowCount = 0;
     currentFolderId = '';
     currentPageToken = '';
+    if (batchMode) {
+      if (entry.r2_snapshot_page_keys.length) {
+        throw new Error('Batch generation có full_rows legacy và đã có page; dừng để tránh reset không an toàn.');
+      }
+      batchBuffer = [];
+      entry.r2_snapshot_batch_buffer = [];
+    }
   }
 
   while (true) {
     // Finish a drained queue before checking the time budget.
-    // This prevents a completed scan from being checkpointed as pending.
     if (!currentFolderId) {
       while (queue.length && visited[String(queue[0])]) queue.shift();
       if (!queue.length) break;
@@ -1657,10 +1702,12 @@ function scanPriorityFull_(branch, entry, shelfStartedAt, apiKey, quick, shelfBu
       entry.full_scan_folder_id = currentFolderId;
       entry.full_scan_page_token = currentPageToken;
       entry.full_rows = null;
-      // The active manifest remains the previous complete snapshot until a
-      // new page has been committed and published below.
+      if (batchMode) entry.r2_snapshot_batch_buffer = batchBuffer.slice();
       priorityLog_('CHECKPOINT-FULL ' + String(branch.display_name || branch.id) +
-        ' | rows=' + rowCount + ' | queue=' + queue.length +
+        ' | rows=' + rowCount +
+        ' | persisted_items=' + Number(entry.snapshot_item_count || 0) +
+        ' | buffered_items=' + (batchMode ? batchBuffer.length : 0) +
+        ' | queue=' + queue.length +
         ' | folder=' + (currentFolderId || '-') +
         ' | page_token=' + (currentPageToken ? 'yes' : 'no') +
         ' | shelf_elapsed=' + priorityElapsed_(shelfStartedAt) +
@@ -1677,15 +1724,22 @@ function scanPriorityFull_(branch, entry, shelfStartedAt, apiKey, quick, shelfBu
       }
     }
 
+    // Critical checkpoint: queue.shift() has already removed this folder.
+    // Save it as the in-flight folder BEFORE the Drive request so a transport
+    // error can resume this exact folder/page instead of losing it.
+    entry.full_scan_queue = queue;
+    entry.full_visited = visited;
+    entry.full_scan_folder_id = currentFolderId;
+    entry.full_scan_page_token = currentPageToken;
+    if (batchMode) entry.r2_snapshot_batch_buffer = batchBuffer.slice();
+
     var result = priorityDriveFolderPage_(currentFolderId, currentPageToken, apiKey);
     if (!result.ok) {
       throw new Error('Google Drive full scan thất bại: ' + result.error);
     }
 
-    // Persist the cursor BEFORE the R2 PUT. If the request fails or the
-    // response is lost, the next execution re-fetches this exact Drive page.
-    // r2SnapshotWritePage_ uses the next uncommitted page key, so the PUT is
-    // safely repeatable for the same page/generation.
+    // Preserve the original replay cursor semantics: do not advance digest,
+    // row count, queue or Drive cursor until all snapshot writes succeed.
     entry.full_scan_queue = queue;
     entry.full_visited = visited;
     entry.full_digest_work = digestBytesToHex_(digest);
@@ -1694,8 +1748,14 @@ function scanPriorityFull_(branch, entry, shelfStartedAt, apiKey, quick, shelfBu
     entry.full_scan_page_token = currentPageToken;
     entry.full_rows = null;
 
-    var pageWritten = snapshotPersistPage_(branch, entry, currentFolderId, result.files || []);
-
+    // Prepare fingerprint and traversal changes locally. They are committed
+    // only after the snapshot page PUT succeeds.
+    // Only now commit Drive traversal and fingerprint progress. If a PUT had
+    // an ambiguous outcome, the saved pre-GET cursor replays this same API page;
+    // the deterministic R2 key makes the retry idempotent.
+    var nextDigest = digest;
+    var nextRowCount = rowCount;
+    var foldersToAdd = [];
     (result.files || []).forEach(function(file) {
       var row = {
         id: String(file.id || ''),
@@ -1708,21 +1768,70 @@ function scanPriorityFull_(branch, entry, shelfStartedAt, apiKey, quick, shelfBu
         checksum: String(file.md5Checksum || ''),
         folder: file.mimeType === 'application/vnd.google-apps.folder'
       };
-
-      digest = addDigestBytes_(digest, fingerprintRow_(row));
-      rowCount++;
-
-      if (row.folder) queue.push(String(file.id));
+      nextDigest = addDigestBytes_(nextDigest, fingerprintRow_(row));
+      nextRowCount++;
+      if (row.folder) foldersToAdd.push(String(file.id));
     });
 
+    var pageWritten = false;
+    var nextPageKeys = null;
+    var nextSnapshotItemCount = Number(entry.snapshot_item_count || 0);
+    var nextSnapshotPageIndex = Number(entry.snapshot_page_index || 0);
+    var nextBatchBuffer = batchMode ? batchBuffer.slice() : null;
+
+    if (batchMode) {
+      var newItems = [];
+      (result.files || []).forEach(function(file) {
+        var isFolder = file.mimeType === 'application/vnd.google-apps.folder';
+        newItems.push({
+          id: String(file.id || ''),
+          parent_id: String(currentFolderId || ''),
+          name: String(file.name || ''),
+          mime: String(file.mimeType || ''),
+          size: file.size == null ? 0 : Number(file.size),
+          modified: String(file.modifiedTime || ''),
+          checksum: String(file.md5Checksum || ''),
+          folder: isFolder,
+          web_content_link: String(file.webContentLink || '')
+        });
+      });
+      nextBatchBuffer = nextBatchBuffer.concat(newItems);
+      if (nextBatchBuffer.length >= R2_SNAPSHOT_BATCH_TARGET_ITEMS_) {
+        var batchItems = nextBatchBuffer.slice(0, R2_SNAPSHOT_BATCH_TARGET_ITEMS_);
+        var pageIndex = Number(entry.snapshot_page_index || 0) + 1;
+        var batchKey = r2SnapshotWriteBatchPage_(branch, entry, pageIndex, batchItems);
+        nextPageKeys = entry.r2_snapshot_page_keys.slice();
+        nextPageKeys.push(batchKey);
+        nextSnapshotItemCount += batchItems.length;
+        nextSnapshotPageIndex = pageIndex;
+        nextBatchBuffer = nextBatchBuffer.slice(R2_SNAPSHOT_BATCH_TARGET_ITEMS_);
+        pageWritten = true;
+      }
+    } else {
+      pageWritten = snapshotPersistPage_(branch, entry, currentFolderId, result.files || []);
+      nextPageKeys = entry.r2_snapshot_page_keys;
+      nextSnapshotItemCount = Number(entry.snapshot_item_count || 0);
+      nextSnapshotPageIndex = Number(entry.snapshot_page_index || 0);
+    }
+
+    if (batchMode) {
+      if (!nextPageKeys) nextPageKeys = entry.r2_snapshot_page_keys.slice();
+      entry.r2_snapshot_page_keys = nextPageKeys;
+      entry.snapshot_item_count = nextSnapshotItemCount;
+      entry.snapshot_page_index = nextSnapshotPageIndex;
+      entry.r2_snapshot_batch_buffer = nextBatchBuffer;
+      batchBuffer = nextBatchBuffer;
+    }
+
+    foldersToAdd.forEach(function(folderId) { queue.push(folderId); });
     currentPageToken = String(result.nextPageToken || '');
     if (!currentPageToken) {
       visited[currentFolderId] = true;
       currentFolderId = '';
     }
+    digest = nextDigest;
+    rowCount = nextRowCount;
 
-    // Persist the advanced cursor before any optional partial-manifest publication.
-    // In L3 mode, the manifest is deliberately withheld until Full Scan completes.
     entry.full_scan_queue = queue;
     entry.full_visited = visited;
     entry.full_digest_work = digestBytesToHex_(digest);
@@ -1743,12 +1852,29 @@ function scanPriorityFull_(branch, entry, shelfStartedAt, apiKey, quick, shelfBu
     }
   }
 
+  // Flush the last short page only when the Drive traversal is complete.
+  if (batchMode && batchBuffer.length) {
+    var finalPageIndex = Number(entry.snapshot_page_index || 0) + 1;
+    var finalKey = r2SnapshotWriteBatchPage_(branch, entry, finalPageIndex, batchBuffer);
+    entry.r2_snapshot_page_keys.push(finalKey);
+    entry.snapshot_page_index = finalPageIndex;
+    entry.snapshot_item_count = Number(entry.snapshot_item_count || 0) + batchBuffer.length;
+    entry.r2_snapshot_batch_buffer = [];
+    batchBuffer = [];
+  }
+
+  if (batchMode && Number(entry.snapshot_item_count || 0) !== rowCount) {
+    throw new Error('R2 snapshot item count mismatch: persisted=' + Number(entry.snapshot_item_count || 0) +
+      ' scanned=' + rowCount + ' buffered=' + batchBuffer.length);
+  }
+
   var fingerprint = String(rowCount) + ':' + digestBytesToHex_(digest);
   var confirmedChanged = !!entry.fingerprint && fingerprint !== entry.fingerprint;
 
   // Publish the final state. A final queue version protects complete=true
   // from an in-flight build that consumed an older partial manifest.
-  var partialGenerationFinalized = entry.r2_snapshot_page_keys.length > 0;
+  var finalSnapshotPageCount = entry.r2_snapshot_page_keys.length;
+  var partialGenerationFinalized = finalSnapshotPageCount > 0;
   r2SnapshotPublishManifest_(branch, entry, true);
   entry.snapshot_available = true;
   entry.snapshot_complete = true;
@@ -1758,6 +1884,8 @@ function scanPriorityFull_(branch, entry, shelfStartedAt, apiKey, quick, shelfBu
   entry.r2_snapshot_published_page_count = 0;
   entry.r2_snapshot_queued_page_count = 0;
   entry.snapshot_previous_page_file_ids = [];
+  delete entry.r2_snapshot_batch_version;
+  delete entry.r2_snapshot_batch_buffer;
   priorityLog_('R2 SNAPSHOT ACTIVE | branch=' + branch.id + ' | snapshot stored only in R2');
 
   entry.full_scan_queue = null;
@@ -1771,6 +1899,7 @@ function scanPriorityFull_(branch, entry, shelfStartedAt, apiKey, quick, shelfBu
   priorityLog_(
     'FULL DONE ' + String(branch.display_name || branch.id) +
     ' | rows=' + rowCount +
+    ' | pages=' + finalSnapshotPageCount +
     ' | confirmed_changed=' + confirmedChanged
   );
 
