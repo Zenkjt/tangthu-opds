@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1vZnX-OGLhq5SvojD1IiDSMuSm5gG1Jtz",
+  "page": 1,
+  "items": [
+    {
+      "id": "1fmlTKEIhTe1gtbAsisHY9y38-w7abNAz",
+      "parent_id": "1vZnX-OGLhq5SvojD1IiDSMuSm5gG1Jtz",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3129,
+      "modified": "2026-08-15T04:40:25.000Z",
+      "checksum": "271fe1b50216cc21374b518509d50508",
+      "folder": false
+    },
+    {
+      "id": "194yhA0yuf_KbOTEuOcvjPbAuUWwSDt66",
+      "parent_id": "1vZnX-OGLhq5SvojD1IiDSMuSm5gG1Jtz",
+      "name": "TIỂU SỬ DAVID BEN GURION.epub",
+      "mime": "application/epub+zip",
+      "size": 1485627,
+      "modified": "2026-08-15T04:40:35.000Z",
+      "checksum": "a3d29a6851cd11125469307cabb9f1b9",
+      "folder": false
+    },
+    {
+      "id": "1qAi1cDsrqkONgH8_VxjRO5-fZegMQkXl",
+      "parent_id": "1vZnX-OGLhq5SvojD1IiDSMuSm5gG1Jtz",
+      "name": "TIỂU SỬ DAVID BEN GURION.pdf",
+      "mime": "application/pdf",
+      "size": 3349079,
+      "modified": "2026-08-15T04:40:32.000Z",
+      "checksum": "4b8ac36245727189d744c41e0cb578c0",
+      "folder": false
+    }
+  ]
+}

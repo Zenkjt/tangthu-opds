@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1AvqVdZdL-VrNWRna73rCCYb5SLTn08fy",
+  "page": 1,
+  "items": [
+    {
+      "id": "1OOjXa7Wbwg9Ewd6SBrUJkY9nuo5-Bl9a",
+      "parent_id": "1AvqVdZdL-VrNWRna73rCCYb5SLTn08fy",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3037,
+      "modified": "2026-08-15T05:11:19.000Z",
+      "checksum": "4f8c0b3a8afd7bdd4bf18efdcaf3a431",
+      "folder": false
+    },
+    {
+      "id": "1AzdgaaW9dcoQEgrid5FX0UEcOTVdIz4S",
+      "parent_id": "1AvqVdZdL-VrNWRna73rCCYb5SLTn08fy",
+      "name": "KINH TẾ HỌC HÀI HƯỚC.epub",
+      "mime": "application/epub+zip",
+      "size": 879066,
+      "modified": "2026-08-15T05:11:27.000Z",
+      "checksum": "f60ccf6a0cb1483cae316f82f8beed09",
+      "folder": false
+    },
+    {
+      "id": "1NXu-_FyFX1Wnam7zKpTkmzct62l-K1A5",
+      "parent_id": "1AvqVdZdL-VrNWRna73rCCYb5SLTn08fy",
+      "name": "KINH TẾ HỌC HÀI HƯỚC.pdf",
+      "mime": "application/pdf",
+      "size": 1452897,
+      "modified": "2026-08-15T05:11:24.000Z",
+      "checksum": "7bc5925894a9a895e5ef8a8f2a5d270b",
+      "folder": false
+    }
+  ]
+}

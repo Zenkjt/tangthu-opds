@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1wZpD3JH4HOWIX7HhGQnF1MgQPj36gx6P",
+  "page": 1,
+  "items": [
+    {
+      "id": "122Cu2RILiqDaY9lwgy4JtRMmmhJp1QJX",
+      "parent_id": "1wZpD3JH4HOWIX7HhGQnF1MgQPj36gx6P",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1789,
+      "modified": "2026-08-15T04:45:14.000Z",
+      "checksum": "aac9a4c180dc96835691430060183a3e",
+      "folder": false
+    },
+    {
+      "id": "1kQUIW08HYDDMUMK3Dni7IVTP6KvUwhG6",
+      "parent_id": "1wZpD3JH4HOWIX7HhGQnF1MgQPj36gx6P",
+      "name": "LỊCH SỬ CẤM KỊ CỦA TRÁI ĐẤT.epub",
+      "mime": "application/epub+zip",
+      "size": 5450233,
+      "modified": "2026-08-15T04:45:24.000Z",
+      "checksum": "2b815774214f3dced9d91de3ce8b6717",
+      "folder": false
+    },
+    {
+      "id": "1jRED21I-A_2fWI7KgyedwlvngeyFoOZb",
+      "parent_id": "1wZpD3JH4HOWIX7HhGQnF1MgQPj36gx6P",
+      "name": "LỊCH SỬ CẤM KỊ CỦA TRÁI ĐẤT.pdf",
+      "mime": "application/pdf",
+      "size": 5447166,
+      "modified": "2026-08-15T04:45:20.000Z",
+      "checksum": "508f29662a598f590acd7d31a41718a9",
+      "folder": false
+    }
+  ]
+}

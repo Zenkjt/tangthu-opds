@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1fxF96lXPE2Q_U1ATLdH1q1uU0FTcaWTn",
+  "page": 1,
+  "items": [
+    {
+      "id": "1HkaMpM8gjBwYb348KlB7m7T9nwqJZuf-",
+      "parent_id": "1fxF96lXPE2Q_U1ATLdH1q1uU0FTcaWTn",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 5089,
+      "modified": "2026-08-15T05:14:05.000Z",
+      "checksum": "1a2aeae0281418e775023ba5b8b331d8",
+      "folder": false
+    },
+    {
+      "id": "1jHYoWwQH0MWEeaAyjpwOvpL6dWGN5Ue3",
+      "parent_id": "1fxF96lXPE2Q_U1ATLdH1q1uU0FTcaWTn",
+      "name": "TRÊN CẢ LÝ THUYẾT.epub",
+      "mime": "application/epub+zip",
+      "size": 985287,
+      "modified": "2026-08-15T05:14:13.000Z",
+      "checksum": "bf9291b1239657b7256b27ce27dafd21",
+      "folder": false
+    },
+    {
+      "id": "180EdtmslBEEVRI9jDQUUuuORW0QcilmW",
+      "parent_id": "1fxF96lXPE2Q_U1ATLdH1q1uU0FTcaWTn",
+      "name": "TRÊN CẢ LÝ THUYẾT.pdf",
+      "mime": "application/pdf",
+      "size": 1907882,
+      "modified": "2026-08-15T05:14:10.000Z",
+      "checksum": "1b5161e69a3fe1139518857279f4774d",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1_9dhmyK8TNnaO4Y7tW0x3NcB56X8wbLr",
+  "page": 1,
+  "items": [
+    {
+      "id": "1SS_VjtEpIl4AF3ziGSIkUPU3vLGg6IdS",
+      "parent_id": "1_9dhmyK8TNnaO4Y7tW0x3NcB56X8wbLr",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 683,
+      "modified": "2026-08-15T12:04:33.000Z",
+      "checksum": "4bff0b883b41f2b843ecf0931631ce7c",
+      "folder": false
+    },
+    {
+      "id": "1JWzm2qe0fyXXqaetT0BH4NSCadUlXWj8",
+      "parent_id": "1_9dhmyK8TNnaO4Y7tW0x3NcB56X8wbLr",
+      "name": "KHI NGƯỜI TA TƯ DUY.epub",
+      "mime": "application/epub+zip",
+      "size": 512476,
+      "modified": "2026-08-15T12:04:39.000Z",
+      "checksum": "e88b1773c498edb19a012fb1ce45cd47",
+      "folder": false
+    },
+    {
+      "id": "1PCgz6C5mmJGQ9tFGCu1U-FKmPkEqQoRM",
+      "parent_id": "1_9dhmyK8TNnaO4Y7tW0x3NcB56X8wbLr",
+      "name": "KHI NGƯỜI TA TƯ DUY.pdf",
+      "mime": "application/pdf",
+      "size": 249701,
+      "modified": "2026-08-15T12:04:37.000Z",
+      "checksum": "cdffb30235296957a35c25cf600c42ba",
+      "folder": false
+    }
+  ]
+}

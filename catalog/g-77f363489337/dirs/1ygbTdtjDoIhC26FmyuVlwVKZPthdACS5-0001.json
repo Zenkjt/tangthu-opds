@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1ygbTdtjDoIhC26FmyuVlwVKZPthdACS5",
+  "page": 1,
+  "items": [
+    {
+      "id": "1Nt13zVdFXHB0F8Am7NfamrDl45THu5PV",
+      "parent_id": "1ygbTdtjDoIhC26FmyuVlwVKZPthdACS5",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 5948,
+      "modified": "2026-08-15T05:38:28.000Z",
+      "checksum": "d96f14b665b7ea7a9397377c384e75b4",
+      "folder": false
+    },
+    {
+      "id": "16Mc0Dnu-hTWYwx4LRVuDpgw4auwmHUW8",
+      "parent_id": "1ygbTdtjDoIhC26FmyuVlwVKZPthdACS5",
+      "name": "ĐỌC VỊ KHÁCH HÀNG.epub",
+      "mime": "application/epub+zip",
+      "size": 1534123,
+      "modified": "2026-08-15T05:38:35.000Z",
+      "checksum": "b1f0319eb3e74cb9ff30961e088e6808",
+      "folder": false
+    },
+    {
+      "id": "1xU-KaZZAfsty4MKV_VcS5yW-d8MAGCEE",
+      "parent_id": "1ygbTdtjDoIhC26FmyuVlwVKZPthdACS5",
+      "name": "ĐỌC VỊ KHÁCH HÀNG.pdf",
+      "mime": "application/pdf",
+      "size": 1930982,
+      "modified": "2026-08-15T05:38:32.000Z",
+      "checksum": "8609b933d6b5d0ad73a8adae07b3f6d7",
+      "folder": false
+    }
+  ]
+}

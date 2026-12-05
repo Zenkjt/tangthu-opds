@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1QG_J8i9KGNYB5NLHeujcBtAjAIulRQXu",
+  "page": 1,
+  "items": [
+    {
+      "id": "1pPCQVoqyorQexrVpxzWdFZE6AACjmSmA",
+      "parent_id": "1QG_J8i9KGNYB5NLHeujcBtAjAIulRQXu",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1209,
+      "modified": "2026-08-15T04:38:42.000Z",
+      "checksum": "a82177eff7937052a2d4f4da6df308c9",
+      "folder": false
+    },
+    {
+      "id": "18pdXzqu55R_bHANs6sizArmZSETjhowG",
+      "parent_id": "1QG_J8i9KGNYB5NLHeujcBtAjAIulRQXu",
+      "name": "ĐẠI VIỆT ĐỊA DƯ.epub",
+      "mime": "application/epub+zip",
+      "size": 142719,
+      "modified": "2026-08-15T04:38:47.000Z",
+      "checksum": "e81ce0c5c3f25d254890539c20983ba7",
+      "folder": false
+    },
+    {
+      "id": "1tdsUS0bzOuqSjNe-dVLSoUA_OUaNDkBs",
+      "parent_id": "1QG_J8i9KGNYB5NLHeujcBtAjAIulRQXu",
+      "name": "ĐẠI VIỆT ĐỊA DƯ.pdf",
+      "mime": "application/pdf",
+      "size": 238045,
+      "modified": "2026-08-15T04:38:45.000Z",
+      "checksum": "536ae56dcc7ddbcb3e0e58b61c097d25",
+      "folder": false
+    }
+  ]
+}

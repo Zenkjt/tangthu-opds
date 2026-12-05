@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1nW3v1QVkxMPDE8q2QBSEH4V32wvIqgxz",
+  "page": 1,
+  "items": [
+    {
+      "id": "112i_3C1AbHt4LBgb4abQM1aUv1HqzM6E",
+      "parent_id": "1nW3v1QVkxMPDE8q2QBSEH4V32wvIqgxz",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3980,
+      "modified": "2026-08-15T05:22:36.000Z",
+      "checksum": "5ffcedf53cf9b280a122eb4d2743dabc",
+      "folder": false
+    },
+    {
+      "id": "1IPj_inSHdrUGW37Ptmw7CIqj_jR_NA8J",
+      "parent_id": "1nW3v1QVkxMPDE8q2QBSEH4V32wvIqgxz",
+      "name": "ĐÁNH THỨC NĂNG LỰC VÔ HẠN.epub",
+      "mime": "application/epub+zip",
+      "size": 584049,
+      "modified": "2026-08-15T05:22:44.000Z",
+      "checksum": "a62c2eb234aa0611167207f50291c3cf",
+      "folder": false
+    },
+    {
+      "id": "1uz7yqxua4nUI1gEO_iwPWlpd7FVpukjm",
+      "parent_id": "1nW3v1QVkxMPDE8q2QBSEH4V32wvIqgxz",
+      "name": "ĐÁNH THỨC NĂNG LỰC VÔ HẠN.pdf",
+      "mime": "application/pdf",
+      "size": 1184048,
+      "modified": "2026-08-15T05:22:41.000Z",
+      "checksum": "54e6c351b20d89edd36f8382e5fe2938",
+      "folder": false
+    }
+  ]
+}

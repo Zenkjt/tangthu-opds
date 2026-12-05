@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1qEDuZD2VHiChQirx9o3g0ZaHnnN85uTK",
+  "page": 1,
+  "items": [
+    {
+      "id": "1C0yDDEHVfAXnfUDRCmWRtj4bcyMx73Lh",
+      "parent_id": "1qEDuZD2VHiChQirx9o3g0ZaHnnN85uTK",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 411,
+      "modified": "2026-08-15T04:43:39.000Z",
+      "checksum": "a9b9e2b9d8782e2bbf60e593d493c629",
+      "folder": false
+    },
+    {
+      "id": "1s3ztkow0Z8TFf94a_n8VwQ1oTqDFe3tr",
+      "parent_id": "1qEDuZD2VHiChQirx9o3g0ZaHnnN85uTK",
+      "name": "LỊCH SỬ GESTAPO.epub",
+      "mime": "application/epub+zip",
+      "size": 756368,
+      "modified": "2026-08-15T04:43:48.000Z",
+      "checksum": "ab5d8dcddec254e7e718e9774e56d3c4",
+      "folder": false
+    },
+    {
+      "id": "1qECMYM8SSTQ5TXUJ1gdCFSyYNvHvtdtg",
+      "parent_id": "1qEDuZD2VHiChQirx9o3g0ZaHnnN85uTK",
+      "name": "LỊCH SỬ GESTAPO.pdf",
+      "mime": "application/pdf",
+      "size": 1949523,
+      "modified": "2026-08-15T04:43:46.000Z",
+      "checksum": "611d1307e0bd3cbef1d3ebcb5e7ffbad",
+      "folder": false
+    }
+  ]
+}

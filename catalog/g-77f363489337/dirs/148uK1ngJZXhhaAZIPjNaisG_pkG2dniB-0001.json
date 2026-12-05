@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "148uK1ngJZXhhaAZIPjNaisG_pkG2dniB",
+  "page": 1,
+  "items": [
+    {
+      "id": "1obOqWG6HjAfco7wmzY_qR1qu3BXdkJSC",
+      "parent_id": "148uK1ngJZXhhaAZIPjNaisG_pkG2dniB",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4298,
+      "modified": "2026-08-15T12:04:15.000Z",
+      "checksum": "2b3fb4242a8319568bb341fe596bf8fc",
+      "folder": false
+    },
+    {
+      "id": "1pYwu8wU7hHz1AzX2wy5-cI3skzt_Ajwe",
+      "parent_id": "148uK1ngJZXhhaAZIPjNaisG_pkG2dniB",
+      "name": "SỨC MẠNH CỦA ĐIỂM DỪNG.epub",
+      "mime": "application/epub+zip",
+      "size": 9143157,
+      "modified": "2026-08-15T12:04:24.000Z",
+      "checksum": "a8e47c63481d7ee885da5563b2c7bf38",
+      "folder": false
+    },
+    {
+      "id": "1XXyjZ4WV7ga3WdjqAqm8wNbW7LpIBOyI",
+      "parent_id": "148uK1ngJZXhhaAZIPjNaisG_pkG2dniB",
+      "name": "SỨC MẠNH CỦA ĐIỂM DỪNG.pdf",
+      "mime": "application/pdf",
+      "size": 5795781,
+      "modified": "2026-08-15T12:04:21.000Z",
+      "checksum": "a78608ede6df2bc5121a077e7e87feda",
+      "folder": false
+    }
+  ]
+}

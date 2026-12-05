@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1l9JNte_J5CQNqXKwFD97i5HXBX-timS9",
+  "page": 1,
+  "items": [
+    {
+      "id": "1FaQmgCOLPaaJauB5SpNYT60iCGYzCfQf",
+      "parent_id": "1l9JNte_J5CQNqXKwFD97i5HXBX-timS9",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2739,
+      "modified": "2026-08-15T04:38:36.000Z",
+      "checksum": "b0bf00af31384920bbc307650098bd37",
+      "folder": false
+    },
+    {
+      "id": "1IXfqfTvSf78TgfWuD6XtkAKQCATCX67j",
+      "parent_id": "1l9JNte_J5CQNqXKwFD97i5HXBX-timS9",
+      "name": "GIÁP MẶT VỚI PHƯỢNG HOÀNG.epub",
+      "mime": "application/epub+zip",
+      "size": 534311,
+      "modified": "2026-08-15T04:38:44.000Z",
+      "checksum": "be45baa9be9cfb3bc404063b40d92e8d",
+      "folder": false
+    },
+    {
+      "id": "1ZBXjAukwQGjrlAD1VjeFWCTPZ8LeUeo3",
+      "parent_id": "1l9JNte_J5CQNqXKwFD97i5HXBX-timS9",
+      "name": "GIÁP MẶT VỚI PHƯỢNG HOÀNG.pdf",
+      "mime": "application/pdf",
+      "size": 1603375,
+      "modified": "2026-08-15T04:38:41.000Z",
+      "checksum": "162b7c227e37696a082c72d8359c7260",
+      "folder": false
+    }
+  ]
+}

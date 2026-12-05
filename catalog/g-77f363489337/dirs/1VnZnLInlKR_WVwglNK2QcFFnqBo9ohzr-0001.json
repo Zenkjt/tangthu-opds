@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1VnZnLInlKR_WVwglNK2QcFFnqBo9ohzr",
+  "page": 1,
+  "items": [
+    {
+      "id": "1GQ0RUAlI-DUxOpgGVaEo2nm6qDVfb7pG",
+      "parent_id": "1VnZnLInlKR_WVwglNK2QcFFnqBo9ohzr",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4612,
+      "modified": "2026-08-15T05:37:03.000Z",
+      "checksum": "12e174d9bf62baeb2ea88405736720b3",
+      "folder": false
+    },
+    {
+      "id": "14U86RjMInxZbNXW_7Nydoem0G9XXP78S",
+      "parent_id": "1VnZnLInlKR_WVwglNK2QcFFnqBo9ohzr",
+      "name": "KIẾM TIỀN THỜI KHỦNG HOẢNG.epub",
+      "mime": "application/epub+zip",
+      "size": 913449,
+      "modified": "2026-08-15T05:37:18.000Z",
+      "checksum": "044ba6da789ede9b684428b41cbdc16d",
+      "folder": false
+    },
+    {
+      "id": "1YU3xT802xJhIpKIqbb-UqKrfwLS9nlOX",
+      "parent_id": "1VnZnLInlKR_WVwglNK2QcFFnqBo9ohzr",
+      "name": "KIẾM TIỀN THỜI KHỦNG HOẢNG.pdf",
+      "mime": "application/pdf",
+      "size": 1856329,
+      "modified": "2026-08-15T05:37:13.000Z",
+      "checksum": "83a41fa11cf8b678d071cc960e0dc59f",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1TuRnvaZMs6toWqmG9kW8eeH1mikwurm3",
+  "page": 1,
+  "items": [
+    {
+      "id": "1uwGWrSu5ate1aJEHQeGoxbGZAbQj1s2P",
+      "parent_id": "1TuRnvaZMs6toWqmG9kW8eeH1mikwurm3",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 14484,
+      "modified": "2026-08-15T04:33:41.000Z",
+      "checksum": "379a407bcf8e0802b784401dec6c58ee",
+      "folder": false
+    },
+    {
+      "id": "1g5YEnNm5LbB4YNotamOAqPkN0OvtrvCN",
+      "parent_id": "1TuRnvaZMs6toWqmG9kW8eeH1mikwurm3",
+      "name": "SỬ TRUNG QUỐC.epub",
+      "mime": "application/epub+zip",
+      "size": 771389,
+      "modified": "2026-08-15T04:33:54.000Z",
+      "checksum": "de8f0db5a99299cac3503e4c23a886ba",
+      "folder": false
+    },
+    {
+      "id": "1DAavE-fSbJBluF12ZI1DXqsTOsEYyRcz",
+      "parent_id": "1TuRnvaZMs6toWqmG9kW8eeH1mikwurm3",
+      "name": "SỬ TRUNG QUỐC.pdf",
+      "mime": "application/pdf",
+      "size": 2510754,
+      "modified": "2026-08-15T04:33:51.000Z",
+      "checksum": "bd55cb97ee1352eed22acdcd0eb615d6",
+      "folder": false
+    }
+  ]
+}

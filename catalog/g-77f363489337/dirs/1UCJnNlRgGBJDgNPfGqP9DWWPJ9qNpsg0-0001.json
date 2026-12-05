@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1UCJnNlRgGBJDgNPfGqP9DWWPJ9qNpsg0",
+  "page": 1,
+  "items": [
+    {
+      "id": "1QH-JLckaUV_QeevBYTggeBjx9APHegbw",
+      "parent_id": "1UCJnNlRgGBJDgNPfGqP9DWWPJ9qNpsg0",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1549,
+      "modified": "2026-08-15T04:44:28.000Z",
+      "checksum": "3887e01c122b966f4603c0d857194a08",
+      "folder": false
+    },
+    {
+      "id": "130QjHQ4swhAEQ0nN3rbwI0htaLlCIZ8f",
+      "parent_id": "1UCJnNlRgGBJDgNPfGqP9DWWPJ9qNpsg0",
+      "name": "THOMAS EDISON - NGƯỜI THẮP SÁNG ĐỊA CẦU.epub",
+      "mime": "application/epub+zip",
+      "size": 2516351,
+      "modified": "2026-08-15T04:44:36.000Z",
+      "checksum": "8bce8913d2f91d9552fd065ea00872ba",
+      "folder": false
+    },
+    {
+      "id": "1CQW73d0POpGhPEzC7eVnB_snakRUOGwv",
+      "parent_id": "1UCJnNlRgGBJDgNPfGqP9DWWPJ9qNpsg0",
+      "name": "THOMAS EDISON - NGƯỜI THẮP SÁNG ĐỊA CẦU.pdf",
+      "mime": "application/pdf",
+      "size": 2766085,
+      "modified": "2026-08-15T04:44:33.000Z",
+      "checksum": "c44aad441c1b01bcf7a5a38c57638551",
+      "folder": false
+    }
+  ]
+}

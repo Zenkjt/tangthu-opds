@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1iyjOkV9OulWgr1Hvj4lhjEYz6WTwW-EL",
+  "page": 1,
+  "items": [
+    {
+      "id": "1FoC3WQ1Os3HMp2FaKDiy7LSlBU6VGuP1",
+      "parent_id": "1iyjOkV9OulWgr1Hvj4lhjEYz6WTwW-EL",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 16023,
+      "modified": "2026-08-15T14:50:23.000Z",
+      "checksum": "9faa7f60e465e01ce09a92421d2e106e",
+      "folder": false
+    },
+    {
+      "id": "1PlAsTjJJFhKkWl6Q_24RC84nO6PxuNJ3",
+      "parent_id": "1iyjOkV9OulWgr1Hvj4lhjEYz6WTwW-EL",
+      "name": "NGƯỜI HOA TIÊU TRÊN SÔNG DANUBE.epub",
+      "mime": "application/epub+zip",
+      "size": 1079292,
+      "modified": "2026-08-15T14:50:29.000Z",
+      "checksum": "8eab933a073183b359e065182f8c03c7",
+      "folder": false
+    },
+    {
+      "id": "1qVeOZb84DmdyAyOZZ6V4HqurQqsi1hq9",
+      "parent_id": "1iyjOkV9OulWgr1Hvj4lhjEYz6WTwW-EL",
+      "name": "NGƯỜI HOA TIÊU TRÊN SÔNG DANUBE.pdf",
+      "mime": "application/pdf",
+      "size": 1019666,
+      "modified": "2026-08-15T14:50:27.000Z",
+      "checksum": "0e884a21ada13328506f230048a62644",
+      "folder": false
+    }
+  ]
+}

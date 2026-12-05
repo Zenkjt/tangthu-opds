@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "17ScWmVFxhZxLsppWUGvdmTv0aSd7tZbr",
+  "page": 1,
+  "items": [
+    {
+      "id": "13ybNjelZm2t9zOKsbR6F-cB9oHPpL20u",
+      "parent_id": "17ScWmVFxhZxLsppWUGvdmTv0aSd7tZbr",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2040,
+      "modified": "2026-08-15T04:38:31.000Z",
+      "checksum": "27e668f4ab009da037455b3e1172330c",
+      "folder": false
+    },
+    {
+      "id": "1V3gwGlEHpq6P2tOfWUyEFBVQVpiEjVVz",
+      "parent_id": "17ScWmVFxhZxLsppWUGvdmTv0aSd7tZbr",
+      "name": "HÒA THÂN TÂN TRUYỆN.epub",
+      "mime": "application/epub+zip",
+      "size": 5266609,
+      "modified": "2026-08-15T04:38:44.000Z",
+      "checksum": "348bbf5bf388af8853d55002e169c7f3",
+      "folder": false
+    },
+    {
+      "id": "1q1QTPOqD8B7MdUdpMmgM8EtnGm_pKChj",
+      "parent_id": "17ScWmVFxhZxLsppWUGvdmTv0aSd7tZbr",
+      "name": "HÒA THÂN TÂN TRUYỆN.pdf",
+      "mime": "application/pdf",
+      "size": 4539425,
+      "modified": "2026-08-15T04:38:38.000Z",
+      "checksum": "16a6d1f9b733bc49854dc846092aa32e",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1oxRqSa_8d01aBRcvYkg7-CiOHpLbYV3X",
+  "page": 1,
+  "items": [
+    {
+      "id": "1JUd6eBxzj7cKHx5H4uuJLmEI9P9mueKl",
+      "parent_id": "1oxRqSa_8d01aBRcvYkg7-CiOHpLbYV3X",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 908,
+      "modified": "2026-08-15T04:46:22.000Z",
+      "checksum": "d79a02fabf85218798babcd576a02097",
+      "folder": false
+    },
+    {
+      "id": "1V8VD37X3tcdGJcgoAP7SZlFZlc37VqaV",
+      "parent_id": "1oxRqSa_8d01aBRcvYkg7-CiOHpLbYV3X",
+      "name": "TRUYỆN CỦA LÍNH TÂY NAM.epub",
+      "mime": "application/epub+zip",
+      "size": 327373,
+      "modified": "2026-08-15T04:46:30.000Z",
+      "checksum": "790679995d62d4c9e87b0eaf2de1ba3e",
+      "folder": false
+    },
+    {
+      "id": "1LgV9LBhkvNrAlmsaT-7mKr6Ugl3Z1-In",
+      "parent_id": "1oxRqSa_8d01aBRcvYkg7-CiOHpLbYV3X",
+      "name": "TRUYỆN CỦA LÍNH TÂY NAM.pdf",
+      "mime": "application/pdf",
+      "size": 359891,
+      "modified": "2026-08-15T04:46:27.000Z",
+      "checksum": "b4998b168c4ec7971f8c065641ad3577",
+      "folder": false
+    }
+  ]
+}

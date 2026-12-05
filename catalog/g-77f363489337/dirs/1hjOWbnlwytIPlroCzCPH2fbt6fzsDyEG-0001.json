@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1hjOWbnlwytIPlroCzCPH2fbt6fzsDyEG",
+  "page": 1,
+  "items": [
+    {
+      "id": "1m9DtB9ZgaPDGvpVkUPmy8Smm2dqbs8M8",
+      "parent_id": "1hjOWbnlwytIPlroCzCPH2fbt6fzsDyEG",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 656,
+      "modified": "2026-08-15T04:43:26.000Z",
+      "checksum": "b8e3fbb9a5f1045e9aaa72f678c0ebd6",
+      "folder": false
+    },
+    {
+      "id": "1e-n0UVOPjgeP-Jrd41Bmf7GqHrP4Ak9R",
+      "parent_id": "1hjOWbnlwytIPlroCzCPH2fbt6fzsDyEG",
+      "name": "LỊCH SỬ VĂN MINH ẤN ĐỘ.epub",
+      "mime": "application/epub+zip",
+      "size": 1074946,
+      "modified": "2026-08-15T04:43:38.000Z",
+      "checksum": "fb3d9e8218004ad29c98966e817eade8",
+      "folder": false
+    },
+    {
+      "id": "1FVbEHEfs2-2EMxAwPxoV0BH9o8EfP9Qf",
+      "parent_id": "1hjOWbnlwytIPlroCzCPH2fbt6fzsDyEG",
+      "name": "LỊCH SỬ VĂN MINH ẤN ĐỘ.pdf",
+      "mime": "application/pdf",
+      "size": 2377691,
+      "modified": "2026-08-15T04:43:35.000Z",
+      "checksum": "e3f8cde0f2fa6c46ea168661889549e1",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1NZrwibMXcId8IC_0IrILQW8ykp1zy3rg",
+  "page": 1,
+  "items": [
+    {
+      "id": "1CNvvWMHy7TrifDHbHadV60A60fuP5PNX",
+      "parent_id": "1NZrwibMXcId8IC_0IrILQW8ykp1zy3rg",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 583,
+      "modified": "2026-08-15T04:53:22.000Z",
+      "checksum": "de8122767ee0dfa46e65ecd48d7bb36e",
+      "folder": false
+    },
+    {
+      "id": "1OAXsW2T8aZj5v79CRfWXx8K5_Iz8bO93",
+      "parent_id": "1NZrwibMXcId8IC_0IrILQW8ykp1zy3rg",
+      "name": "THI SĨ THẾ LỮ.epub",
+      "mime": "application/epub+zip",
+      "size": 249277,
+      "modified": "2026-08-15T04:53:29.000Z",
+      "checksum": "2e9de6bb9e859c1ebfc96926a7ba4e0a",
+      "folder": false
+    },
+    {
+      "id": "1ZTTPE2Sq3PA5CZerY2c673Bfn4MwXeda",
+      "parent_id": "1NZrwibMXcId8IC_0IrILQW8ykp1zy3rg",
+      "name": "THI SĨ THẾ LỮ.pdf",
+      "mime": "application/pdf",
+      "size": 67056,
+      "modified": "2026-08-15T04:53:26.000Z",
+      "checksum": "4a61d67d3819ffe0ce75bb9db6721a5c",
+      "folder": false
+    }
+  ]
+}

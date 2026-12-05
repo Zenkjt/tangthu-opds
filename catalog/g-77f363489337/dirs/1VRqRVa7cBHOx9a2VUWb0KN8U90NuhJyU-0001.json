@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1VRqRVa7cBHOx9a2VUWb0KN8U90NuhJyU",
+  "page": 1,
+  "items": [
+    {
+      "id": "1dTB4eE5OmuxKk0CuErwWPagqxs0pZbGq",
+      "parent_id": "1VRqRVa7cBHOx9a2VUWb0KN8U90NuhJyU",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2818,
+      "modified": "2026-08-15T11:49:21.000Z",
+      "checksum": "6294e89b55507bbf8bdcce8cb88ebcd3",
+      "folder": false
+    },
+    {
+      "id": "1DQayNrVOFrnFVr8JohoSSLLzltsmIFWJ",
+      "parent_id": "1VRqRVa7cBHOx9a2VUWb0KN8U90NuhJyU",
+      "name": "QBQ! - TƯ DUY THÔNG MINH.epub",
+      "mime": "application/epub+zip",
+      "size": 490211,
+      "modified": "2026-08-15T11:49:28.000Z",
+      "checksum": "9a511324f6a201cce5c0b4a2c61d1201",
+      "folder": false
+    },
+    {
+      "id": "1JckwB7Lq4XoeRBjP0NSpdhRgxph9q4bG",
+      "parent_id": "1VRqRVa7cBHOx9a2VUWb0KN8U90NuhJyU",
+      "name": "QBQ! - TƯ DUY THÔNG MINH.pdf",
+      "mime": "application/pdf",
+      "size": 729513,
+      "modified": "2026-08-15T11:49:25.000Z",
+      "checksum": "72904f716b80128186ee0e5ad950b676",
+      "folder": false
+    }
+  ]
+}

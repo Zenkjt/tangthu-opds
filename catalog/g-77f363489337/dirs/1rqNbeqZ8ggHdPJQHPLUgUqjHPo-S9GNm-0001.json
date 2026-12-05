@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1rqNbeqZ8ggHdPJQHPLUgUqjHPo-S9GNm",
+  "page": 1,
+  "items": [
+    {
+      "id": "17uLfdxotUolEO2HZRfmL6Im5CMaF3dA7",
+      "parent_id": "1rqNbeqZ8ggHdPJQHPLUgUqjHPo-S9GNm",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2477,
+      "modified": "2026-08-15T04:45:24.000Z",
+      "checksum": "91f9276410e9b35846ec598e89002fb8",
+      "folder": false
+    },
+    {
+      "id": "1ol8El042srFH9oZLztF6ID2TcRrcQj9E",
+      "parent_id": "1rqNbeqZ8ggHdPJQHPLUgUqjHPo-S9GNm",
+      "name": "LỊCH SỬ VẠN VẬT.epub",
+      "mime": "application/epub+zip",
+      "size": 695684,
+      "modified": "2026-08-15T04:45:34.000Z",
+      "checksum": "bdfb5ed6e18e80b95ca17ad69e0db556",
+      "folder": false
+    },
+    {
+      "id": "1WUVn0yVEn1hGAmL8pcTxMasXO8YNj0ZP",
+      "parent_id": "1rqNbeqZ8ggHdPJQHPLUgUqjHPo-S9GNm",
+      "name": "LỊCH SỬ VẠN VẬT.pdf",
+      "mime": "application/pdf",
+      "size": 1747029,
+      "modified": "2026-08-15T04:45:32.000Z",
+      "checksum": "66cd2047d157d7609494b0bb2c139d10",
+      "folder": false
+    }
+  ]
+}

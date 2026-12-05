@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1UCnoYIE4ADuLhW-4iKyclDHpsCSkpkO1",
+  "page": 1,
+  "items": [
+    {
+      "id": "1CNtfYHEtxcQtdhsWIHn8uBl-mEMMDUNy",
+      "parent_id": "1UCnoYIE4ADuLhW-4iKyclDHpsCSkpkO1",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2433,
+      "modified": "2026-08-15T04:50:30.000Z",
+      "checksum": "74e1a5b4271f022eae207240b4d371a3",
+      "folder": false
+    },
+    {
+      "id": "1DLAb3kRD2ilSu6-32CZm87FDstUsUcwD",
+      "parent_id": "1UCnoYIE4ADuLhW-4iKyclDHpsCSkpkO1",
+      "name": "HỒ SƠ QUYỀN LỰC NAPOLEON.epub",
+      "mime": "application/epub+zip",
+      "size": 557164,
+      "modified": "2026-08-15T04:50:38.000Z",
+      "checksum": "5013ae14d9f7d16e7e47efb510f2e50d",
+      "folder": false
+    },
+    {
+      "id": "1NcDXQnD3RVqh6gw2GFdrMrrEwcoPQoRr",
+      "parent_id": "1UCnoYIE4ADuLhW-4iKyclDHpsCSkpkO1",
+      "name": "HỒ SƠ QUYỀN LỰC NAPOLEON.pdf",
+      "mime": "application/pdf",
+      "size": 784425,
+      "modified": "2026-08-15T04:50:36.000Z",
+      "checksum": "275ab0d8cb981c44c47b230343d088d7",
+      "folder": false
+    }
+  ]
+}

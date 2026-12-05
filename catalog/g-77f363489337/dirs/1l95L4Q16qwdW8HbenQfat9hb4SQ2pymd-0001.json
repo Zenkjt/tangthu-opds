@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1l95L4Q16qwdW8HbenQfat9hb4SQ2pymd",
+  "page": 1,
+  "items": [
+    {
+      "id": "1-zs-bSgkWlgKq2jBrLLsfK7fKL3eSVaK",
+      "parent_id": "1l95L4Q16qwdW8HbenQfat9hb4SQ2pymd",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3841,
+      "modified": "2026-08-15T04:17:36.000Z",
+      "checksum": "1bdc1dfd6a58607713c890ae5cc5ba4b",
+      "folder": false
+    },
+    {
+      "id": "1ZDjZ9o8QuMTsHTQZYkOunn26QJY_BDWg",
+      "parent_id": "1l95L4Q16qwdW8HbenQfat9hb4SQ2pymd",
+      "name": "NGHỆ THUẬT TẠO ĐẤT MÙN.epub",
+      "mime": "application/epub+zip",
+      "size": 904327,
+      "modified": "2026-08-15T04:17:42.000Z",
+      "checksum": "fad4e0a9e37abac925d3879fba9b6a31",
+      "folder": false
+    },
+    {
+      "id": "1bAOVATGXA9IIfe6In7rQzIfPHB2XHf7e",
+      "parent_id": "1l95L4Q16qwdW8HbenQfat9hb4SQ2pymd",
+      "name": "NGHỆ THUẬT TẠO ĐẤT MÙN.pdf",
+      "mime": "application/pdf",
+      "size": 932311,
+      "modified": "2026-08-15T04:17:40.000Z",
+      "checksum": "16483448efc454335083ad9b907641be",
+      "folder": false
+    }
+  ]
+}

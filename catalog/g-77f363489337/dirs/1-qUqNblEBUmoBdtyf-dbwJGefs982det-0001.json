@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1-qUqNblEBUmoBdtyf-dbwJGefs982det",
+  "page": 1,
+  "items": [
+    {
+      "id": "134byCZjcp7GjxtpR4tqZzgw9sdEsQi9i",
+      "parent_id": "1-qUqNblEBUmoBdtyf-dbwJGefs982det",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1841,
+      "modified": "2026-08-15T04:50:48.000Z",
+      "checksum": "863579ab1d8d608509bf055fe97fbebc",
+      "folder": false
+    },
+    {
+      "id": "1vOjiUnuZyQpv0lPL0Q_NMXJNHQmypt1f",
+      "parent_id": "1-qUqNblEBUmoBdtyf-dbwJGefs982det",
+      "name": "HENRY FORD CUỘC ĐỜI VÀ SỰ NGHIỆP CỦA TÔI.epub",
+      "mime": "application/epub+zip",
+      "size": 740303,
+      "modified": "2026-08-15T04:50:59.000Z",
+      "checksum": "3eff373faf6dee6aff29fd609f6b5889",
+      "folder": false
+    },
+    {
+      "id": "1af-OE9p5K68-y_mElFwCblBCPs3rMLiL",
+      "parent_id": "1-qUqNblEBUmoBdtyf-dbwJGefs982det",
+      "name": "HENRY FORD CUỘC ĐỜI VÀ SỰ NGHIỆP CỦA TÔI.pdf",
+      "mime": "application/pdf",
+      "size": 2198066,
+      "modified": "2026-08-15T04:50:56.000Z",
+      "checksum": "84657b32241b5517168efa0deb3251b0",
+      "folder": false
+    }
+  ]
+}

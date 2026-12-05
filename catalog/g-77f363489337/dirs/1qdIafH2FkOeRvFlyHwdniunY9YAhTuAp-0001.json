@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1qdIafH2FkOeRvFlyHwdniunY9YAhTuAp",
+  "page": 1,
+  "items": [
+    {
+      "id": "1FzA9KmJ64hCtqdTb5pAer4r3KtpVnPfz",
+      "parent_id": "1qdIafH2FkOeRvFlyHwdniunY9YAhTuAp",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3266,
+      "modified": "2026-08-15T12:02:26.000Z",
+      "checksum": "e33cfd25d04a4bc1cf7e5d6948a52609",
+      "folder": false
+    },
+    {
+      "id": "16Em74NQvnbyv_jG0JAtY7K-Q1Yznoa36",
+      "parent_id": "1qdIafH2FkOeRvFlyHwdniunY9YAhTuAp",
+      "name": "SAO CÒN MÃI ĐỘC.epub",
+      "mime": "application/epub+zip",
+      "size": 569717,
+      "modified": "2026-08-15T12:02:38.000Z",
+      "checksum": "490cfbb8cfc150e1004b17c7cb9d95ed",
+      "folder": false
+    },
+    {
+      "id": "14UwPdEsheWqJgowG2oV2GXllgl8sUUBO",
+      "parent_id": "1qdIafH2FkOeRvFlyHwdniunY9YAhTuAp",
+      "name": "SAO CÒN MÃI ĐỘC.pdf",
+      "mime": "application/pdf",
+      "size": 2235361,
+      "modified": "2026-08-15T12:02:35.000Z",
+      "checksum": "c8f29da7803c793ba4416b65017d9c12",
+      "folder": false
+    }
+  ]
+}

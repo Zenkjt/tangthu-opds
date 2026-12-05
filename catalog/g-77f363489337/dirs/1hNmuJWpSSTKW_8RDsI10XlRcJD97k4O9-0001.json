@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1hNmuJWpSSTKW_8RDsI10XlRcJD97k4O9",
+  "page": 1,
+  "items": [
+    {
+      "id": "10HYZMYcC8F45ZanK4Y0rvVJZI7gfl5DA",
+      "parent_id": "1hNmuJWpSSTKW_8RDsI10XlRcJD97k4O9",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3643,
+      "modified": "2026-08-15T04:42:39.000Z",
+      "checksum": "96c8a186af1e89441471795bfb789fb6",
+      "folder": false
+    },
+    {
+      "id": "1z4bE6fsXQl7ybE66rRDLOaVcR8jun9ee",
+      "parent_id": "1hNmuJWpSSTKW_8RDsI10XlRcJD97k4O9",
+      "name": "NHƯ CHỐN THIÊN ĐƯỜNG.epub",
+      "mime": "application/epub+zip",
+      "size": 1003837,
+      "modified": "2026-08-15T04:42:45.000Z",
+      "checksum": "dbceccace3446cf89ca920e10256b790",
+      "folder": false
+    },
+    {
+      "id": "18FJEixn7QU5wB_Suqas9mr4vFWJGvlkk",
+      "parent_id": "1hNmuJWpSSTKW_8RDsI10XlRcJD97k4O9",
+      "name": "NHƯ CHỐN THIÊN ĐƯỜNG.pdf",
+      "mime": "application/pdf",
+      "size": 962515,
+      "modified": "2026-08-15T04:42:43.000Z",
+      "checksum": "849786d59e4f0d366124ac65227dea00",
+      "folder": false
+    }
+  ]
+}

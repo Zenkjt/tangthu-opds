@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1CN3DJRhhA_zTGCN8akpTjETmUBoEGYyT",
+  "page": 1,
+  "items": [
+    {
+      "id": "1mHWlp-mCVklrZsxlUvApc6MsiV6yLi8T",
+      "parent_id": "1CN3DJRhhA_zTGCN8akpTjETmUBoEGYyT",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 986,
+      "modified": "2026-08-15T04:53:29.000Z",
+      "checksum": "a99da31a45ec1e8168edd7e500c79f5a",
+      "folder": false
+    },
+    {
+      "id": "1XfQdTut4wa-atN2LzWcyjn9Lr7CqwKZU",
+      "parent_id": "1CN3DJRhhA_zTGCN8akpTjETmUBoEGYyT",
+      "name": "TẢ QUÂN LÊ VĂN DUYỆT.epub",
+      "mime": "application/epub+zip",
+      "size": 282069,
+      "modified": "2026-08-15T04:53:36.000Z",
+      "checksum": "44a1a7cc50250a7f75701337597976c8",
+      "folder": false
+    },
+    {
+      "id": "1HynKj4YmHZI1VosIFKTbTZxyoUVx6adn",
+      "parent_id": "1CN3DJRhhA_zTGCN8akpTjETmUBoEGYyT",
+      "name": "TẢ QUÂN LÊ VĂN DUYỆT.pdf",
+      "mime": "application/pdf",
+      "size": 115838,
+      "modified": "2026-08-15T04:53:33.000Z",
+      "checksum": "2aa25701a21751abcc5feee348d00e43",
+      "folder": false
+    }
+  ]
+}

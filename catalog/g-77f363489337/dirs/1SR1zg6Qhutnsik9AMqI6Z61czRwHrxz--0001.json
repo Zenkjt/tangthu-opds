@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1SR1zg6Qhutnsik9AMqI6Z61czRwHrxz-",
+  "page": 1,
+  "items": [
+    {
+      "id": "1bzMD7HzbhFaTZrI3ulC0CmJari_XcQ7W",
+      "parent_id": "1SR1zg6Qhutnsik9AMqI6Z61czRwHrxz-",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1519,
+      "modified": "2026-08-15T05:18:04.000Z",
+      "checksum": "4b9e692cfb3093a439ab4f27cf52b1a6",
+      "folder": false
+    },
+    {
+      "id": "1biHsTCOVBdwhKwm1GcupgA9UVWwHTlfq",
+      "parent_id": "1SR1zg6Qhutnsik9AMqI6Z61czRwHrxz-",
+      "name": "DẤN THÂN.epub",
+      "mime": "application/epub+zip",
+      "size": 353575,
+      "modified": "2026-08-15T05:18:11.000Z",
+      "checksum": "aa851023fbbaa20e7b1e56d8f47c3d6d",
+      "folder": false
+    },
+    {
+      "id": "1s3yWhwsrC1ukGzYxDK5YY1EM94UYaR0D",
+      "parent_id": "1SR1zg6Qhutnsik9AMqI6Z61czRwHrxz-",
+      "name": "DẤN THÂN.pdf",
+      "mime": "application/pdf",
+      "size": 862337,
+      "modified": "2026-08-15T05:18:08.000Z",
+      "checksum": "b30e5115b88fb3b8501ac5a3700d3291",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1pJ_7DO9vATSfFin1knUhRj4HscXBZe5d",
+  "page": 1,
+  "items": [
+    {
+      "id": "1RmjrpKM3XkBvNBm8MsQv8JQzGp-vZmuc",
+      "parent_id": "1pJ_7DO9vATSfFin1knUhRj4HscXBZe5d",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 941,
+      "modified": "2026-08-15T04:55:02.000Z",
+      "checksum": "87560e1f4bd1043fd161946a80551954",
+      "folder": false
+    },
+    {
+      "id": "1S0vO5xojXOQAetX1Gw6CfEmMq4Rm8HOv",
+      "parent_id": "1pJ_7DO9vATSfFin1knUhRj4HscXBZe5d",
+      "name": "ĐÔ ĐỐC BÙI THỊ XUÂN.epub",
+      "mime": "application/epub+zip",
+      "size": 291004,
+      "modified": "2026-08-15T04:55:08.000Z",
+      "checksum": "4c95050ae35bad3562edafcee5f6fb2b",
+      "folder": false
+    },
+    {
+      "id": "10nvW1zBL6NBYn8eJ14C2zdi9FJBMo4ni",
+      "parent_id": "1pJ_7DO9vATSfFin1knUhRj4HscXBZe5d",
+      "name": "ĐÔ ĐỐC BÙI THỊ XUÂN.pdf",
+      "mime": "application/pdf",
+      "size": 163591,
+      "modified": "2026-08-15T04:55:06.000Z",
+      "checksum": "4090dea6a654815dd101175a8d135086",
+      "folder": false
+    }
+  ]
+}

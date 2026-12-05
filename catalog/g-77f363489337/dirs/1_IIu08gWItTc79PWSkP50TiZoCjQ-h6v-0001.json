@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1_IIu08gWItTc79PWSkP50TiZoCjQ-h6v",
+  "page": 1,
+  "items": [
+    {
+      "id": "15zZi5qhum_tdTLqtq45CGm2SO9ZKV32T",
+      "parent_id": "1_IIu08gWItTc79PWSkP50TiZoCjQ-h6v",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2623,
+      "modified": "2026-08-15T04:29:18.000Z",
+      "checksum": "6ac94705768d315103b0e2561272ee00",
+      "folder": false
+    },
+    {
+      "id": "1-ECDzYzEdBNxaLa29Z9xZAzXGJCFKf0c",
+      "parent_id": "1_IIu08gWItTc79PWSkP50TiZoCjQ-h6v",
+      "name": "NAM HẢI DỊ NHÂN LIỆT TRUYỆN.epub",
+      "mime": "application/epub+zip",
+      "size": 343021,
+      "modified": "2026-08-15T04:29:26.000Z",
+      "checksum": "57410f6946b992e4a3403223544b9606",
+      "folder": false
+    },
+    {
+      "id": "1gB1IJI_S-pH1rTJXcgW8bMlnLQK6B9Mp",
+      "parent_id": "1_IIu08gWItTc79PWSkP50TiZoCjQ-h6v",
+      "name": "NAM HẢI DỊ NHÂN LIỆT TRUYỆN.pdf",
+      "mime": "application/pdf",
+      "size": 865249,
+      "modified": "2026-08-15T04:29:23.000Z",
+      "checksum": "8946efcfb9b093c72b5a26f5ae3a88d5",
+      "folder": false
+    }
+  ]
+}

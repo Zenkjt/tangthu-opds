@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1mhRTjwmN3IjlLB9cOoQGpvhnz013x5kG",
+  "page": 1,
+  "items": [
+    {
+      "id": "1k9hRi7E1TjBkrQ2I2O2ghk5qcyu45Mkf",
+      "parent_id": "1mhRTjwmN3IjlLB9cOoQGpvhnz013x5kG",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 11318,
+      "modified": "2026-08-15T11:50:57.000Z",
+      "checksum": "bdec81844e32dc199e209cd45c5e68ce",
+      "folder": false
+    },
+    {
+      "id": "187LJIw92-_BifCRI4w-urNpUx6PU_rgP",
+      "parent_id": "1mhRTjwmN3IjlLB9cOoQGpvhnz013x5kG",
+      "name": "MỖI NGÀY TIẾT KIỆM MỘT GIỜ.epub",
+      "mime": "application/epub+zip",
+      "size": 526095,
+      "modified": "2026-08-15T11:51:02.000Z",
+      "checksum": "dcf437f19c2bcfc81ffdc7132905dd44",
+      "folder": false
+    },
+    {
+      "id": "1cs9yrQxCCTXcRuC7BXWM_jIYmq2TD5a3",
+      "parent_id": "1mhRTjwmN3IjlLB9cOoQGpvhnz013x5kG",
+      "name": "MỖI NGÀY TIẾT KIỆM MỘT GIỜ.pdf",
+      "mime": "application/pdf",
+      "size": 775237,
+      "modified": "2026-08-15T11:51:00.000Z",
+      "checksum": "147c777ad561b3d586ce1b8c359dec99",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1a5Z7IckTFUgkQLHWx47POU4wIR3lgONL",
+  "page": 1,
+  "items": [
+    {
+      "id": "1et_qvKW84fOB_s5xihQdw5I6XqO6jqgj",
+      "parent_id": "1a5Z7IckTFUgkQLHWx47POU4wIR3lgONL",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1727,
+      "modified": "2026-08-15T12:04:31.000Z",
+      "checksum": "2868400c7f245f9d372e11496c5d07cb",
+      "folder": false
+    },
+    {
+      "id": "1O_vWnq3S213yA5zOGFcOuO1w4ROlvPfK",
+      "parent_id": "1a5Z7IckTFUgkQLHWx47POU4wIR3lgONL",
+      "name": "HỌC TỪ THẤT BẠI.epub",
+      "mime": "application/epub+zip",
+      "size": 449024,
+      "modified": "2026-08-15T12:04:38.000Z",
+      "checksum": "8b60c3c2dba20f686d0a8bee2d17dfff",
+      "folder": false
+    },
+    {
+      "id": "1UGPS6LmJHd9s3bS60M_U9ObTi6fvB62g",
+      "parent_id": "1a5Z7IckTFUgkQLHWx47POU4wIR3lgONL",
+      "name": "HỌC TỪ THẤT BẠI.pdf",
+      "mime": "application/pdf",
+      "size": 972945,
+      "modified": "2026-08-15T12:04:35.000Z",
+      "checksum": "e084edd62afe73282b0158026352cbce",
+      "folder": false
+    }
+  ]
+}

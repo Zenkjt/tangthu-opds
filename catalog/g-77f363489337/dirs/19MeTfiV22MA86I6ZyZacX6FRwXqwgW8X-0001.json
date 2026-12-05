@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "19MeTfiV22MA86I6ZyZacX6FRwXqwgW8X",
+  "page": 1,
+  "items": [
+    {
+      "id": "1VhnynbKs_42g3QWTI1RgOkPD6xeiSIxx",
+      "parent_id": "19MeTfiV22MA86I6ZyZacX6FRwXqwgW8X",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1479,
+      "modified": "2026-08-15T11:43:36.000Z",
+      "checksum": "2fffb8da0ee97cdf046fc09c8ad1ca17",
+      "folder": false
+    },
+    {
+      "id": "1Z66VihIOouecScEMPnE3QzHwZ_0I74aO",
+      "parent_id": "19MeTfiV22MA86I6ZyZacX6FRwXqwgW8X",
+      "name": "THƯƠNG YÊU THEO PHƯƠNG PHÁP BỤT DẠY.epub",
+      "mime": "application/epub+zip",
+      "size": 347059,
+      "modified": "2026-08-15T11:43:41.000Z",
+      "checksum": "ac4193fe9d43f48aa234930543134f6c",
+      "folder": false
+    },
+    {
+      "id": "1jGaj8YFx7RpICYuyN2fmm0bIi1UPC6C6",
+      "parent_id": "19MeTfiV22MA86I6ZyZacX6FRwXqwgW8X",
+      "name": "THƯƠNG YÊU THEO PHƯƠNG PHÁP BỤT DẠY.pdf",
+      "mime": "application/pdf",
+      "size": 835212,
+      "modified": "2026-08-15T11:43:39.000Z",
+      "checksum": "e77ac64a82d389aca2ad688addb21fe8",
+      "folder": false
+    }
+  ]
+}

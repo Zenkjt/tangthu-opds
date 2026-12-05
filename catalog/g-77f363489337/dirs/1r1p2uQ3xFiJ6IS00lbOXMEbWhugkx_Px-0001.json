@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1r1p2uQ3xFiJ6IS00lbOXMEbWhugkx_Px",
+  "page": 1,
+  "items": [
+    {
+      "id": "1Uj39cHe41HcD73O66TzR5nuDZMR_WRxm",
+      "parent_id": "1r1p2uQ3xFiJ6IS00lbOXMEbWhugkx_Px",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 463,
+      "modified": "2026-08-15T04:54:05.000Z",
+      "checksum": "36df563f56f7be2e1ac6e801ac0b1914",
+      "folder": false
+    },
+    {
+      "id": "1UHUqhF1V8ARZLwKCHQD2vU0591-Tq31v",
+      "parent_id": "1r1p2uQ3xFiJ6IS00lbOXMEbWhugkx_Px",
+      "name": "NHÀ VĂN NGUYỄN MỘNG GIÁC.epub",
+      "mime": "application/epub+zip",
+      "size": 249371,
+      "modified": "2026-08-15T04:54:15.000Z",
+      "checksum": "ce5ee0dc86d8d3ca57eec91b2d282990",
+      "folder": false
+    },
+    {
+      "id": "1isqtr9HGG4TBrnEwOhapNzqUpuoq3a-8",
+      "parent_id": "1r1p2uQ3xFiJ6IS00lbOXMEbWhugkx_Px",
+      "name": "NHÀ VĂN NGUYỄN MỘNG GIÁC.pdf",
+      "mime": "application/pdf",
+      "size": 78005,
+      "modified": "2026-08-15T04:54:08.000Z",
+      "checksum": "c87162aa010082714fec3bb3dd729b82",
+      "folder": false
+    }
+  ]
+}

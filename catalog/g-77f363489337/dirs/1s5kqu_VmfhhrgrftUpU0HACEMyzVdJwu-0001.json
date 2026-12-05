@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1s5kqu_VmfhhrgrftUpU0HACEMyzVdJwu",
+  "page": 1,
+  "items": [
+    {
+      "id": "1r37kL4lwIdRosgVs11pYhOwqJzH0l70B",
+      "parent_id": "1s5kqu_VmfhhrgrftUpU0HACEMyzVdJwu",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 7890,
+      "modified": "2026-08-15T11:54:07.000Z",
+      "checksum": "af929b1b13f04bb8c135d4116722b11f",
+      "folder": false
+    },
+    {
+      "id": "1H2qm7VKckAwEaiT1rlkBFIImpLz-6nb6",
+      "parent_id": "1s5kqu_VmfhhrgrftUpU0HACEMyzVdJwu",
+      "name": "SỨC MẠNH CỦA SỰ TRẦM LẮNG.epub",
+      "mime": "application/epub+zip",
+      "size": 2814952,
+      "modified": "2026-08-15T11:54:15.000Z",
+      "checksum": "e8d88a5e70c1850f2ea12ec53e007e47",
+      "folder": false
+    },
+    {
+      "id": "1wPQsAtqxAzA5Rq-vAZJiXIy4oi8tlVyp",
+      "parent_id": "1s5kqu_VmfhhrgrftUpU0HACEMyzVdJwu",
+      "name": "SỨC MẠNH CỦA SỰ TRẦM LẮNG.pdf",
+      "mime": "application/pdf",
+      "size": 3701647,
+      "modified": "2026-08-15T11:54:12.000Z",
+      "checksum": "3637394d3813043ec2f96790192399b4",
+      "folder": false
+    }
+  ]
+}

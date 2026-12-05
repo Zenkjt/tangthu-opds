@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1LEMAwpOA952FuUG1b6qrCNdvj1ORX1-C",
+  "page": 1,
+  "items": [
+    {
+      "id": "1l-1_Z0HUDFr7uNKeOutXfuEqJjif4Nlg",
+      "parent_id": "1LEMAwpOA952FuUG1b6qrCNdvj1ORX1-C",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 6118,
+      "modified": "2026-08-15T04:51:41.000Z",
+      "checksum": "3aad507d3a12445fbe2617b5ccba5041",
+      "folder": false
+    },
+    {
+      "id": "1_VJPmAA92-YlbHxnXbTyebthBRvN9lbU",
+      "parent_id": "1LEMAwpOA952FuUG1b6qrCNdvj1ORX1-C",
+      "name": "HỒI KÝ PHẠM DUY.epub",
+      "mime": "application/epub+zip",
+      "size": 1671587,
+      "modified": "2026-08-15T04:51:55.000Z",
+      "checksum": "fbc4d8301e9329c011248656e40b0b81",
+      "folder": false
+    },
+    {
+      "id": "1WSjgSwa623UchxbnA-aWUPVXZoX34sUa",
+      "parent_id": "1LEMAwpOA952FuUG1b6qrCNdvj1ORX1-C",
+      "name": "HỒI KÝ PHẠM DUY.pdf",
+      "mime": "application/pdf",
+      "size": 4194258,
+      "modified": "2026-08-15T04:51:52.000Z",
+      "checksum": "81776d48ced2636eea3b112f4b8e1320",
+      "folder": false
+    }
+  ]
+}

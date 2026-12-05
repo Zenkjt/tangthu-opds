@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1s-hW-iwalYPko5AbI1ylQX2be4J_qMr-",
+  "page": 1,
+  "items": [
+    {
+      "id": "1riIUxWaXhylKUW2S8Zju5cXCk8tdPRAI",
+      "parent_id": "1s-hW-iwalYPko5AbI1ylQX2be4J_qMr-",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3061,
+      "modified": "2026-08-15T05:21:47.000Z",
+      "checksum": "b38543bc2b10166e0ee11082e27c1482",
+      "folder": false
+    },
+    {
+      "id": "1MIRf-ELMHNFssB5X_hc9s0FqmY6g_p_x",
+      "parent_id": "1s-hW-iwalYPko5AbI1ylQX2be4J_qMr-",
+      "name": "QUẢN TRỊ DỰA VÀO TRI THỨC.epub",
+      "mime": "application/epub+zip",
+      "size": 586292,
+      "modified": "2026-08-15T05:21:54.000Z",
+      "checksum": "907eb5870f5413afb4745400b11f2ada",
+      "folder": false
+    },
+    {
+      "id": "1SRRRT4sYVUnxLgy1SguTAlTVp9_ceDns",
+      "parent_id": "1s-hW-iwalYPko5AbI1ylQX2be4J_qMr-",
+      "name": "QUẢN TRỊ DỰA VÀO TRI THỨC.pdf",
+      "mime": "application/pdf",
+      "size": 1572900,
+      "modified": "2026-08-15T05:21:52.000Z",
+      "checksum": "28e1d55660ea8cd7b9c3d686020e0028",
+      "folder": false
+    }
+  ]
+}

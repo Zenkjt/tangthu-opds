@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1OGE11ftEBxeJoxGj21uxEfyrW2-dveP5",
+  "page": 1,
+  "items": [
+    {
+      "id": "1H6a5uAUOO1omuOF6ccbwVKOKe4BFb2U4",
+      "parent_id": "1OGE11ftEBxeJoxGj21uxEfyrW2-dveP5",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1896,
+      "modified": "2026-08-15T04:17:36.000Z",
+      "checksum": "d5c8d7e027fd3a448769a2de6d779329",
+      "folder": false
+    },
+    {
+      "id": "16TJ_BUK_xCUeZnPdZrwTynAlbS0E1ujn",
+      "parent_id": "1OGE11ftEBxeJoxGj21uxEfyrW2-dveP5",
+      "name": "NHỮNG BÀI HỌC TỪ THIÊN NHIÊN.epub",
+      "mime": "application/epub+zip",
+      "size": 266351,
+      "modified": "2026-08-15T04:17:42.000Z",
+      "checksum": "9473e7ca43949cd8aa0e534022d50e65",
+      "folder": false
+    },
+    {
+      "id": "16YOLxtULG5bARLF0GlIis2Zdjenenrad",
+      "parent_id": "1OGE11ftEBxeJoxGj21uxEfyrW2-dveP5",
+      "name": "NHỮNG BÀI HỌC TỪ THIÊN NHIÊN.pdf",
+      "mime": "application/pdf",
+      "size": 591400,
+      "modified": "2026-08-15T04:17:40.000Z",
+      "checksum": "4ec34099513b852c7960fc1a50bbff96",
+      "folder": false
+    }
+  ]
+}

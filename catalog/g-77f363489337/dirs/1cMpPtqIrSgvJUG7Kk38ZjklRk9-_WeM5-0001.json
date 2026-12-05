@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1cMpPtqIrSgvJUG7Kk38ZjklRk9-_WeM5",
+  "page": 1,
+  "items": [
+    {
+      "id": "1h2UdFqxStvGpMqAP-QK1tV4uL93yk0bX",
+      "parent_id": "1cMpPtqIrSgvJUG7Kk38ZjklRk9-_WeM5",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 14593,
+      "modified": "2026-08-15T05:17:04.000Z",
+      "checksum": "571aa9541e769600de80ec06a7de895a",
+      "folder": false
+    },
+    {
+      "id": "13yIIdl4y45InnsmO10MDKuVO6WMLxWtp",
+      "parent_id": "1cMpPtqIrSgvJUG7Kk38ZjklRk9-_WeM5",
+      "name": "KHI BONG BÓNG VỠ.epub",
+      "mime": "application/epub+zip",
+      "size": 519003,
+      "modified": "2026-08-15T05:17:12.000Z",
+      "checksum": "a0af834f5f56367b16cc77505e36e7b7",
+      "folder": false
+    },
+    {
+      "id": "1Zc0-7B2ldhU9hFImQ5u9H47REF_y4ms-",
+      "parent_id": "1cMpPtqIrSgvJUG7Kk38ZjklRk9-_WeM5",
+      "name": "KHI BONG BÓNG VỠ.pdf",
+      "mime": "application/pdf",
+      "size": 1404351,
+      "modified": "2026-08-15T05:17:09.000Z",
+      "checksum": "357dcc3140eb2035f17bc4e7c90af58b",
+      "folder": false
+    }
+  ]
+}

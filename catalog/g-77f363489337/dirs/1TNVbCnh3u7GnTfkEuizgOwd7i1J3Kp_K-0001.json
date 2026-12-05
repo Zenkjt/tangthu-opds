@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1TNVbCnh3u7GnTfkEuizgOwd7i1J3Kp_K",
+  "page": 1,
+  "items": [
+    {
+      "id": "1mmAeU23sYM706vBu9jM2UxYHDrDPRKU8",
+      "parent_id": "1TNVbCnh3u7GnTfkEuizgOwd7i1J3Kp_K",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 650,
+      "modified": "2026-08-15T04:54:54.000Z",
+      "checksum": "2c812d0f5e2251c2da19cd3f3d9f57d5",
+      "folder": false
+    },
+    {
+      "id": "1AxigLKjhleggmU1f5zJVNHa69hcgI0Lr",
+      "parent_id": "1TNVbCnh3u7GnTfkEuizgOwd7i1J3Kp_K",
+      "name": "KỂ CHUYỆN CÁC VUA NGUYỄN.epub",
+      "mime": "application/epub+zip",
+      "size": 1653697,
+      "modified": "2026-08-15T04:55:01.000Z",
+      "checksum": "7156d08e2bbed45c9f4121228fb4410c",
+      "folder": false
+    },
+    {
+      "id": "1Vtowp-m4BDJi5UfcCvX-8-VfJcIX-GZ7",
+      "parent_id": "1TNVbCnh3u7GnTfkEuizgOwd7i1J3Kp_K",
+      "name": "KỂ CHUYỆN CÁC VUA NGUYỄN.pdf",
+      "mime": "application/pdf",
+      "size": 1645684,
+      "modified": "2026-08-15T04:54:58.000Z",
+      "checksum": "f3ddbcc4cfef4d31a2b3ad819c8d733e",
+      "folder": false
+    }
+  ]
+}

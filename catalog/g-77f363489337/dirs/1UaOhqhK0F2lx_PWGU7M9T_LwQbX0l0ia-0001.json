@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1UaOhqhK0F2lx_PWGU7M9T_LwQbX0l0ia",
+  "page": 1,
+  "items": [
+    {
+      "id": "1UDAJ7etfmAqy9r8qgP5361KllHKdhTx2",
+      "parent_id": "1UaOhqhK0F2lx_PWGU7M9T_LwQbX0l0ia",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4714,
+      "modified": "2026-08-15T05:13:08.000Z",
+      "checksum": "60b8c37716f64d8a27d556e785189a61",
+      "folder": false
+    },
+    {
+      "id": "1bqkn1OyUHJC5gPuedAXmezBZTbP2iJ_E",
+      "parent_id": "1UaOhqhK0F2lx_PWGU7M9T_LwQbX0l0ia",
+      "name": "GIẢI PHÁP ĐỘT PHÁ.epub",
+      "mime": "application/epub+zip",
+      "size": 260660,
+      "modified": "2026-08-15T05:13:13.000Z",
+      "checksum": "d05d755b14942f09eeb4d9021fce20f4",
+      "folder": false
+    },
+    {
+      "id": "1kpZnjK_xJHQZLGwE6GOlcYHTiNtEclei",
+      "parent_id": "1UaOhqhK0F2lx_PWGU7M9T_LwQbX0l0ia",
+      "name": "GIẢI PHÁP ĐỘT PHÁ.pdf",
+      "mime": "application/pdf",
+      "size": 295179,
+      "modified": "2026-08-15T05:13:11.000Z",
+      "checksum": "198bb0c6bdd83a5d45a29bb373b65322",
+      "folder": false
+    }
+  ]
+}

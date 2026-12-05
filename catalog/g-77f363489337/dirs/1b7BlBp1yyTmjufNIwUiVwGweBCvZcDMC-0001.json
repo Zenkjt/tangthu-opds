@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1b7BlBp1yyTmjufNIwUiVwGweBCvZcDMC",
+  "page": 1,
+  "items": [
+    {
+      "id": "1XYh086sFnh9eFZZDwW4YWojVkYjQN8Ce",
+      "parent_id": "1b7BlBp1yyTmjufNIwUiVwGweBCvZcDMC",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3591,
+      "modified": "2026-08-15T05:39:26.000Z",
+      "checksum": "3d1e35f0f9a45575685564c502ecc0c1",
+      "folder": false
+    },
+    {
+      "id": "1kut-z9IRKmj8c-8NtJ86-aC4DQrgaPkw",
+      "parent_id": "1b7BlBp1yyTmjufNIwUiVwGweBCvZcDMC",
+      "name": "MARKETING ĐỘT PHÁ.epub",
+      "mime": "application/epub+zip",
+      "size": 1554901,
+      "modified": "2026-08-15T05:39:36.000Z",
+      "checksum": "0ffb0c91e1e9c4bc81b88dd0e4736e20",
+      "folder": false
+    },
+    {
+      "id": "1vJ55isVDH5L99vK5I77ftqhKCLhsjwiu",
+      "parent_id": "1b7BlBp1yyTmjufNIwUiVwGweBCvZcDMC",
+      "name": "MARKETING ĐỘT PHÁ.pdf",
+      "mime": "application/pdf",
+      "size": 2038825,
+      "modified": "2026-08-15T05:39:33.000Z",
+      "checksum": "d92c60396da8fe5dcdf968a397318804",
+      "folder": false
+    }
+  ]
+}

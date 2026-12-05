@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1bRbthEbyeijMXjvdFq6DoiPACMiXohTQ",
+  "page": 1,
+  "items": [
+    {
+      "id": "1POfwm_Kih8OgxHZkzcRgvF-LqBN-bcel",
+      "parent_id": "1bRbthEbyeijMXjvdFq6DoiPACMiXohTQ",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 9926,
+      "modified": "2026-08-15T04:26:59.000Z",
+      "checksum": "d74e02fb03a19f8d7168c701702528c9",
+      "folder": false
+    },
+    {
+      "id": "1Gku-7atNBn9W5Xine3dcibDO8ONx0nCI",
+      "parent_id": "1bRbthEbyeijMXjvdFq6DoiPACMiXohTQ",
+      "name": "HƯNG ĐẠO VƯƠNG.epub",
+      "mime": "application/epub+zip",
+      "size": 547315,
+      "modified": "2026-08-15T04:27:06.000Z",
+      "checksum": "cac435ddc9473fa7169f31a7db3ae614",
+      "folder": false
+    },
+    {
+      "id": "1LpFVuW06hRSIBTi2p45bTm_SWf4VJxr7",
+      "parent_id": "1bRbthEbyeijMXjvdFq6DoiPACMiXohTQ",
+      "name": "HƯNG ĐẠO VƯƠNG.pdf",
+      "mime": "application/pdf",
+      "size": 730640,
+      "modified": "2026-08-15T04:27:04.000Z",
+      "checksum": "4c0cff3a93a9adeaa6e72ef6ede6fa9b",
+      "folder": false
+    }
+  ]
+}

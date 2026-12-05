@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1fSabVkzv6ass_xBtTCnVDvX6bdurejS6",
+  "page": 1,
+  "items": [
+    {
+      "id": "1oJFMSds_Ig6KhBQk5P3R9aZbnNH2QMJI",
+      "parent_id": "1fSabVkzv6ass_xBtTCnVDvX6bdurejS6",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 8483,
+      "modified": "2026-08-15T12:07:48.000Z",
+      "checksum": "2f110bc8cfd42e21d4fd7754cee81f42",
+      "folder": false
+    },
+    {
+      "id": "1WvAwZwfJCyM5y0x9eceepLFN14tqbtWk",
+      "parent_id": "1fSabVkzv6ass_xBtTCnVDvX6bdurejS6",
+      "name": "ĐIỀU KỲ DIỆU CỦA NHỊN ĂN.epub",
+      "mime": "application/epub+zip",
+      "size": 255315,
+      "modified": "2026-08-15T12:07:54.000Z",
+      "checksum": "f3e17d9fc9b0111e9a89daef22593c43",
+      "folder": false
+    },
+    {
+      "id": "1RKwQrLp_vtgBzwMYdpiHPT_eXLbBKvBn",
+      "parent_id": "1fSabVkzv6ass_xBtTCnVDvX6bdurejS6",
+      "name": "ĐIỀU KỲ DIỆU CỦA NHỊN ĂN.pdf",
+      "mime": "application/pdf",
+      "size": 801622,
+      "modified": "2026-08-15T12:07:52.000Z",
+      "checksum": "42db60b865af07eec6123ecce18d3096",
+      "folder": false
+    }
+  ]
+}

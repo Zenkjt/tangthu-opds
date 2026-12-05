@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1MkXZn8scKj-bmnrfgQAuTA4xVqS57BOO",
+  "page": 1,
+  "items": [
+    {
+      "id": "1EbzZGkbxIe1otrAtLmnaEaEadDNEPVWd",
+      "parent_id": "1MkXZn8scKj-bmnrfgQAuTA4xVqS57BOO",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1603,
+      "modified": "2026-08-15T04:47:31.000Z",
+      "checksum": "4dd1d5a3349fb35eaf14f18f9485e3a8",
+      "folder": false
+    },
+    {
+      "id": "1qpbdvg9fNbXh9GdrYE6Qd3R8qNP_T-JB",
+      "parent_id": "1MkXZn8scKj-bmnrfgQAuTA4xVqS57BOO",
+      "name": "NGHỆ THUẬT ĐÀM PHÁN.epub",
+      "mime": "application/epub+zip",
+      "size": 505691,
+      "modified": "2026-08-15T04:47:40.000Z",
+      "checksum": "74425635d8168d46c9917c71d6808cc1",
+      "folder": false
+    },
+    {
+      "id": "1TNWi5gEbclt-SSzgXBfGu3A949jaggT5",
+      "parent_id": "1MkXZn8scKj-bmnrfgQAuTA4xVqS57BOO",
+      "name": "NGHỆ THUẬT ĐÀM PHÁN.pdf",
+      "mime": "application/pdf",
+      "size": 1159861,
+      "modified": "2026-08-15T04:47:37.000Z",
+      "checksum": "e81a988eeb4dd58b1108e0a89ae17201",
+      "folder": false
+    }
+  ]
+}

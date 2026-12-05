@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1lPghiLXOP5FNs05oUqVl_05H4GIa0Lkc",
+  "page": 1,
+  "items": [
+    {
+      "id": "1XE6SsZXef8a4vcR74dqWfOEayQQ4V-29",
+      "parent_id": "1lPghiLXOP5FNs05oUqVl_05H4GIa0Lkc",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1989,
+      "modified": "2026-08-15T04:45:06.000Z",
+      "checksum": "7072b3d6b824d2479d9a880c06c2203d",
+      "folder": false
+    },
+    {
+      "id": "1aD3IZLjvYb-N8_rqAj2ULStjW6917H_N",
+      "parent_id": "1lPghiLXOP5FNs05oUqVl_05H4GIa0Lkc",
+      "name": "TRUYỆN LỤC TỔ HUỆ NĂNG.epub",
+      "mime": "application/epub+zip",
+      "size": 267403,
+      "modified": "2026-08-15T04:45:12.000Z",
+      "checksum": "9cb252dbd235a7e589a79929561bd084",
+      "folder": false
+    },
+    {
+      "id": "1I8BHaWUkBh18b1YbthRN3MX5K745XvaE",
+      "parent_id": "1lPghiLXOP5FNs05oUqVl_05H4GIa0Lkc",
+      "name": "TRUYỆN LỤC TỔ HUỆ NĂNG.pdf",
+      "mime": "application/pdf",
+      "size": 545034,
+      "modified": "2026-08-15T04:45:09.000Z",
+      "checksum": "0e21d4af3411d7e878b071be41ec7cb3",
+      "folder": false
+    }
+  ]
+}

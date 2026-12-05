@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1QPkJDqIE9_3CuJeoP0yOi1eV-WudHfDy",
+  "page": 1,
+  "items": [
+    {
+      "id": "1hPsdX1ciUqPcJy3bnBLWbYMHfrOLncJ0",
+      "parent_id": "1QPkJDqIE9_3CuJeoP0yOi1eV-WudHfDy",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 6967,
+      "modified": "2026-08-15T12:08:14.000Z",
+      "checksum": "9cd4fcd0b62ac763ee3b1d34dc697805",
+      "folder": false
+    },
+    {
+      "id": "1wQeQTV12BbRtj3wZikqS7vSQbac_wlj3",
+      "parent_id": "1QPkJDqIE9_3CuJeoP0yOi1eV-WudHfDy",
+      "name": "KHOE BÀN CHÂN NHỎ.epub",
+      "mime": "application/epub+zip",
+      "size": 891994,
+      "modified": "2026-08-15T12:08:22.000Z",
+      "checksum": "b4f3b375d457eaab64dc24de5b8f5884",
+      "folder": false
+    },
+    {
+      "id": "1DwZkTWbcuDyIM0JpF00nvp3A1cmvrvdc",
+      "parent_id": "1QPkJDqIE9_3CuJeoP0yOi1eV-WudHfDy",
+      "name": "KHOE BÀN CHÂN NHỎ.pdf",
+      "mime": "application/pdf",
+      "size": 1585937,
+      "modified": "2026-08-15T12:08:20.000Z",
+      "checksum": "4d71e92493397b830580c35df87338d3",
+      "folder": false
+    }
+  ]
+}

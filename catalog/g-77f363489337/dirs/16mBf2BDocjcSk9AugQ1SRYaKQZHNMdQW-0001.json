@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "16mBf2BDocjcSk9AugQ1SRYaKQZHNMdQW",
+  "page": 1,
+  "items": [
+    {
+      "id": "1Y_noeMr_jQEqPXJV2PKvGx1U-XVkwM-6",
+      "parent_id": "16mBf2BDocjcSk9AugQ1SRYaKQZHNMdQW",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 5915,
+      "modified": "2026-08-15T12:07:30.000Z",
+      "checksum": "63b4a5ed1ad99c1c5719911aba76aa72",
+      "folder": false
+    },
+    {
+      "id": "13kMsU_iCJZCC54jqe3j-RLNS5w1g93UK",
+      "parent_id": "16mBf2BDocjcSk9AugQ1SRYaKQZHNMdQW",
+      "name": "TẠI SAO CẦN ĐƠN GIẢN.epub",
+      "mime": "application/epub+zip",
+      "size": 400519,
+      "modified": "2026-08-15T12:07:35.000Z",
+      "checksum": "4c4d5667a60148dd6a0cf725e72d4e8e",
+      "folder": false
+    },
+    {
+      "id": "1OPYtPF81YCpkxOg06Csg5hQ7PtHuZO8L",
+      "parent_id": "16mBf2BDocjcSk9AugQ1SRYaKQZHNMdQW",
+      "name": "TẠI SAO CẦN ĐƠN GIẢN.pdf",
+      "mime": "application/pdf",
+      "size": 400873,
+      "modified": "2026-08-15T12:07:33.000Z",
+      "checksum": "de2b4375b4b762cb43e1e1ef6f3aa87d",
+      "folder": false
+    }
+  ]
+}

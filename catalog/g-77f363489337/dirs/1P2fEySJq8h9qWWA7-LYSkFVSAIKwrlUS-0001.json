@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1P2fEySJq8h9qWWA7-LYSkFVSAIKwrlUS",
+  "page": 1,
+  "items": [
+    {
+      "id": "1EBTQos7UjoUNZEBXlDdCWxzzkrtmiCee",
+      "parent_id": "1P2fEySJq8h9qWWA7-LYSkFVSAIKwrlUS",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1291,
+      "modified": "2026-08-15T04:30:09.000Z",
+      "checksum": "8e3f02b4170984b2b8eb793e376182db",
+      "folder": false
+    },
+    {
+      "id": "15fofMYyd-dgXeFWPrsaH_oI9xtmcpIip",
+      "parent_id": "1P2fEySJq8h9qWWA7-LYSkFVSAIKwrlUS",
+      "name": "TAM QUỐC CHÍ - THỤC CHÍ.epub",
+      "mime": "application/epub+zip",
+      "size": 653401,
+      "modified": "2026-08-15T04:30:19.000Z",
+      "checksum": "27051de011a210f86460c8d181293143",
+      "folder": false
+    },
+    {
+      "id": "16MHbi_rvbpbFIqxQYCFPED62_bXqVFaW",
+      "parent_id": "1P2fEySJq8h9qWWA7-LYSkFVSAIKwrlUS",
+      "name": "TAM QUỐC CHÍ - THỤC CHÍ.pdf",
+      "mime": "application/pdf",
+      "size": 2282597,
+      "modified": "2026-08-15T04:30:17.000Z",
+      "checksum": "2c72471ff045cc8e6170e232c907ec02",
+      "folder": false
+    }
+  ]
+}

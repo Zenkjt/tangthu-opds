@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1NuJ-WXhCAnBErRepPdbvrdQ0jtHucE7z",
+  "page": 1,
+  "items": [
+    {
+      "id": "1LFADTX1R_c-KrhkzaQoofzvYWj7FeQkr",
+      "parent_id": "1NuJ-WXhCAnBErRepPdbvrdQ0jtHucE7z",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 6367,
+      "modified": "2026-08-15T04:29:02.000Z",
+      "checksum": "0e1516bff351032c844ad035bc560eb6",
+      "folder": false
+    },
+    {
+      "id": "1AfDVakXTM4NFF55JDRva7wu3aY3KbaVF",
+      "parent_id": "1NuJ-WXhCAnBErRepPdbvrdQ0jtHucE7z",
+      "name": "LÁ CỜ THÊU 6 CHỮ VÀNG.epub",
+      "mime": "application/epub+zip",
+      "size": 769320,
+      "modified": "2026-08-15T04:29:08.000Z",
+      "checksum": "4b518daf9d4aeda5a103965ee9bc9d74",
+      "folder": false
+    },
+    {
+      "id": "12b8eiOrRFfFgoLg5HYfCvDXCv8_P-2mh",
+      "parent_id": "1NuJ-WXhCAnBErRepPdbvrdQ0jtHucE7z",
+      "name": "LÁ CỜ THÊU 6 CHỮ VÀNG.pdf",
+      "mime": "application/pdf",
+      "size": 399676,
+      "modified": "2026-08-15T04:29:06.000Z",
+      "checksum": "bad5e11b81d1b2ebec2ad3a16da5563a",
+      "folder": false
+    }
+  ]
+}

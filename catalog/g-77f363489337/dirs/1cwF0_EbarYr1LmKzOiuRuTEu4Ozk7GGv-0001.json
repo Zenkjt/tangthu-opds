@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1cwF0_EbarYr1LmKzOiuRuTEu4Ozk7GGv",
+  "page": 1,
+  "items": [
+    {
+      "id": "1hS8hYPczby3wXLZ8StSpjIFxPDOoFvjg",
+      "parent_id": "1cwF0_EbarYr1LmKzOiuRuTEu4Ozk7GGv",
+      "name": "CHUYỆN CỦA CHE.epub",
+      "mime": "application/epub+zip",
+      "size": 629806,
+      "modified": "2026-08-15T04:45:53.000Z",
+      "checksum": "9fd1a5851c83072a6f536a1ecea668f1",
+      "folder": false
+    },
+    {
+      "id": "14MKOdlRBp8abq-CL6m1fNeD5azIWvdsN",
+      "parent_id": "1cwF0_EbarYr1LmKzOiuRuTEu4Ozk7GGv",
+      "name": "CHUYỆN CỦA CHE.pdf",
+      "mime": "application/pdf",
+      "size": 1451556,
+      "modified": "2026-08-15T04:45:50.000Z",
+      "checksum": "25e3fb46fede6a2069d28a5cc79d642d",
+      "folder": false
+    },
+    {
+      "id": "1ORo-QZHxL6f-JrVYsux7gocwoE01dF2m",
+      "parent_id": "1cwF0_EbarYr1LmKzOiuRuTEu4Ozk7GGv",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3923,
+      "modified": "2026-08-15T04:45:44.000Z",
+      "checksum": "adf801acd798f1bde4a9dd0b0fd7e557",
+      "folder": false
+    }
+  ]
+}

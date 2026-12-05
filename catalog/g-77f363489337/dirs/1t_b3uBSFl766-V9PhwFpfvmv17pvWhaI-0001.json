@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1t_b3uBSFl766-V9PhwFpfvmv17pvWhaI",
+  "page": 1,
+  "items": [
+    {
+      "id": "19raVojcIALCIb99AjJd4dXlCOOqwPRzl",
+      "parent_id": "1t_b3uBSFl766-V9PhwFpfvmv17pvWhaI",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4582,
+      "modified": "2026-08-15T04:33:52.000Z",
+      "checksum": "ca44e27bad6e9b671f49580a9e2a5cff",
+      "folder": false
+    },
+    {
+      "id": "1IrCo-vd4DwP6rXdCwibx-Dt4cx41J07v",
+      "parent_id": "1t_b3uBSFl766-V9PhwFpfvmv17pvWhaI",
+      "name": "HUYỀN THOẠI TÀU KHÔNG SỐ.epub",
+      "mime": "application/epub+zip",
+      "size": 461515,
+      "modified": "2026-08-15T04:34:00.000Z",
+      "checksum": "06ced6653e827afdafdb019ffe3b36be",
+      "folder": false
+    },
+    {
+      "id": "1oH_DLsNy9AWw3Chk31qy7WF1eqo3vEJp",
+      "parent_id": "1t_b3uBSFl766-V9PhwFpfvmv17pvWhaI",
+      "name": "HUYỀN THOẠI TÀU KHÔNG SỐ.pdf",
+      "mime": "application/pdf",
+      "size": 1233860,
+      "modified": "2026-08-15T04:33:58.000Z",
+      "checksum": "6aadacce1440c9ef7b22514a41b4f798",
+      "folder": false
+    }
+  ]
+}

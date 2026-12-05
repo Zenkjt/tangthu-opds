@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1MYK1DeujTPMaarxJK1ImJ-7Xrd-vAr0m",
+  "page": 1,
+  "items": [
+    {
+      "id": "1ggVAPbblV8KbLjXLgh0qtact5qUSn2WK",
+      "parent_id": "1MYK1DeujTPMaarxJK1ImJ-7Xrd-vAr0m",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3248,
+      "modified": "2026-08-15T04:40:53.000Z",
+      "checksum": "a41edf0f8b8ecb12479477cbf64b5e86",
+      "folder": false
+    },
+    {
+      "id": "1GhmbTkKLsCuji0wTMn4k5bfERrif5k9g",
+      "parent_id": "1MYK1DeujTPMaarxJK1ImJ-7Xrd-vAr0m",
+      "name": "TỂ TƯỚNG LƯU GÙ.epub",
+      "mime": "application/epub+zip",
+      "size": 687175,
+      "modified": "2026-08-15T04:41:01.000Z",
+      "checksum": "f9df03e4f6b7fd9c9af02373d9b8ff85",
+      "folder": false
+    },
+    {
+      "id": "1ZG3f5RjXuVLMo7ccpttbPjmJ661cU0ED",
+      "parent_id": "1MYK1DeujTPMaarxJK1ImJ-7Xrd-vAr0m",
+      "name": "TỂ TƯỚNG LƯU GÙ.pdf",
+      "mime": "application/pdf",
+      "size": 1630217,
+      "modified": "2026-08-15T04:40:58.000Z",
+      "checksum": "207dbbed383249f222a6e29e59ce52ea",
+      "folder": false
+    }
+  ]
+}

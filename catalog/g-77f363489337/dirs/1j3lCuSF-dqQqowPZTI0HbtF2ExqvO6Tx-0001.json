@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1j3lCuSF-dqQqowPZTI0HbtF2ExqvO6Tx",
+  "page": 1,
+  "items": [
+    {
+      "id": "1jEcKNLXsCx9Joi3iw2VA_hO44XVgeG6q",
+      "parent_id": "1j3lCuSF-dqQqowPZTI0HbtF2ExqvO6Tx",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2349,
+      "modified": "2026-08-15T11:41:05.000Z",
+      "checksum": "7b9ab3d6cbdbfa36e908796590681150",
+      "folder": false
+    },
+    {
+      "id": "18UXaOXygjLMA6YQfmiaJyLOE_v1CaA67",
+      "parent_id": "1j3lCuSF-dqQqowPZTI0HbtF2ExqvO6Tx",
+      "name": "NHỮNG BÀI HỌC CUỘC SỐNG.epub",
+      "mime": "application/epub+zip",
+      "size": 359241,
+      "modified": "2026-08-15T11:41:12.000Z",
+      "checksum": "bd16314ca6e9a9147d6d7545dc7cccff",
+      "folder": false
+    },
+    {
+      "id": "1VuYaw1pPZPiTto00JrcNBHjGSnFZfA8F",
+      "parent_id": "1j3lCuSF-dqQqowPZTI0HbtF2ExqvO6Tx",
+      "name": "NHỮNG BÀI HỌC CUỘC SỐNG.pdf",
+      "mime": "application/pdf",
+      "size": 299181,
+      "modified": "2026-08-15T11:41:09.000Z",
+      "checksum": "08fcf55035bac9bba77070ece65efb46",
+      "folder": false
+    }
+  ]
+}

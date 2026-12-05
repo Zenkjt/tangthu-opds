@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1bXrfwcbDIay8qBfyCORk6r91l5BnrAHa",
+  "page": 1,
+  "items": [
+    {
+      "id": "1FbB5XdmUtEF1iiLM40ayS1AxzmBTVmOu",
+      "parent_id": "1bXrfwcbDIay8qBfyCORk6r91l5BnrAHa",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 5826,
+      "modified": "2026-08-15T11:35:26.000Z",
+      "checksum": "38e32596c9b50264a8802e3a12f67eea",
+      "folder": false
+    },
+    {
+      "id": "1pG6-HJ_COwoI4SAJg1uGu0bix6dXKkUc",
+      "parent_id": "1bXrfwcbDIay8qBfyCORk6r91l5BnrAHa",
+      "name": "ÁNH VIÊN FROM ZERO TO HERO.epub",
+      "mime": "application/epub+zip",
+      "size": 1367607,
+      "modified": "2026-08-15T11:35:33.000Z",
+      "checksum": "34c7367d2b587e30fb8c6f0ffecdb710",
+      "folder": false
+    },
+    {
+      "id": "1S_-IC7SB7SZ7LBtUDdVR4lSJ1NSqsnyp",
+      "parent_id": "1bXrfwcbDIay8qBfyCORk6r91l5BnrAHa",
+      "name": "ÁNH VIÊN FROM ZERO TO HERO.pdf",
+      "mime": "application/pdf",
+      "size": 1867999,
+      "modified": "2026-08-15T11:35:31.000Z",
+      "checksum": "9f045561d4410c46b3b65bbbebe4a665",
+      "folder": false
+    }
+  ]
+}

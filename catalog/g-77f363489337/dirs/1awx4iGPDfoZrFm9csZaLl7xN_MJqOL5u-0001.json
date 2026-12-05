@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1awx4iGPDfoZrFm9csZaLl7xN_MJqOL5u",
+  "page": 1,
+  "items": [
+    {
+      "id": "1oUZ86OotcJrDDp8eglWotsSxusMu6rNx",
+      "parent_id": "1awx4iGPDfoZrFm9csZaLl7xN_MJqOL5u",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1481,
+      "modified": "2026-08-15T11:43:53.000Z",
+      "checksum": "ca656f4f3f88c316a29c6ae4220ae826",
+      "folder": false
+    },
+    {
+      "id": "1J_0OMdv0Z89l6JK51S7GtoU2_MKul1wx",
+      "parent_id": "1awx4iGPDfoZrFm9csZaLl7xN_MJqOL5u",
+      "name": "TÂM SỰ SÂU TỰ CHUYỆN.epub",
+      "mime": "application/epub+zip",
+      "size": 2066930,
+      "modified": "2026-08-15T11:44:01.000Z",
+      "checksum": "79660c5799102472b0e5691e19dd2c10",
+      "folder": false
+    },
+    {
+      "id": "1I9ux7ld58qzMGJQE59vFioldqFByXmIg",
+      "parent_id": "1awx4iGPDfoZrFm9csZaLl7xN_MJqOL5u",
+      "name": "TÂM SỰ SÂU TỰ CHUYỆN.pdf",
+      "mime": "application/pdf",
+      "size": 3489136,
+      "modified": "2026-08-15T11:43:58.000Z",
+      "checksum": "8bd0c7213efdccac93f4b6703c88b3dd",
+      "folder": false
+    }
+  ]
+}

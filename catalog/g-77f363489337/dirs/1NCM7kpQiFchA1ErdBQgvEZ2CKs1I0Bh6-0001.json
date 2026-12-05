@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1NCM7kpQiFchA1ErdBQgvEZ2CKs1I0Bh6",
+  "page": 1,
+  "items": [
+    {
+      "id": "1Pz0QVwa3cCf03l6xXgpmQRhQksFXbJyP",
+      "parent_id": "1NCM7kpQiFchA1ErdBQgvEZ2CKs1I0Bh6",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 9442,
+      "modified": "2026-08-15T04:28:44.000Z",
+      "checksum": "a574f8594061032f1dd4a192c08f5fba",
+      "folder": false
+    },
+    {
+      "id": "1E-ggEF1W0q89_zrZyR-l2AwCRUdA1ebb",
+      "parent_id": "1NCM7kpQiFchA1ErdBQgvEZ2CKs1I0Bh6",
+      "name": "ĐÊM HỘI LONG TRÌ.epub",
+      "mime": "application/epub+zip",
+      "size": 553799,
+      "modified": "2026-08-15T04:28:51.000Z",
+      "checksum": "f7ce0f43101c8d01002496e1012f5720",
+      "folder": false
+    },
+    {
+      "id": "1dPw6Vacb_98VJWCnkzQI2QojaKS_Mqvj",
+      "parent_id": "1NCM7kpQiFchA1ErdBQgvEZ2CKs1I0Bh6",
+      "name": "ĐÊM HỘI LONG TRÌ.pdf",
+      "mime": "application/pdf",
+      "size": 846166,
+      "modified": "2026-08-15T04:28:48.000Z",
+      "checksum": "25f3cab9bea9c35b6247a52ea1eb08c4",
+      "folder": false
+    }
+  ]
+}

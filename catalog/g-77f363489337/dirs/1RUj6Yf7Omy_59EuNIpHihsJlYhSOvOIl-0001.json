@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1RUj6Yf7Omy_59EuNIpHihsJlYhSOvOIl",
+  "page": 1,
+  "items": [
+    {
+      "id": "1Dwl6Tv_Wz3GSCSviHErKhUMItgsDfOyZ",
+      "parent_id": "1RUj6Yf7Omy_59EuNIpHihsJlYhSOvOIl",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 9087,
+      "modified": "2026-08-15T04:26:38.000Z",
+      "checksum": "f90de54c08f3cf94481e2c1d88e77228",
+      "folder": false
+    },
+    {
+      "id": "1b-2nFnZM9JS6QXzDp2cK_9Lm-6vUoSFA",
+      "parent_id": "1RUj6Yf7Omy_59EuNIpHihsJlYhSOvOIl",
+      "name": "THỦY HỬ.epub",
+      "mime": "application/epub+zip",
+      "size": 60009911,
+      "modified": "2026-08-15T04:28:42.000Z",
+      "checksum": "3fb9336b8293cc3e86f6cc176c368f8e",
+      "folder": false
+    },
+    {
+      "id": "1nMY9OaXNODuPc3a11KrtjilqPYSzeLft",
+      "parent_id": "1RUj6Yf7Omy_59EuNIpHihsJlYhSOvOIl",
+      "name": "THỦY HỬ.pdf",
+      "mime": "application/pdf",
+      "size": 66797199,
+      "modified": "2026-08-15T04:27:26.000Z",
+      "checksum": "a595c23c0b99362baf0620dcf5fcd5bd",
+      "folder": false
+    }
+  ]
+}

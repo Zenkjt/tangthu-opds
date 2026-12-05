@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1FJwc3CTS_71B6fh_mkRzFwL3eeUm28K8",
+  "page": 1,
+  "items": [
+    {
+      "id": "1yjOVmaUg5OzU9eiBeXdUMty8Nb44WkdO",
+      "parent_id": "1FJwc3CTS_71B6fh_mkRzFwL3eeUm28K8",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3404,
+      "modified": "2026-08-15T05:22:03.000Z",
+      "checksum": "8358905a150401876554ff780dd4f883",
+      "folder": false
+    },
+    {
+      "id": "1L05eT8_to0WJ6Y59ZFm4WypstDjvOvKG",
+      "parent_id": "1FJwc3CTS_71B6fh_mkRzFwL3eeUm28K8",
+      "name": "NHÀ MÁY GIA CÔNG TOÀN CẦU.epub",
+      "mime": "application/epub+zip",
+      "size": 471549,
+      "modified": "2026-08-15T05:22:09.000Z",
+      "checksum": "5c1fec201ddccd878255ba731f8b508b",
+      "folder": false
+    },
+    {
+      "id": "1Ku1-sX1CzeSwp5x6qQemxnA2_wtCdxV2",
+      "parent_id": "1FJwc3CTS_71B6fh_mkRzFwL3eeUm28K8",
+      "name": "NHÀ MÁY GIA CÔNG TOÀN CẦU.pdf",
+      "mime": "application/pdf",
+      "size": 877695,
+      "modified": "2026-08-15T05:22:06.000Z",
+      "checksum": "8fc9fcbfe8170ddfb08b14f5de9dd306",
+      "folder": false
+    }
+  ]
+}

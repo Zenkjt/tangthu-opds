@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1SGP5wS3H9B4-UMlxVeUBbuivJUVDk1pV",
+  "page": 1,
+  "items": [
+    {
+      "id": "1BkOR40YQNTyC8U7LYlleVGlqjwCweTC9",
+      "parent_id": "1SGP5wS3H9B4-UMlxVeUBbuivJUVDk1pV",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 5232,
+      "modified": "2026-08-15T11:58:17.000Z",
+      "checksum": "2b1dda6f21dbff1c0f084df66bfa4d95",
+      "folder": false
+    },
+    {
+      "id": "1xNKj01X6wqNnGXjNkhwj8usXQy04sF9Z",
+      "parent_id": "1SGP5wS3H9B4-UMlxVeUBbuivJUVDk1pV",
+      "name": "THOÁT KHỎI BẪY CẢM XÚC.epub",
+      "mime": "application/epub+zip",
+      "size": 640884,
+      "modified": "2026-08-15T11:58:24.000Z",
+      "checksum": "4eeb03c84b015e9e7643a64feb1bd2dc",
+      "folder": false
+    },
+    {
+      "id": "1KsUO7hRg9PTFk-MHCB550mwdaGvacyl_",
+      "parent_id": "1SGP5wS3H9B4-UMlxVeUBbuivJUVDk1pV",
+      "name": "THOÁT KHỎI BẪY CẢM XÚC.pdf",
+      "mime": "application/pdf",
+      "size": 2707487,
+      "modified": "2026-08-15T11:58:21.000Z",
+      "checksum": "fe33c6249f2a00dd0fde2d5c20f0856e",
+      "folder": false
+    }
+  ]
+}

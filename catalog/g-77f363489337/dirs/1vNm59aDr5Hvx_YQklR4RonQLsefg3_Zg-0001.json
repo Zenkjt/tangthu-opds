@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1vNm59aDr5Hvx_YQklR4RonQLsefg3_Zg",
+  "page": 1,
+  "items": [
+    {
+      "id": "1cxhEqk8rKhb5grbnKqMMRfQoxHCeaa0L",
+      "parent_id": "1vNm59aDr5Hvx_YQklR4RonQLsefg3_Zg",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1142,
+      "modified": "2026-08-15T04:44:20.000Z",
+      "checksum": "a5ce2d5703914d6c74cd3338b6e8ea20",
+      "folder": false
+    },
+    {
+      "id": "10O_ItNcrumE7nezjyHkBYesfNq4hNlSM",
+      "parent_id": "1vNm59aDr5Hvx_YQklR4RonQLsefg3_Zg",
+      "name": "VIỆT SỬ GIAI THOẠI.epub",
+      "mime": "application/epub+zip",
+      "size": 1206410,
+      "modified": "2026-08-15T04:44:34.000Z",
+      "checksum": "b573c7674aa18454d5a7eefb83418cb6",
+      "folder": false
+    },
+    {
+      "id": "1y_fRH4aqjnRuYpmjIJH_fYjB0jRS2Riu",
+      "parent_id": "1vNm59aDr5Hvx_YQklR4RonQLsefg3_Zg",
+      "name": "VIỆT SỬ GIAI THOẠI.pdf",
+      "mime": "application/pdf",
+      "size": 5194586,
+      "modified": "2026-08-15T04:44:31.000Z",
+      "checksum": "92982e7a82eb6996ff917ef89ace7d3f",
+      "folder": false
+    }
+  ]
+}

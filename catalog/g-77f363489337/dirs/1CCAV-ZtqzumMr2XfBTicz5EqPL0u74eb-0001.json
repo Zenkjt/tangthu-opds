@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1CCAV-ZtqzumMr2XfBTicz5EqPL0u74eb",
+  "page": 1,
+  "items": [
+    {
+      "id": "1P3ZyKrhx2w2R7AceFoDApmMIQ8UpKwYj",
+      "parent_id": "1CCAV-ZtqzumMr2XfBTicz5EqPL0u74eb",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2631,
+      "modified": "2026-08-15T16:29:51.000Z",
+      "checksum": "411c328079ff409ea744ba8b195cc3be",
+      "folder": false
+    },
+    {
+      "id": "1vJkWkvct0LHXFxM7tLdpnlWieykLqd68",
+      "parent_id": "1CCAV-ZtqzumMr2XfBTicz5EqPL0u74eb",
+      "name": "ĐỪNG BẮT TÔI YÊU EM.epub",
+      "mime": "application/epub+zip",
+      "size": 392678,
+      "modified": "2026-08-15T16:29:58.000Z",
+      "checksum": "e1dda5443d0b4aa955b93be673d4292e",
+      "folder": false
+    },
+    {
+      "id": "18ggDbnNrnBmrlWO-2gOqHqHDV8o6_tZF",
+      "parent_id": "1CCAV-ZtqzumMr2XfBTicz5EqPL0u74eb",
+      "name": "ĐỪNG BẮT TÔI YÊU EM.pdf",
+      "mime": "application/pdf",
+      "size": 740219,
+      "modified": "2026-08-15T16:29:55.000Z",
+      "checksum": "1929645c8b52c2166e9eeeef6749313e",
+      "folder": false
+    }
+  ]
+}

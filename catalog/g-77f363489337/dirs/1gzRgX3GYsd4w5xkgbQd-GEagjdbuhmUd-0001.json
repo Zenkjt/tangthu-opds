@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1gzRgX3GYsd4w5xkgbQd-GEagjdbuhmUd",
+  "page": 1,
+  "items": [
+    {
+      "id": "1hgVYfykfK_87vVMYn5Vt2po0aTgDNlUV",
+      "parent_id": "1gzRgX3GYsd4w5xkgbQd-GEagjdbuhmUd",
+      "name": "description.txt",
+      "mime": "video/mp2t",
+      "size": 1265,
+      "modified": "2026-08-15T04:18:40.000Z",
+      "checksum": "02c825b47bec6595024a60d6e1645762",
+      "folder": false
+    },
+    {
+      "id": "1GwGinRXeGwyBNABSoe-byTmLJA8ZbnPQ",
+      "parent_id": "1gzRgX3GYsd4w5xkgbQd-GEagjdbuhmUd",
+      "name": "SỔ TAY TRỒNG RAU AN TOÀN.epub",
+      "mime": "application/epub+zip",
+      "size": 1280588,
+      "modified": "2026-08-15T04:18:47.000Z",
+      "checksum": "ef194590031fa5fcb6b45b6b87ecf587",
+      "folder": false
+    },
+    {
+      "id": "1x2nrwi3SovOkwbXGpRVPpiPBcPO1FKE0",
+      "parent_id": "1gzRgX3GYsd4w5xkgbQd-GEagjdbuhmUd",
+      "name": "SỔ TAY TRỒNG RAU AN TOÀN.pdf",
+      "mime": "application/pdf",
+      "size": 918655,
+      "modified": "2026-08-15T04:18:44.000Z",
+      "checksum": "9e463463190812985de76303863caaa6",
+      "folder": false
+    }
+  ]
+}

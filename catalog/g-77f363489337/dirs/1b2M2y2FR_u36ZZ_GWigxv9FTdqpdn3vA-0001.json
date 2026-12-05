@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1b2M2y2FR_u36ZZ_GWigxv9FTdqpdn3vA",
+  "page": 1,
+  "items": [
+    {
+      "id": "1GVUNra5x9QNwQyxezOwv8Q6dr_4jAamB",
+      "parent_id": "1b2M2y2FR_u36ZZ_GWigxv9FTdqpdn3vA",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 478,
+      "modified": "2026-08-15T12:02:54.000Z",
+      "checksum": "2c7919e32d19292b7338a6cfe01add0f",
+      "folder": false
+    },
+    {
+      "id": "1-nEeMieI5BPuxbgl8R0Z1B9mRV-iKRKR",
+      "parent_id": "1b2M2y2FR_u36ZZ_GWigxv9FTdqpdn3vA",
+      "name": "HỎI LẠI CHÍNH MÌNH.epub",
+      "mime": "application/epub+zip",
+      "size": 407473,
+      "modified": "2026-08-15T12:02:59.000Z",
+      "checksum": "fe9297fbac80d387f5612ac01e913a80",
+      "folder": false
+    },
+    {
+      "id": "1q97Ts73eZFiAdrd3B5J6PSem_KrrNSpg",
+      "parent_id": "1b2M2y2FR_u36ZZ_GWigxv9FTdqpdn3vA",
+      "name": "HỎI LẠI CHÍNH MÌNH.pdf",
+      "mime": "application/pdf",
+      "size": 147864,
+      "modified": "2026-08-15T12:02:56.000Z",
+      "checksum": "783d01149e91158622d7e853aed937f0",
+      "folder": false
+    }
+  ]
+}

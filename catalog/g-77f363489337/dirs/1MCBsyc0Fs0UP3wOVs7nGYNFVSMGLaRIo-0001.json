@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1MCBsyc0Fs0UP3wOVs7nGYNFVSMGLaRIo",
+  "page": 1,
+  "items": [
+    {
+      "id": "1D-q86ECj7fHAdmm57cW1cvanS2zX-18Q",
+      "parent_id": "1MCBsyc0Fs0UP3wOVs7nGYNFVSMGLaRIo",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2586,
+      "modified": "2026-08-15T05:37:49.000Z",
+      "checksum": "8a95393ec5369ab1206ccac4c51a36c1",
+      "folder": false
+    },
+    {
+      "id": "12rZ0PqE_jHWSQcu4_Jsa6iwTV5GC2nFm",
+      "parent_id": "1MCBsyc0Fs0UP3wOVs7nGYNFVSMGLaRIo",
+      "name": "KHÁCH HÀNG MUỐN MUA GÌ.epub",
+      "mime": "application/epub+zip",
+      "size": 343500,
+      "modified": "2026-08-15T05:37:58.000Z",
+      "checksum": "e2a551bd6d5b37649e77653b9d5076b6",
+      "folder": false
+    },
+    {
+      "id": "1QAUZXMwMr-AtFVL5SmRboIau1I38_AaY",
+      "parent_id": "1MCBsyc0Fs0UP3wOVs7nGYNFVSMGLaRIo",
+      "name": "KHÁCH HÀNG MUỐN MUA GÌ.pdf",
+      "mime": "application/pdf",
+      "size": 10554335,
+      "modified": "2026-08-15T05:37:55.000Z",
+      "checksum": "50377307c4844df746ac020a8ffe4e9c",
+      "folder": false
+    }
+  ]
+}

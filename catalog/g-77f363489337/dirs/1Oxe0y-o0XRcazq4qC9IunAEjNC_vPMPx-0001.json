@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1Oxe0y-o0XRcazq4qC9IunAEjNC_vPMPx",
+  "page": 1,
+  "items": [
+    {
+      "id": "1UscEP8ZocLWCQf4sEQ5Zv6_MfjEa_rxL",
+      "parent_id": "1Oxe0y-o0XRcazq4qC9IunAEjNC_vPMPx",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 481,
+      "modified": "2026-08-15T04:43:56.000Z",
+      "checksum": "0192e9b21c8fc751074a84c398315242",
+      "folder": false
+    },
+    {
+      "id": "1wUqsoUXzs6au5BmPWojSm5bIL1ZignSy",
+      "parent_id": "1Oxe0y-o0XRcazq4qC9IunAEjNC_vPMPx",
+      "name": "DẪN LUẬN VỀ JUNG.epub",
+      "mime": "application/epub+zip",
+      "size": 1205900,
+      "modified": "2026-08-15T04:44:05.000Z",
+      "checksum": "f5a49c6a5b7c4b28c31c0a6adbe5a745",
+      "folder": false
+    },
+    {
+      "id": "1-myGfjNqyjVVMg9UiwnPxIyDzjs608Ty",
+      "parent_id": "1Oxe0y-o0XRcazq4qC9IunAEjNC_vPMPx",
+      "name": "DẪN LUẬN VỀ JUNG.pdf",
+      "mime": "application/pdf",
+      "size": 1583998,
+      "modified": "2026-08-15T04:44:01.000Z",
+      "checksum": "a096fd6942e2f7a1d28e37217ba59251",
+      "folder": false
+    }
+  ]
+}

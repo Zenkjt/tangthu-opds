@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1SG1_nhaHFXVvt14ktOAMK26svcYDG1Ce",
+  "page": 1,
+  "items": [
+    {
+      "id": "1nPsWURbZlOpKFRTqQk5JTeGojuWY3EUl",
+      "parent_id": "1SG1_nhaHFXVvt14ktOAMK26svcYDG1Ce",
+      "name": "CẨM NANG BÁN HÀNG.epub",
+      "mime": "application/epub+zip",
+      "size": 549535,
+      "modified": "2026-08-15T05:37:50.000Z",
+      "checksum": "9bdee5f409f4fed036024d5c60298b65",
+      "folder": false
+    },
+    {
+      "id": "18fdFU_8YhFwz3-QUCVpf-Uan3yOwL-kg",
+      "parent_id": "1SG1_nhaHFXVvt14ktOAMK26svcYDG1Ce",
+      "name": "CẨM NANG BÁN HÀNG.pdf",
+      "mime": "application/pdf",
+      "size": 817047,
+      "modified": "2026-08-15T05:37:47.000Z",
+      "checksum": "bb25fe8edcf00891292b17d02c9111c4",
+      "folder": false
+    },
+    {
+      "id": "1hFglS4vVDFdEdOMhy9CeV_kMfkuKQW63",
+      "parent_id": "1SG1_nhaHFXVvt14ktOAMK26svcYDG1Ce",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1337,
+      "modified": "2026-08-15T05:37:43.000Z",
+      "checksum": "5e6cc35d20183cb8decd3513411a3c0c",
+      "folder": false
+    }
+  ]
+}

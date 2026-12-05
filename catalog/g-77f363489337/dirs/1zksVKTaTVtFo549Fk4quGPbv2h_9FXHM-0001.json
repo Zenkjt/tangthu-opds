@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1zksVKTaTVtFo549Fk4quGPbv2h_9FXHM",
+  "page": 1,
+  "items": [
+    {
+      "id": "1-cEFcAfjOmeiVdD0i9IFQ_4SMGhNFHkh",
+      "parent_id": "1zksVKTaTVtFo549Fk4quGPbv2h_9FXHM",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1712,
+      "modified": "2026-08-15T04:34:02.000Z",
+      "checksum": "e19238c020ff910ca0bb8f40aa0069fa",
+      "folder": false
+    },
+    {
+      "id": "1-59eHebKc5inio2pGgepu3pSr55KJlrI",
+      "parent_id": "1zksVKTaTVtFo549Fk4quGPbv2h_9FXHM",
+      "name": "ĐẠI TẦN BÁ NGHIỆP.epub",
+      "mime": "application/epub+zip",
+      "size": 7052893,
+      "modified": "2026-08-15T04:34:19.000Z",
+      "checksum": "3b75b096b011706772cfe95d71631a74",
+      "folder": false
+    },
+    {
+      "id": "1PApYN8cuU7KPONo5LtUgZso_SMW8wdzH",
+      "parent_id": "1zksVKTaTVtFo549Fk4quGPbv2h_9FXHM",
+      "name": "ĐẠI TẦN BÁ NGHIỆP.pdf",
+      "mime": "application/pdf",
+      "size": 5984213,
+      "modified": "2026-08-15T04:34:10.000Z",
+      "checksum": "deaa68c9f49a2edc2d1937832b4faff0",
+      "folder": false
+    }
+  ]
+}

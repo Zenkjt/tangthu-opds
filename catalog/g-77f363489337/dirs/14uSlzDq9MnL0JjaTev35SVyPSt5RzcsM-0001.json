@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "14uSlzDq9MnL0JjaTev35SVyPSt5RzcsM",
+  "page": 1,
+  "items": [
+    {
+      "id": "1lu2YrRnEOLkDdzUY-2mQR4xe4pU6D5mB",
+      "parent_id": "14uSlzDq9MnL0JjaTev35SVyPSt5RzcsM",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1705,
+      "modified": "2026-08-15T05:18:01.000Z",
+      "checksum": "632ceea9947149f6ec10197b8fa1bbc8",
+      "folder": false
+    },
+    {
+      "id": "1uEjq-qMBfiDI8Rn4fxSL0LFoSgA0wV0K",
+      "parent_id": "14uSlzDq9MnL0JjaTev35SVyPSt5RzcsM",
+      "name": "TRÍ TUỆ TÀI CHÍNH.epub",
+      "mime": "application/epub+zip",
+      "size": 498317,
+      "modified": "2026-08-15T05:18:07.000Z",
+      "checksum": "02d2dda718f7bae9873da16d9a922cff",
+      "folder": false
+    },
+    {
+      "id": "1gtr8co4DncjjKEyxJLtU2cvKQCarCAyJ",
+      "parent_id": "14uSlzDq9MnL0JjaTev35SVyPSt5RzcsM",
+      "name": "TRÍ TUỆ TÀI CHÍNH.pdf",
+      "mime": "application/pdf",
+      "size": 966540,
+      "modified": "2026-08-15T05:18:05.000Z",
+      "checksum": "c54c252adb304b763ad3e3ad694f8127",
+      "folder": false
+    }
+  ]
+}

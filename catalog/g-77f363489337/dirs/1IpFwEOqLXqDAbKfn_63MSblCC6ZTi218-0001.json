@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1IpFwEOqLXqDAbKfn_63MSblCC6ZTi218",
+  "page": 1,
+  "items": [
+    {
+      "id": "1pnMSOXJpqprTyA6-cVemZa1ZV8kgDZ6T",
+      "parent_id": "1IpFwEOqLXqDAbKfn_63MSblCC6ZTi218",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3163,
+      "modified": "2026-08-15T04:42:01.000Z",
+      "checksum": "40ad4b58dabf0dc71ee02fa294ef84d6",
+      "folder": false
+    },
+    {
+      "id": "1G7pRsNlhZvdvhXLLvc4sXgvPw-Kd3ny8",
+      "parent_id": "1IpFwEOqLXqDAbKfn_63MSblCC6ZTi218",
+      "name": "PATTON - DANH TƯỚNG THIẾT GIÁP HOA KỲ.epub",
+      "mime": "application/epub+zip",
+      "size": 483239,
+      "modified": "2026-08-15T04:42:08.000Z",
+      "checksum": "88ea5970d28ad0211362b2db27cbbbd9",
+      "folder": false
+    },
+    {
+      "id": "1tvZx2VK3d5NnR6JCv6DMkz8numYLrGHg",
+      "parent_id": "1IpFwEOqLXqDAbKfn_63MSblCC6ZTi218",
+      "name": "PATTON - DANH TƯỚNG THIẾT GIÁP HOA KỲ.pdf",
+      "mime": "application/pdf",
+      "size": 959379,
+      "modified": "2026-08-15T04:42:05.000Z",
+      "checksum": "8fc5a388bcbd284596c58dd3bd7f0949",
+      "folder": false
+    }
+  ]
+}

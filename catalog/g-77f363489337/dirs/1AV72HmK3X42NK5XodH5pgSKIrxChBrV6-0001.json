@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1AV72HmK3X42NK5XodH5pgSKIrxChBrV6",
+  "page": 1,
+  "items": [
+    {
+      "id": "1AAvYPFFDuZ4PsLAvHQWomQHMxABySgEf",
+      "parent_id": "1AV72HmK3X42NK5XodH5pgSKIrxChBrV6",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3301,
+      "modified": "2026-08-15T04:41:40.000Z",
+      "checksum": "eb61e09103b8a3918f5ed01e13684642",
+      "folder": false
+    },
+    {
+      "id": "1gF2BA1wr1amZuahOIzpTJUr4oW2oMVGt",
+      "parent_id": "1AV72HmK3X42NK5XodH5pgSKIrxChBrV6",
+      "name": "SI MÊ VÀ LIỀU LĨNH.epub",
+      "mime": "application/epub+zip",
+      "size": 607101,
+      "modified": "2026-08-15T04:41:47.000Z",
+      "checksum": "c95e899f876457b96fed997d867d15ea",
+      "folder": false
+    },
+    {
+      "id": "1lfAvTjuvB0LJbXnNvWJuoQ32H_GBbNlT",
+      "parent_id": "1AV72HmK3X42NK5XodH5pgSKIrxChBrV6",
+      "name": "SI MÊ VÀ LIỀU LĨNH.pdf",
+      "mime": "application/pdf",
+      "size": 1438210,
+      "modified": "2026-08-15T04:41:45.000Z",
+      "checksum": "eabcb8994b2f299233831777f9788be5",
+      "folder": false
+    }
+  ]
+}

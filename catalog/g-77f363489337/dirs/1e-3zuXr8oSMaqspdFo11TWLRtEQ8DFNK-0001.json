@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1e-3zuXr8oSMaqspdFo11TWLRtEQ8DFNK",
+  "page": 1,
+  "items": [
+    {
+      "id": "1S1u_H6VRV3pIm3liA_pgY4lGcVlXZuz4",
+      "parent_id": "1e-3zuXr8oSMaqspdFo11TWLRtEQ8DFNK",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2558,
+      "modified": "2026-08-15T11:39:08.000Z",
+      "checksum": "2066e6668d78ee41442241f4ae8c1960",
+      "folder": false
+    },
+    {
+      "id": "1KIkhEw8RCyifTzauvXkzxtngYdNy-Iwx",
+      "parent_id": "1e-3zuXr8oSMaqspdFo11TWLRtEQ8DFNK",
+      "name": "LÃO TỬ ĐẠO ĐỨC KINH.epub",
+      "mime": "application/epub+zip",
+      "size": 450702,
+      "modified": "2026-08-15T11:39:15.000Z",
+      "checksum": "a0de0d48e2e506ac0ab2efaef1bd79cf",
+      "folder": false
+    },
+    {
+      "id": "1kNDucqE4r43SqMC3fNmpU3DtIRVUGvYo",
+      "parent_id": "1e-3zuXr8oSMaqspdFo11TWLRtEQ8DFNK",
+      "name": "LÃO TỬ ĐẠO ĐỨC KINH.pdf",
+      "mime": "application/pdf",
+      "size": 2401957,
+      "modified": "2026-08-15T11:39:12.000Z",
+      "checksum": "a268bcabfe4ae85a7e9b105279c62af3",
+      "folder": false
+    }
+  ]
+}

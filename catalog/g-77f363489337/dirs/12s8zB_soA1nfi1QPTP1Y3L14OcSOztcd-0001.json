@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "12s8zB_soA1nfi1QPTP1Y3L14OcSOztcd",
+  "page": 1,
+  "items": [
+    {
+      "id": "15BPdIBogkDxZxOwXD4lpKE0ZbCI4NirW",
+      "parent_id": "12s8zB_soA1nfi1QPTP1Y3L14OcSOztcd",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2772,
+      "modified": "2026-08-15T14:50:54.000Z",
+      "checksum": "c6918007064213d3e045bffcbd80a2fd",
+      "folder": false
+    },
+    {
+      "id": "17nhHRZlGN00cEeFOcGv-B5orBYr6OBer",
+      "parent_id": "12s8zB_soA1nfi1QPTP1Y3L14OcSOztcd",
+      "name": "ĐI TÌM NEMO.epub",
+      "mime": "application/epub+zip",
+      "size": 544162,
+      "modified": "2026-08-15T14:50:59.000Z",
+      "checksum": "a8936cbe101d5ca86bbb9e05145f680b",
+      "folder": false
+    },
+    {
+      "id": "1eZ1ZLQa840TtRpyF-pLJzyz3KroCtRpK",
+      "parent_id": "12s8zB_soA1nfi1QPTP1Y3L14OcSOztcd",
+      "name": "ĐI TÌM NEMO.pdf",
+      "mime": "application/pdf",
+      "size": 531015,
+      "modified": "2026-08-15T14:50:57.000Z",
+      "checksum": "4657dafc2b385618f2d14cf160d18861",
+      "folder": false
+    }
+  ]
+}

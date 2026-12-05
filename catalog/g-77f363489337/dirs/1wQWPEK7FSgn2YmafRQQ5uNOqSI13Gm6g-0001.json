@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1wQWPEK7FSgn2YmafRQQ5uNOqSI13Gm6g",
+  "page": 1,
+  "items": [
+    {
+      "id": "15rBIgw9ICrsg4lWWsBLhywVs08ks0tW-",
+      "parent_id": "1wQWPEK7FSgn2YmafRQQ5uNOqSI13Gm6g",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3059,
+      "modified": "2026-08-15T05:22:05.000Z",
+      "checksum": "6db91b4459310211ee9c8fa646fbdb36",
+      "folder": false
+    },
+    {
+      "id": "1R1hRnWHMl6BBIR7G3E3eOfNwvcjt9oiJ",
+      "parent_id": "1wQWPEK7FSgn2YmafRQQ5uNOqSI13Gm6g",
+      "name": "NGHĨ ĐÚNG NHẮM TRÚNG.epub",
+      "mime": "application/epub+zip",
+      "size": 454328,
+      "modified": "2026-08-15T05:22:12.000Z",
+      "checksum": "fe53a3d9f0c9bb3bdb55b505af2f44c2",
+      "folder": false
+    },
+    {
+      "id": "13Yjlj2H4QSRrLkRqk1LTltxldGBrqvXk",
+      "parent_id": "1wQWPEK7FSgn2YmafRQQ5uNOqSI13Gm6g",
+      "name": "NGHĨ ĐÚNG NHẮM TRÚNG.pdf",
+      "mime": "application/pdf",
+      "size": 1819307,
+      "modified": "2026-08-15T05:22:10.000Z",
+      "checksum": "ce782e9f88ec94a187cc0d78cba6c142",
+      "folder": false
+    }
+  ]
+}

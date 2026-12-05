@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1DDWhajZK76p9DA1FEZ8eMKOG0QPqtUmv",
+  "page": 1,
+  "items": [
+    {
+      "id": "1_h5TvF8WFQTadvn61by2RorOg5GGPETg",
+      "parent_id": "1DDWhajZK76p9DA1FEZ8eMKOG0QPqtUmv",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4874,
+      "modified": "2026-08-15T04:33:17.000Z",
+      "checksum": "dfed297a06bfffef1a66a577bc2160f5",
+      "folder": false
+    },
+    {
+      "id": "1vNb25T0sD4ihsiZuokY8ooDy2RzKZRdw",
+      "parent_id": "1DDWhajZK76p9DA1FEZ8eMKOG0QPqtUmv",
+      "name": "LỬA YÊU THƯƠNG LỬA NGỤC TÙ.epub",
+      "mime": "application/epub+zip",
+      "size": 821970,
+      "modified": "2026-08-15T04:33:25.000Z",
+      "checksum": "8e07e9ab94683ad665c76a31cce6a0e6",
+      "folder": false
+    },
+    {
+      "id": "1QucUIwB9kbLbLPx7EOsVjBLAugVuU_mu",
+      "parent_id": "1DDWhajZK76p9DA1FEZ8eMKOG0QPqtUmv",
+      "name": "LỬA YÊU THƯƠNG LỬA NGỤC TÙ.pdf",
+      "mime": "application/pdf",
+      "size": 955488,
+      "modified": "2026-08-15T04:33:23.000Z",
+      "checksum": "a3657391f312e0d1c2f351c3e6ddce7e",
+      "folder": false
+    }
+  ]
+}

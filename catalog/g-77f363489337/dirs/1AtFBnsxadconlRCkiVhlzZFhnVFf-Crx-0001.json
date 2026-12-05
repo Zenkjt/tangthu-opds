@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1AtFBnsxadconlRCkiVhlzZFhnVFf-Crx",
+  "page": 1,
+  "items": [
+    {
+      "id": "1GbcZw1x0xozzruaYTqTNcn27uTWABMXr",
+      "parent_id": "1AtFBnsxadconlRCkiVhlzZFhnVFf-Crx",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1122,
+      "modified": "2026-08-15T11:34:58.000Z",
+      "checksum": "bd3b45cfcb60ee1ca79a7dc59330349a",
+      "folder": false
+    },
+    {
+      "id": "1xGaCYdpGZQf9CVEWvN1KTZCZbS9BQk4c",
+      "parent_id": "1AtFBnsxadconlRCkiVhlzZFhnVFf-Crx",
+      "name": "NGHỆ THUẬT SỐNG HÀNH THIỀN VIPASSANA.epub",
+      "mime": "application/epub+zip",
+      "size": 1388975,
+      "modified": "2026-08-15T11:35:05.000Z",
+      "checksum": "9139cecc645a96afcc123dfab55bbebd",
+      "folder": false
+    },
+    {
+      "id": "1E9KdyQkKdtfMksjUqQJt1vtGrh99hF8X",
+      "parent_id": "1AtFBnsxadconlRCkiVhlzZFhnVFf-Crx",
+      "name": "NGHỆ THUẬT SỐNG HÀNH THIỀN VIPASSANA.pdf",
+      "mime": "application/pdf",
+      "size": 1285886,
+      "modified": "2026-08-15T11:35:02.000Z",
+      "checksum": "136fdaa87c220cdc422db4f203624950",
+      "folder": false
+    }
+  ]
+}

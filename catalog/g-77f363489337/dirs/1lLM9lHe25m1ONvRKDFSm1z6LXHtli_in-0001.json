@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1lLM9lHe25m1ONvRKDFSm1z6LXHtli_in",
+  "page": 1,
+  "items": [
+    {
+      "id": "1x-m0IdEr_fPMAwoHeYJTXDL6-Jkq9ReQ",
+      "parent_id": "1lLM9lHe25m1ONvRKDFSm1z6LXHtli_in",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2001,
+      "modified": "2026-08-15T04:31:52.000Z",
+      "checksum": "13d269180a684eb9681db30a4db53fef",
+      "folder": false
+    },
+    {
+      "id": "1fH8gr-2qljUe-eF7wyz6C7eDpdvN2Bkv",
+      "parent_id": "1lLM9lHe25m1ONvRKDFSm1z6LXHtli_in",
+      "name": "HUYẾT CHIẾN BẠCH ĐẰNG.epub",
+      "mime": "application/epub+zip",
+      "size": 554194,
+      "modified": "2026-08-15T04:32:04.000Z",
+      "checksum": "0004ac9b6392d4935a189de632fbab0e",
+      "folder": false
+    },
+    {
+      "id": "1oII58QAP_v60OnrrnYJlN1aAFZ15NGSS",
+      "parent_id": "1lLM9lHe25m1ONvRKDFSm1z6LXHtli_in",
+      "name": "HUYẾT CHIẾN BẠCH ĐẰNG.pdf",
+      "mime": "application/pdf",
+      "size": 1984870,
+      "modified": "2026-08-15T04:32:01.000Z",
+      "checksum": "528899f6cbd74e4ce583de55e695dba9",
+      "folder": false
+    }
+  ]
+}

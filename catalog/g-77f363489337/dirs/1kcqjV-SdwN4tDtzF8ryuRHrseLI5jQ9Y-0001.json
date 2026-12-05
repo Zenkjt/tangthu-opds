@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1kcqjV-SdwN4tDtzF8ryuRHrseLI5jQ9Y",
+  "page": 1,
+  "items": [
+    {
+      "id": "1dmYvyFh51_AKZAuTmz7JF-gVoAmSNMth",
+      "parent_id": "1kcqjV-SdwN4tDtzF8ryuRHrseLI5jQ9Y",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3955,
+      "modified": "2026-08-15T04:35:17.000Z",
+      "checksum": "7a5069159e77110032b7d284d2ea9c72",
+      "folder": false
+    },
+    {
+      "id": "1xC1j9kW8LzFzRLvWFZ6OzFecbm0QGlvC",
+      "parent_id": "1kcqjV-SdwN4tDtzF8ryuRHrseLI5jQ9Y",
+      "name": "ĐỊNH TƯỜNG - XƯA VÀ NAY.epub",
+      "mime": "application/epub+zip",
+      "size": 1163304,
+      "modified": "2026-08-15T04:35:26.000Z",
+      "checksum": "6911bb87d7000c8053ba1d06c7dc69aa",
+      "folder": false
+    },
+    {
+      "id": "1ZuGnhtZls3oDy79_N5nJTSgLI42BlcIq",
+      "parent_id": "1kcqjV-SdwN4tDtzF8ryuRHrseLI5jQ9Y",
+      "name": "ĐỊNH TƯỜNG - XƯA VÀ NAY.pdf",
+      "mime": "application/pdf",
+      "size": 1966021,
+      "modified": "2026-08-15T04:35:23.000Z",
+      "checksum": "6ff9560bb47a70a6e1e20bc9337d6c51",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1awNEla7QEJZooHFiy7HNu9x6KiykvB6c",
+  "page": 1,
+  "items": [
+    {
+      "id": "1akjQjwbtqUtfUX4mpT-kxJjH-qe31qYB",
+      "parent_id": "1awNEla7QEJZooHFiy7HNu9x6KiykvB6c",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 6016,
+      "modified": "2026-08-15T04:45:57.000Z",
+      "checksum": "b3684e957e3002ef18b8b3ab5fdfc12e",
+      "folder": false
+    },
+    {
+      "id": "1yATxsB5wKGv8KXvS7DwfhFU55rWKXkYJ",
+      "parent_id": "1awNEla7QEJZooHFiy7HNu9x6KiykvB6c",
+      "name": "HỒI KÝ WINSTON SPENCER CHURCHILL.epub",
+      "mime": "application/epub+zip",
+      "size": 1290100,
+      "modified": "2026-08-15T04:46:37.000Z",
+      "checksum": "30e8abf247ea1dc4d8b8cf95b88b1d1c",
+      "folder": false
+    },
+    {
+      "id": "1CpMAmlqjNuwoknWrLYf8p0bU4oMWem4j",
+      "parent_id": "1awNEla7QEJZooHFiy7HNu9x6KiykvB6c",
+      "name": "HỒI KÝ WINSTON SPENCER CHURCHILL.pdf",
+      "mime": "application/pdf",
+      "size": 4646298,
+      "modified": "2026-08-15T04:46:31.000Z",
+      "checksum": "d526339583825f88b4c566491dc1d5f3",
+      "folder": false
+    }
+  ]
+}

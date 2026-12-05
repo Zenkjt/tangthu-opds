@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1PfZmcdhtbczvr5uwHYQ5r7xxw84xfGQz",
+  "page": 1,
+  "items": [
+    {
+      "id": "1br3v5LrHoBRM-UFUXP-8TiNFyiWdknJf",
+      "parent_id": "1PfZmcdhtbczvr5uwHYQ5r7xxw84xfGQz",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2348,
+      "modified": "2026-08-15T04:45:33.000Z",
+      "checksum": "a6a6c242bdc5ef6ba3ed0eb20f7840be",
+      "folder": false
+    },
+    {
+      "id": "18UqfIJL6odl9_3gSCigBco4vrSo0tCgJ",
+      "parent_id": "1PfZmcdhtbczvr5uwHYQ5r7xxw84xfGQz",
+      "name": "HỒI KÝ WINFRED BURCHETT.epub",
+      "mime": "application/epub+zip",
+      "size": 498506,
+      "modified": "2026-08-15T04:45:42.000Z",
+      "checksum": "5dd098d331f7c7783c6c6125e486819e",
+      "folder": false
+    },
+    {
+      "id": "1n9eb3OgTo62zQSRFiahUVizcuZ1Yt8qb",
+      "parent_id": "1PfZmcdhtbczvr5uwHYQ5r7xxw84xfGQz",
+      "name": "HỒI KÝ WINFRED BURCHETT.pdf",
+      "mime": "application/pdf",
+      "size": 862428,
+      "modified": "2026-08-15T04:45:40.000Z",
+      "checksum": "97a253a788686347f516fc92a5fa719b",
+      "folder": false
+    }
+  ]
+}

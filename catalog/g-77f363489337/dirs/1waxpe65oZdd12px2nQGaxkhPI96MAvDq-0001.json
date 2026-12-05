@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1waxpe65oZdd12px2nQGaxkhPI96MAvDq",
+  "page": 1,
+  "items": [
+    {
+      "id": "1TWKyHydKVM2F1EFTVvOlJ06OBAFi7KbS",
+      "parent_id": "1waxpe65oZdd12px2nQGaxkhPI96MAvDq",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2001,
+      "modified": "2026-08-15T05:37:23.000Z",
+      "checksum": "6695c946848669d86e67206401958fb5",
+      "folder": false
+    },
+    {
+      "id": "17nrSTR1fDT9I1ujSWnl_8XDZ0YX-E98F",
+      "parent_id": "1waxpe65oZdd12px2nQGaxkhPI96MAvDq",
+      "name": "PR LÀ SỐNG.epub",
+      "mime": "application/epub+zip",
+      "size": 386522,
+      "modified": "2026-08-15T05:37:30.000Z",
+      "checksum": "881c5e6b098e3a91666d7365d7da3eb4",
+      "folder": false
+    },
+    {
+      "id": "1a1jk-HehsoiTEpsRgR8qTDYuSLfQCw_g",
+      "parent_id": "1waxpe65oZdd12px2nQGaxkhPI96MAvDq",
+      "name": "PR LÀ SỐNG.pdf",
+      "mime": "application/pdf",
+      "size": 650378,
+      "modified": "2026-08-15T05:37:27.000Z",
+      "checksum": "7e3e173d3425377d5bf46f3dddaefce0",
+      "folder": false
+    }
+  ]
+}

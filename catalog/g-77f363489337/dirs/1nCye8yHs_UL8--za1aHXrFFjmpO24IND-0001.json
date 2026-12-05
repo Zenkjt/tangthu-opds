@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1nCye8yHs_UL8--za1aHXrFFjmpO24IND",
+  "page": 1,
+  "items": [
+    {
+      "id": "1gbjEJHe-UJqEzJyFzGpNaHOznhP7ALDa",
+      "parent_id": "1nCye8yHs_UL8--za1aHXrFFjmpO24IND",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3144,
+      "modified": "2026-08-15T04:30:59.000Z",
+      "checksum": "7119f614b7cb5eeb1664f4a10e21af92",
+      "folder": false
+    },
+    {
+      "id": "1vdHcL51HETaVOBpce8kAvzaDdT_OrVdA",
+      "parent_id": "1nCye8yHs_UL8--za1aHXrFFjmpO24IND",
+      "name": "HỒI KÝ LÝ QUANG DIỆU - CÂU CHUYỆN SINGAPORE.epub",
+      "mime": "application/epub+zip",
+      "size": 2648524,
+      "modified": "2026-08-15T04:31:15.000Z",
+      "checksum": "d4f05805b8072c961b2dfc13a3e99268",
+      "folder": false
+    },
+    {
+      "id": "1MXu2PnzhmAFqfvWUgyis25uaOMn9PzZu",
+      "parent_id": "1nCye8yHs_UL8--za1aHXrFFjmpO24IND",
+      "name": "HỒI KÝ LÝ QUANG DIỆU - CÂU CHUYỆN SINGAPORE.pdf",
+      "mime": "application/pdf",
+      "size": 4891573,
+      "modified": "2026-08-15T04:31:12.000Z",
+      "checksum": "d68f7686605d4b336dc28df3afee8a82",
+      "folder": false
+    }
+  ]
+}

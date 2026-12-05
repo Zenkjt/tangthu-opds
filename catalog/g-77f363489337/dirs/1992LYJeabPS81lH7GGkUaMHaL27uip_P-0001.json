@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1992LYJeabPS81lH7GGkUaMHaL27uip_P",
+  "page": 1,
+  "items": [
+    {
+      "id": "1fm8Si8kQ_dGq9bNPPFliRHUEf2-aqoLQ",
+      "parent_id": "1992LYJeabPS81lH7GGkUaMHaL27uip_P",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2626,
+      "modified": "2026-08-15T04:40:18.000Z",
+      "checksum": "8da6941a8ec8eb6c5c4ac282c316227c",
+      "folder": false
+    },
+    {
+      "id": "1_cYmUuB4UdNc1dX6AvpcP_c1x8Bn3YEY",
+      "parent_id": "1992LYJeabPS81lH7GGkUaMHaL27uip_P",
+      "name": "VIÊN MỠ BÒ.epub",
+      "mime": "application/epub+zip",
+      "size": 367897,
+      "modified": "2026-08-15T04:40:24.000Z",
+      "checksum": "8eed1f43b1fef2b817668f16dbd6492a",
+      "folder": false
+    },
+    {
+      "id": "1rAvkzRlu8iVWl0tvvk5UqmqOuh-mrRoG",
+      "parent_id": "1992LYJeabPS81lH7GGkUaMHaL27uip_P",
+      "name": "VIÊN MỠ BÒ.pdf",
+      "mime": "application/pdf",
+      "size": 233815,
+      "modified": "2026-08-15T04:40:21.000Z",
+      "checksum": "484be948877ce70b30b512fc9225e6a9",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1vEHbXL1064kjBahuvZDCozMsDsPAi63O",
+  "page": 1,
+  "items": [
+    {
+      "id": "1jiP76viWKwIBUe2RCbLyb6e9NV48otik",
+      "parent_id": "1vEHbXL1064kjBahuvZDCozMsDsPAi63O",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2473,
+      "modified": "2026-08-15T05:13:27.000Z",
+      "checksum": "d5c1a0f837b48c79a6ee64c02808dfcd",
+      "folder": false
+    },
+    {
+      "id": "1eFcMyd7cEP-M3VVLtnhpj483FOpmpDV7",
+      "parent_id": "1vEHbXL1064kjBahuvZDCozMsDsPAi63O",
+      "name": "HẸN BẠN TRÊN ĐỈNH THÀNH CÔNG.epub",
+      "mime": "application/epub+zip",
+      "size": 991053,
+      "modified": "2026-08-15T05:13:34.000Z",
+      "checksum": "a64503aff50696ef7d9af9eab2f45d37",
+      "folder": false
+    },
+    {
+      "id": "1c0dWV9xKSq4C_aUjkhYu01dPohvaIdXH",
+      "parent_id": "1vEHbXL1064kjBahuvZDCozMsDsPAi63O",
+      "name": "HẸN BẠN TRÊN ĐỈNH THÀNH CÔNG.pdf",
+      "mime": "application/pdf",
+      "size": 2703378,
+      "modified": "2026-08-15T05:13:31.000Z",
+      "checksum": "975466cdc82d4d3bb0aae50d4dfae905",
+      "folder": false
+    }
+  ]
+}

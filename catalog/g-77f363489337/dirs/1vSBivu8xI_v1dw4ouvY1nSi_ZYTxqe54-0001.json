@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1vSBivu8xI_v1dw4ouvY1nSi_ZYTxqe54",
+  "page": 1,
+  "items": [
+    {
+      "id": "1kwnTfqS0t9SdM886W_gy2V7Zgv4joJOo",
+      "parent_id": "1vSBivu8xI_v1dw4ouvY1nSi_ZYTxqe54",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3934,
+      "modified": "2026-08-15T11:40:03.000Z",
+      "checksum": "443dffd751eac809893d5d9a805480a1",
+      "folder": false
+    },
+    {
+      "id": "1boJpnSfjjUcf3cBnPx3qkGyDoDKUIH6f",
+      "parent_id": "1vSBivu8xI_v1dw4ouvY1nSi_ZYTxqe54",
+      "name": "MINDSET - TÂM LÝ HỌC THÀNH CÔNG.epub",
+      "mime": "application/epub+zip",
+      "size": 629215,
+      "modified": "2026-08-15T11:40:13.000Z",
+      "checksum": "6c79eea070124314eceb005e0fe96f10",
+      "folder": false
+    },
+    {
+      "id": "1QbCYj_aGBiTfl5VijFffYJecJI6Ts3K2",
+      "parent_id": "1vSBivu8xI_v1dw4ouvY1nSi_ZYTxqe54",
+      "name": "MINDSET - TÂM LÝ HỌC THÀNH CÔNG.pdf",
+      "mime": "application/pdf",
+      "size": 1579771,
+      "modified": "2026-08-15T11:40:10.000Z",
+      "checksum": "db804305215e8abb06ac44afc6ef5336",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1FuspqCurzJv0HeAX1qEiz-cEcc2PfNft",
+  "page": 1,
+  "items": [
+    {
+      "id": "1dSbiylOLiqCASib6Rf-MSXvJpKuCv4c7",
+      "parent_id": "1FuspqCurzJv0HeAX1qEiz-cEcc2PfNft",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 14505,
+      "modified": "2026-08-15T05:19:44.000Z",
+      "checksum": "5a51d882ad3b44c85735abe85f23b395",
+      "folder": false
+    },
+    {
+      "id": "11ftlIXLo5PX6T5FYVee_k1twEs0NlJN1",
+      "parent_id": "1FuspqCurzJv0HeAX1qEiz-cEcc2PfNft",
+      "name": "GIẢI QUYẾT NHỮNG THÁCH THỨC KHI GIA NHẬP WTO.epub",
+      "mime": "application/epub+zip",
+      "size": 555366,
+      "modified": "2026-08-15T05:19:51.000Z",
+      "checksum": "f48a6eed03a9e41df08bb51dddcf6bed",
+      "folder": false
+    },
+    {
+      "id": "1PgAjvgiC3ul70BsSRDIEHNHStonsbHJT",
+      "parent_id": "1FuspqCurzJv0HeAX1qEiz-cEcc2PfNft",
+      "name": "GIẢI QUYẾT NHỮNG THÁCH THỨC KHI GIA NHẬP WTO.pdf",
+      "mime": "application/pdf",
+      "size": 1458640,
+      "modified": "2026-08-15T05:19:48.000Z",
+      "checksum": "99fa979caea7f289f2f45810333b34ff",
+      "folder": false
+    }
+  ]
+}

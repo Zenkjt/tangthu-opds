@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1nFL8rIb9Er7C4irAF4PmPeRvJhw5pw93",
+  "page": 1,
+  "items": [
+    {
+      "id": "1zLR82j4K66qN5JnMsZUJAD4H8pjTzu40",
+      "parent_id": "1nFL8rIb9Er7C4irAF4PmPeRvJhw5pw93",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4061,
+      "modified": "2026-08-15T04:31:01.000Z",
+      "checksum": "a62a7c844f1bae7e6f303e1a8139c670",
+      "folder": false
+    },
+    {
+      "id": "1BcbbKPC-KOfMgGDs097KbtxEhhj4FAZS",
+      "parent_id": "1nFL8rIb9Er7C4irAF4PmPeRvJhw5pw93",
+      "name": "VĂN HỌC VIỆT NAM (1800-1945).epub",
+      "mime": "application/epub+zip",
+      "size": 485201,
+      "modified": "2026-08-15T04:31:09.000Z",
+      "checksum": "be5d52828733dbb98456d4ec682813d2",
+      "folder": false
+    },
+    {
+      "id": "1OpxjP8PENPCm1eCtkRH911IiIbbPDVZB",
+      "parent_id": "1nFL8rIb9Er7C4irAF4PmPeRvJhw5pw93",
+      "name": "VĂN HỌC VIỆT NAM (1800-1945).pdf",
+      "mime": "application/pdf",
+      "size": 869107,
+      "modified": "2026-08-15T04:31:06.000Z",
+      "checksum": "c74cc55920d5ef7e17952336492ecf6b",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1SMT32qmRHKTpdu7wGpV0GrTNXyEd2u9O",
+  "page": 1,
+  "items": [
+    {
+      "id": "1TwVfnxB0uipn2v-Ht5Xsejeh2zdZ5ic7",
+      "parent_id": "1SMT32qmRHKTpdu7wGpV0GrTNXyEd2u9O",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3266,
+      "modified": "2026-08-15T04:42:24.000Z",
+      "checksum": "0d3606cd731896fc3daea0383d6307a5",
+      "folder": false
+    },
+    {
+      "id": "1sz1fRPPDAJiBaSS28fzWlyw6R_JUSH_1",
+      "parent_id": "1SMT32qmRHKTpdu7wGpV0GrTNXyEd2u9O",
+      "name": "NHỮNG LỰC LƯỢNG ĐẶC NHIỆM THẾ GIỚI.epub",
+      "mime": "application/epub+zip",
+      "size": 869222,
+      "modified": "2026-08-15T04:42:31.000Z",
+      "checksum": "5416f0e39ea838fbab7b3bab35446e2d",
+      "folder": false
+    },
+    {
+      "id": "1DLoipjeH85xuuRasc4JcxcehOwPXr_x2",
+      "parent_id": "1SMT32qmRHKTpdu7wGpV0GrTNXyEd2u9O",
+      "name": "NHỮNG LỰC LƯỢNG ĐẶC NHIỆM THẾ GIỚI.pdf",
+      "mime": "application/pdf",
+      "size": 1658345,
+      "modified": "2026-08-15T04:42:29.000Z",
+      "checksum": "40fd5db63948e52e9c2f99fa96c21c51",
+      "folder": false
+    }
+  ]
+}

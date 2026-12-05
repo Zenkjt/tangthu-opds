@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1-zR8ikQddSvC71nQdYLC0EFxCbRRQ4-H",
+  "page": 1,
+  "items": [
+    {
+      "id": "1So3lurmKtsiXKeOYE9cbAjZiGhes3JX3",
+      "parent_id": "1-zR8ikQddSvC71nQdYLC0EFxCbRRQ4-H",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 401,
+      "modified": "2026-08-15T04:43:55.000Z",
+      "checksum": "7c2c951884f9cef46f4642f8591f8827",
+      "folder": false
+    },
+    {
+      "id": "1sRrOOQG1xOHN5iUofaMHz_IDEDUQFt31",
+      "parent_id": "1-zR8ikQddSvC71nQdYLC0EFxCbRRQ4-H",
+      "name": "ĐƯỜNG BÁC HỒ ĐI CỨU NƯỚC.epub",
+      "mime": "application/epub+zip",
+      "size": 678117,
+      "modified": "2026-08-15T04:44:04.000Z",
+      "checksum": "c213c82afc0f69443eac93ea93debc53",
+      "folder": false
+    },
+    {
+      "id": "1eSemiwCtvxKQmhL6djcXEPiOVgN-_xel",
+      "parent_id": "1-zR8ikQddSvC71nQdYLC0EFxCbRRQ4-H",
+      "name": "ĐƯỜNG BÁC HỒ ĐI CỨU NƯỚC.pdf",
+      "mime": "application/pdf",
+      "size": 1552808,
+      "modified": "2026-08-15T04:44:02.000Z",
+      "checksum": "05eaead0e247ded7a5a8abf4bf08ba8e",
+      "folder": false
+    }
+  ]
+}

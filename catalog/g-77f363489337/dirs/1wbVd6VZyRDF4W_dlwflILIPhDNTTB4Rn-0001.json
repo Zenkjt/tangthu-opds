@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1wbVd6VZyRDF4W_dlwflILIPhDNTTB4Rn",
+  "page": 1,
+  "items": [
+    {
+      "id": "1enWOc4o03rcbiLQQzh-EocwHfylBhwiU",
+      "parent_id": "1wbVd6VZyRDF4W_dlwflILIPhDNTTB4Rn",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1044,
+      "modified": "2026-08-15T11:40:34.000Z",
+      "checksum": "61cd15565b6222a5a2ecb3c9024a59e4",
+      "folder": false
+    },
+    {
+      "id": "1CU6zhPwFvqI3xr7CXVZC7zLn-ZYzeGco",
+      "parent_id": "1wbVd6VZyRDF4W_dlwflILIPhDNTTB4Rn",
+      "name": "ĐỒNG TIỀN HẠNH PHÚC.epub",
+      "mime": "application/epub+zip",
+      "size": 395456,
+      "modified": "2026-08-15T11:40:41.000Z",
+      "checksum": "de81c5cdb4f13e4e38d61402bbb7e37b",
+      "folder": false
+    },
+    {
+      "id": "14DRO-LsjXPpjxKqXtDvnHof5cHvZbkcX",
+      "parent_id": "1wbVd6VZyRDF4W_dlwflILIPhDNTTB4Rn",
+      "name": "ĐỒNG TIỀN HẠNH PHÚC.pdf",
+      "mime": "application/pdf",
+      "size": 1369064,
+      "modified": "2026-08-15T11:40:39.000Z",
+      "checksum": "b74fde4a6d83fdfa53c7c1dd8c4865b6",
+      "folder": false
+    }
+  ]
+}

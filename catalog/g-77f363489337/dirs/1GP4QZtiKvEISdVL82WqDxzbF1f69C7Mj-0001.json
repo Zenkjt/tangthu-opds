@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1GP4QZtiKvEISdVL82WqDxzbF1f69C7Mj",
+  "page": 1,
+  "items": [
+    {
+      "id": "1rRz9tboQF6FZUJGlmaDbsEFm9DHZJBGJ",
+      "parent_id": "1GP4QZtiKvEISdVL82WqDxzbF1f69C7Mj",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 5719,
+      "modified": "2026-08-15T16:41:04.000Z",
+      "checksum": "f0c9812f688c9abc004702a236d16de7",
+      "folder": false
+    },
+    {
+      "id": "1UQdS0oN9VqjyNc6o0hWw_l0NuM6AZ5VE",
+      "parent_id": "1GP4QZtiKvEISdVL82WqDxzbF1f69C7Mj",
+      "name": "ĐỪNG NÊN GẶP LẠI.epub",
+      "mime": "application/epub+zip",
+      "size": 914804,
+      "modified": "2026-08-15T16:41:12.000Z",
+      "checksum": "f18cffc6fcdeb71a6a8d6c0a7897096b",
+      "folder": false
+    },
+    {
+      "id": "1IffNDzd3V1kjZu7eKli84GxzzvR7jgQC",
+      "parent_id": "1GP4QZtiKvEISdVL82WqDxzbF1f69C7Mj",
+      "name": "ĐỪNG NÊN GẶP LẠI.pdf",
+      "mime": "application/pdf",
+      "size": 3786625,
+      "modified": "2026-08-15T16:41:10.000Z",
+      "checksum": "77d50212f299ec1edcaa9fff62883a03",
+      "folder": false
+    }
+  ]
+}

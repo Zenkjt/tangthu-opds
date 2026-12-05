@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1RTtAmv607NhA6-DlyL4eOrfrx5C4d1PU",
+  "page": 1,
+  "items": [
+    {
+      "id": "1NV5FB0owO3AqR2iiiNK0D0PVbgCdEK_y",
+      "parent_id": "1RTtAmv607NhA6-DlyL4eOrfrx5C4d1PU",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4928,
+      "modified": "2026-08-15T05:19:05.000Z",
+      "checksum": "880fe8967309b6fc5e567248c4dd14a9",
+      "folder": false
+    },
+    {
+      "id": "1c8jcELPi3LrSWVOo6-sjfawKau3Ai0l7",
+      "parent_id": "1RTtAmv607NhA6-DlyL4eOrfrx5C4d1PU",
+      "name": "QUẢN LÝ THỜI GIAN.epub",
+      "mime": "application/epub+zip",
+      "size": 270774,
+      "modified": "2026-08-15T05:19:10.000Z",
+      "checksum": "8f588c70fe6deacd4f4419508a3aefa3",
+      "folder": false
+    },
+    {
+      "id": "1Msg9QieDHL4QWNCe-_BRosKK7AwyHnS6",
+      "parent_id": "1RTtAmv607NhA6-DlyL4eOrfrx5C4d1PU",
+      "name": "QUẢN LÝ THỜI GIAN.pdf",
+      "mime": "application/pdf",
+      "size": 661644,
+      "modified": "2026-08-15T05:19:08.000Z",
+      "checksum": "68447994167645616cf42ac4bc626b17",
+      "folder": false
+    }
+  ]
+}

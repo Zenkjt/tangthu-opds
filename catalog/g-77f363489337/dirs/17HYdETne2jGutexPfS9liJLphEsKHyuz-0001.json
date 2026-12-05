@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "17HYdETne2jGutexPfS9liJLphEsKHyuz",
+  "page": 1,
+  "items": [
+    {
+      "id": "1zYEQcMr2I8x0mrcRprYikhIzgwTzj3e9",
+      "parent_id": "17HYdETne2jGutexPfS9liJLphEsKHyuz",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3432,
+      "modified": "2026-08-15T04:42:24.000Z",
+      "checksum": "1b72759d668e28dcf3cf344695113b49",
+      "folder": false
+    },
+    {
+      "id": "1-Oq2Gs3L25RoVrkTlIK5FGeJXU3d7q5Z",
+      "parent_id": "17HYdETne2jGutexPfS9liJLphEsKHyuz",
+      "name": "NHỮNG ĐỨA CON CỦA TỰ DO.epub",
+      "mime": "application/epub+zip",
+      "size": 553462,
+      "modified": "2026-08-15T04:42:31.000Z",
+      "checksum": "5cb58a608bdf957c0dc7bf0da504d0be",
+      "folder": false
+    },
+    {
+      "id": "1XtM2V-zVPPDvPBDYpXU1o0Ktdqa0clxj",
+      "parent_id": "17HYdETne2jGutexPfS9liJLphEsKHyuz",
+      "name": "NHỮNG ĐỨA CON CỦA TỰ DO.pdf",
+      "mime": "application/pdf",
+      "size": 1563390,
+      "modified": "2026-08-15T04:42:29.000Z",
+      "checksum": "fdbac29f3dfbe15d06bd21d93dd5b776",
+      "folder": false
+    }
+  ]
+}

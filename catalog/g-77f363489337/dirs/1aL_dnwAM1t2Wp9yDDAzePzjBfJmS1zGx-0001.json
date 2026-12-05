@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1aL_dnwAM1t2Wp9yDDAzePzjBfJmS1zGx",
+  "page": 1,
+  "items": [
+    {
+      "id": "1-8WUI8t4jO8BBu4PitjbW9lOC9Xlupeu",
+      "parent_id": "1aL_dnwAM1t2Wp9yDDAzePzjBfJmS1zGx",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3645,
+      "modified": "2026-08-15T11:57:58.000Z",
+      "checksum": "28136d42cfe1454091f09c64c7a9642b",
+      "folder": false
+    },
+    {
+      "id": "1qSUanjtljJmOfWqx63ybEl69EoyE3QLv",
+      "parent_id": "1aL_dnwAM1t2Wp9yDDAzePzjBfJmS1zGx",
+      "name": "NÓI NHIỀU KHÔNG BẰNG NÓI ĐÚNG.epub",
+      "mime": "application/epub+zip",
+      "size": 292313,
+      "modified": "2026-08-15T11:58:04.000Z",
+      "checksum": "255c57b18a43c251f975d141b99daf6c",
+      "folder": false
+    },
+    {
+      "id": "11V8tnRekDdbTm_PHmlkm2UL10cIe0_v_",
+      "parent_id": "1aL_dnwAM1t2Wp9yDDAzePzjBfJmS1zGx",
+      "name": "NÓI NHIỀU KHÔNG BẰNG NÓI ĐÚNG.pdf",
+      "mime": "application/pdf",
+      "size": 326624,
+      "modified": "2026-08-15T11:58:01.000Z",
+      "checksum": "545c0f9855ddd9d77fa8c58857d144ac",
+      "folder": false
+    }
+  ]
+}

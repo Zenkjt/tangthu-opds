@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1SneD8dt89pTc0F7PlzAA1CJeRzzv4JX7",
+  "page": 1,
+  "items": [
+    {
+      "id": "1cWVSXvQJAj07iXjenhwbvKAyeQaLw4S_",
+      "parent_id": "1SneD8dt89pTc0F7PlzAA1CJeRzzv4JX7",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 10887,
+      "modified": "2026-08-15T04:38:07.000Z",
+      "checksum": "faa673f2d4df74747f780d993bf528c5",
+      "folder": false
+    },
+    {
+      "id": "1dPq9u54l5jXpATL-xElOfBUCx_g6fngV",
+      "parent_id": "1SneD8dt89pTc0F7PlzAA1CJeRzzv4JX7",
+      "name": "MỘNG KINH SƯ.epub",
+      "mime": "application/epub+zip",
+      "size": 298956,
+      "modified": "2026-08-15T04:38:13.000Z",
+      "checksum": "bc9034235971b3207a1ec7ffeff6d9c1",
+      "folder": false
+    },
+    {
+      "id": "1d2n5CL-323n8XBGhi2Ky49l-03VwayVD",
+      "parent_id": "1SneD8dt89pTc0F7PlzAA1CJeRzzv4JX7",
+      "name": "MỘNG KINH SƯ.pdf",
+      "mime": "application/pdf",
+      "size": 1026320,
+      "modified": "2026-08-15T04:38:10.000Z",
+      "checksum": "fb3703c3041cf0235e0d25d1efa7586c",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1sK0crECDkHLn8Z5obVmWdOE45tbJmjPf",
+  "page": 1,
+  "items": [
+    {
+      "id": "1MABb46pYTAyqF7ukGuxHrVS2g7lf-MWq",
+      "parent_id": "1sK0crECDkHLn8Z5obVmWdOE45tbJmjPf",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4500,
+      "modified": "2026-08-15T11:35:29.000Z",
+      "checksum": "6492556c385e4cfee3e1f37f6eb5f381",
+      "folder": false
+    },
+    {
+      "id": "1044KqveJz6qQXmKdmPHa8ssl3qmBFx4F",
+      "parent_id": "1sK0crECDkHLn8Z5obVmWdOE45tbJmjPf",
+      "name": "PHÚT 89.epub",
+      "mime": "application/epub+zip",
+      "size": 462328,
+      "modified": "2026-08-15T11:35:36.000Z",
+      "checksum": "760c39e9a4c7ad1cb06672438bf38c11",
+      "folder": false
+    },
+    {
+      "id": "16Gl6LXWp87-87pFNj2lKPt8E9BTH4N1_",
+      "parent_id": "1sK0crECDkHLn8Z5obVmWdOE45tbJmjPf",
+      "name": "PHÚT 89.pdf",
+      "mime": "application/pdf",
+      "size": 721832,
+      "modified": "2026-08-15T11:35:34.000Z",
+      "checksum": "23c4c9303fd91f82c350a76ec3c5c18e",
+      "folder": false
+    }
+  ]
+}

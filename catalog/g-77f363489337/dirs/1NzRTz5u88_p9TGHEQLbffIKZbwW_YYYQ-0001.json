@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1NzRTz5u88_p9TGHEQLbffIKZbwW_YYYQ",
+  "page": 1,
+  "items": [
+    {
+      "id": "10AKe23jkzKlF7U0fr6uUq1yQbbwSy60G",
+      "parent_id": "1NzRTz5u88_p9TGHEQLbffIKZbwW_YYYQ",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 5309,
+      "modified": "2026-08-15T05:13:06.000Z",
+      "checksum": "18aa49500ab3ef0d82031b781103cdbf",
+      "folder": false
+    },
+    {
+      "id": "11ObAwO4p7rX5RqIILkSNmdT4E8WvSQ41",
+      "parent_id": "1NzRTz5u88_p9TGHEQLbffIKZbwW_YYYQ",
+      "name": "TỶ PHÚ BÁN GIÀY.epub",
+      "mime": "application/epub+zip",
+      "size": 719280,
+      "modified": "2026-08-15T05:13:13.000Z",
+      "checksum": "877b0288df2cbc9927a45235afee1b04",
+      "folder": false
+    },
+    {
+      "id": "1JkVcSt6x6QwawuLa3h2jLwEbdM7xG5qA",
+      "parent_id": "1NzRTz5u88_p9TGHEQLbffIKZbwW_YYYQ",
+      "name": "TỶ PHÚ BÁN GIÀY.pdf",
+      "mime": "application/pdf",
+      "size": 2153139,
+      "modified": "2026-08-15T05:13:11.000Z",
+      "checksum": "56e16630f95cf41da2308d0ff80d59be",
+      "folder": false
+    }
+  ]
+}

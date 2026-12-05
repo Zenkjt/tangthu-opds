@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1v3WY6XnESjG31nrbvdy6CsmjqC1Hv-S7",
+  "page": 1,
+  "items": [
+    {
+      "id": "1t6BUqHIVJNDzhveMj9aDjdFKJM2yqL73",
+      "parent_id": "1v3WY6XnESjG31nrbvdy6CsmjqC1Hv-S7",
+      "name": "CONTENT BẠC TỶ.epub",
+      "mime": "application/epub+zip",
+      "size": 5829350,
+      "modified": "2026-08-15T05:14:09.000Z",
+      "checksum": "bbbb9f28e3ad4405be6a343abd1dfa2f",
+      "folder": false
+    },
+    {
+      "id": "135SjlU4-Jzu9QBqCUw2Scl5TLSy-DDCv",
+      "parent_id": "1v3WY6XnESjG31nrbvdy6CsmjqC1Hv-S7",
+      "name": "CONTENT BẠC TỶ.pdf",
+      "mime": "application/pdf",
+      "size": 6881005,
+      "modified": "2026-08-15T05:14:06.000Z",
+      "checksum": "e8e5534449cee315d37b8a6341d793e7",
+      "folder": false
+    },
+    {
+      "id": "1AYtDxTTp7BXWvOgb-6yO3VSpuAOA041f",
+      "parent_id": "1v3WY6XnESjG31nrbvdy6CsmjqC1Hv-S7",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 11342,
+      "modified": "2026-08-15T05:14:01.000Z",
+      "checksum": "db3f5da3c6d1e49366f37338669c472b",
+      "folder": false
+    }
+  ]
+}

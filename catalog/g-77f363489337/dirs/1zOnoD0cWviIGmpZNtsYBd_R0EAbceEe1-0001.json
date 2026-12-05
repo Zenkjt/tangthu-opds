@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1zOnoD0cWviIGmpZNtsYBd_R0EAbceEe1",
+  "page": 1,
+  "items": [
+    {
+      "id": "1-sK8y29Ek3JammnHZkx5xyOIkVu0rAOm",
+      "parent_id": "1zOnoD0cWviIGmpZNtsYBd_R0EAbceEe1",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2868,
+      "modified": "2026-08-15T04:37:06.000Z",
+      "checksum": "78eb445ed0adb5af22146df1f02c6531",
+      "folder": false
+    },
+    {
+      "id": "1hccmsvCoFNAkaxEXjuU8LCSyTRQ6trRy",
+      "parent_id": "1zOnoD0cWviIGmpZNtsYBd_R0EAbceEe1",
+      "name": "VĂN HÓA VIỆT NAM VỚI ĐÔNG NAM Á.epub",
+      "mime": "application/epub+zip",
+      "size": 432302,
+      "modified": "2026-08-15T04:37:12.000Z",
+      "checksum": "31ea37faf0ee0b457f8bd288431e8d17",
+      "folder": false
+    },
+    {
+      "id": "1Nay6P7baLZBbJMGx8O4AE3mG68Nam-09",
+      "parent_id": "1zOnoD0cWviIGmpZNtsYBd_R0EAbceEe1",
+      "name": "VĂN HÓA VIỆT NAM VỚI ĐÔNG NAM Á.pdf",
+      "mime": "application/pdf",
+      "size": 684368,
+      "modified": "2026-08-15T04:37:10.000Z",
+      "checksum": "144d9ce958051aeb0bdf37f8d882780a",
+      "folder": false
+    }
+  ]
+}

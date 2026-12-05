@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1PY4qvZpu13QLDm4V0yg8YD06zOK0oDcA",
+  "page": 1,
+  "items": [
+    {
+      "id": "1kHJpM8CvdVMRU-dISacTTaZWdTz3gqF8",
+      "parent_id": "1PY4qvZpu13QLDm4V0yg8YD06zOK0oDcA",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3567,
+      "modified": "2026-08-15T14:55:44.000Z",
+      "checksum": "01a3344d3c311920433bb454df752d2c",
+      "folder": false
+    },
+    {
+      "id": "1tbWFEZi7odP8-0B9gk7UEKDHl57cqRJJ",
+      "parent_id": "1PY4qvZpu13QLDm4V0yg8YD06zOK0oDcA",
+      "name": "NAM TƯỚC TRÊN CÂY.epub",
+      "mime": "application/epub+zip",
+      "size": 557768,
+      "modified": "2026-08-15T14:55:51.000Z",
+      "checksum": "f1fe8885edfa61a0425892f244b7e920",
+      "folder": false
+    },
+    {
+      "id": "1Ws95Tt6Q6ABFnptZ8FG0DTAS4QTQyHJe",
+      "parent_id": "1PY4qvZpu13QLDm4V0yg8YD06zOK0oDcA",
+      "name": "NAM TƯỚC TRÊN CÂY.pdf",
+      "mime": "application/pdf",
+      "size": 1216629,
+      "modified": "2026-08-15T14:55:48.000Z",
+      "checksum": "e713434ae0c561244cea8bb9b93bd65e",
+      "folder": false
+    }
+  ]
+}

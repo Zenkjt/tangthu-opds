@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1OHpe-DTaMW6BTidMLoGEnxsITJ-pQqmx",
+  "page": 1,
+  "items": [
+    {
+      "id": "1lfq_LMuqXOFJ5D-984csrVpJKwl1LCYV",
+      "parent_id": "1OHpe-DTaMW6BTidMLoGEnxsITJ-pQqmx",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1477,
+      "modified": "2026-08-15T04:18:30.000Z",
+      "checksum": "d3c404665540304dcf3a22ac9bf9af5b",
+      "folder": false
+    },
+    {
+      "id": "1MquUMm4fzKUcU5A4TeFsZK_DEXZczdUS",
+      "parent_id": "1OHpe-DTaMW6BTidMLoGEnxsITJ-pQqmx",
+      "name": "GIÁO TRÌNH ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG.epub",
+      "mime": "application/epub+zip",
+      "size": 343111,
+      "modified": "2026-08-15T04:18:36.000Z",
+      "checksum": "d6d9bb57d006da527d72073a0e6bd0eb",
+      "folder": false
+    },
+    {
+      "id": "17_FTdNXupFQyl9MH6TdqQBHkwjNdCo50",
+      "parent_id": "1OHpe-DTaMW6BTidMLoGEnxsITJ-pQqmx",
+      "name": "GIÁO TRÌNH ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG.pdf",
+      "mime": "application/pdf",
+      "size": 1548372,
+      "modified": "2026-08-15T04:18:34.000Z",
+      "checksum": "b16bed164134b8b9fe8ac0fb4041feab",
+      "folder": false
+    }
+  ]
+}

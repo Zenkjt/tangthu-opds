@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1Gh2xPMQCCqv-sF7Na1Z3RjsmiiWQTNfd",
+  "page": 1,
+  "items": [
+    {
+      "id": "1aNFfRjvF2eJ8-mfs2fL31AkjHQt_0w0S",
+      "parent_id": "1Gh2xPMQCCqv-sF7Na1Z3RjsmiiWQTNfd",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2069,
+      "modified": "2026-08-15T04:26:21.000Z",
+      "checksum": "6782a8a3248b1d725e9433c578829dcc",
+      "folder": false
+    },
+    {
+      "id": "1IIGTsh67m3UbaYUzhDEmSjmU61CgNJiu",
+      "parent_id": "1Gh2xPMQCCqv-sF7Na1Z3RjsmiiWQTNfd",
+      "name": "NGƯỜI GIÀU CÓ NHẤT THÀNH BABYLON.epub",
+      "mime": "application/epub+zip",
+      "size": 437031,
+      "modified": "2026-08-15T04:26:27.000Z",
+      "checksum": "1950783fc008aa553353c9d79048a083",
+      "folder": false
+    },
+    {
+      "id": "1kBn-Vf9gKu2lvlB4QpDRWIHNWWv1CRzD",
+      "parent_id": "1Gh2xPMQCCqv-sF7Na1Z3RjsmiiWQTNfd",
+      "name": "NGƯỜI GIÀU CÓ NHẤT THÀNH BABYLON.pdf",
+      "mime": "application/pdf",
+      "size": 638223,
+      "modified": "2026-08-15T04:26:24.000Z",
+      "checksum": "3d06ff28cbc64e909a6af5f4f0de82e2",
+      "folder": false
+    }
+  ]
+}

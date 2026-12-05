@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1vvOTimpIhJsSUJk9NPXLhLkhObJ93E0G",
+  "page": 1,
+  "items": [
+    {
+      "id": "1m0TZwuqC3JGYvzwC092nWDva-M2Ld6Vc",
+      "parent_id": "1vvOTimpIhJsSUJk9NPXLhLkhObJ93E0G",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 572,
+      "modified": "2026-08-15T11:40:05.000Z",
+      "checksum": "64442e38e7b41174b81e009439b33b8f",
+      "folder": false
+    },
+    {
+      "id": "17HZEbwzo_1SVY6gagbERUSL6YgdiUC0y",
+      "parent_id": "1vvOTimpIhJsSUJk9NPXLhLkhObJ93E0G",
+      "name": "SENECA - NHỮNG BỨC THƯ ĐẠO ĐỨC.epub",
+      "mime": "application/epub+zip",
+      "size": 797745,
+      "modified": "2026-08-15T11:40:10.000Z",
+      "checksum": "668996165aa71ce26556fe48d6eace4f",
+      "folder": false
+    },
+    {
+      "id": "1KWEbgNd0uph1RnSiOAfcYokDo-JNmGfe",
+      "parent_id": "1vvOTimpIhJsSUJk9NPXLhLkhObJ93E0G",
+      "name": "SENECA - NHỮNG BỨC THƯ ĐẠO ĐỨC.pdf",
+      "mime": "application/pdf",
+      "size": 1147982,
+      "modified": "2026-08-15T11:40:08.000Z",
+      "checksum": "c95660974444912ad4816bf79d0c5e9f",
+      "folder": false
+    }
+  ]
+}

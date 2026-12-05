@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1e38s20ko5wFJ08IPgKuhKwdSWb2UBWqb",
+  "page": 1,
+  "items": [
+    {
+      "id": "1clG929zFI8o5eEgnKa_4msuYvSo-W6yD",
+      "parent_id": "1e38s20ko5wFJ08IPgKuhKwdSWb2UBWqb",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 874,
+      "modified": "2026-08-15T04:54:55.000Z",
+      "checksum": "7f736b3bbac33fee4522477beceb5001",
+      "folder": false
+    },
+    {
+      "id": "1EHSGxytGj2Fw0BF-t5NeBj79PdV-WglF",
+      "parent_id": "1e38s20ko5wFJ08IPgKuhKwdSWb2UBWqb",
+      "name": "HUỲNH VĂN NGHỆ.epub",
+      "mime": "application/epub+zip",
+      "size": 385367,
+      "modified": "2026-08-15T04:55:01.000Z",
+      "checksum": "d698540dd6bec002632bd56b2cb12496",
+      "folder": false
+    },
+    {
+      "id": "1Kio00Em2W5JVFlPcJdIxusvvjyVgfqvF",
+      "parent_id": "1e38s20ko5wFJ08IPgKuhKwdSWb2UBWqb",
+      "name": "HUỲNH VĂN NGHỆ.pdf",
+      "mime": "application/pdf",
+      "size": 108182,
+      "modified": "2026-08-15T04:54:58.000Z",
+      "checksum": "fc560a41865dc570a5ff5a2534ea0dc1",
+      "folder": false
+    }
+  ]
+}

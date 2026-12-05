@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1f24ZOqNDb9uDPWsz515xfxSdbDFaQfia",
+  "page": 1,
+  "items": [
+    {
+      "id": "1mtGkI3_iPgR4xwYiNtu3a_tmqzzsRvwi",
+      "parent_id": "1f24ZOqNDb9uDPWsz515xfxSdbDFaQfia",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4215,
+      "modified": "2026-08-15T14:54:28.000Z",
+      "checksum": "65f4007eafd99c7e777c303eefa3cd2d",
+      "folder": false
+    },
+    {
+      "id": "1JOsW63AUcAISL0nmN_X4i7Hh0EA4qD6J",
+      "parent_id": "1f24ZOqNDb9uDPWsz515xfxSdbDFaQfia",
+      "name": "KHO BÁU CỦA HIỆP SĨ ĐỀN THỜ.epub",
+      "mime": "application/epub+zip",
+      "size": 1051380,
+      "modified": "2026-08-15T14:54:37.000Z",
+      "checksum": "79e8f13b34ddd2e6f53ee28d38a86f31",
+      "folder": false
+    },
+    {
+      "id": "15gnZYN2weTA-qqs33OcNYbFA0DpFG8EY",
+      "parent_id": "1f24ZOqNDb9uDPWsz515xfxSdbDFaQfia",
+      "name": "KHO BÁU CỦA HIỆP SĨ ĐỀN THỜ.pdf",
+      "mime": "application/pdf",
+      "size": 2329785,
+      "modified": "2026-08-15T14:54:34.000Z",
+      "checksum": "6545e8a5625d7413a2e15e3d0f6cdfc2",
+      "folder": false
+    }
+  ]
+}

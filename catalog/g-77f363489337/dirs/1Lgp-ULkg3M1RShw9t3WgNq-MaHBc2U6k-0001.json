@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1Lgp-ULkg3M1RShw9t3WgNq-MaHBc2U6k",
+  "page": 1,
+  "items": [
+    {
+      "id": "1JXUuHbj0tV9wN3MyJ9zonWRiWKsI9TC0",
+      "parent_id": "1Lgp-ULkg3M1RShw9t3WgNq-MaHBc2U6k",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 9044,
+      "modified": "2026-08-15T05:17:16.000Z",
+      "checksum": "3362e51ad84978f9694d2d7a18b7ea16",
+      "folder": false
+    },
+    {
+      "id": "1VuW9IyQbPB5G_bgBLCGuCuGfHurHBiua",
+      "parent_id": "1Lgp-ULkg3M1RShw9t3WgNq-MaHBc2U6k",
+      "name": "ĐỊNH VỊ.epub",
+      "mime": "application/epub+zip",
+      "size": 404661,
+      "modified": "2026-08-15T05:17:23.000Z",
+      "checksum": "e8836142d8a851eb94abe478582f3d0a",
+      "folder": false
+    },
+    {
+      "id": "1ESkTPLpVez6aqxQWTfxl5tH8bFKJiV28",
+      "parent_id": "1Lgp-ULkg3M1RShw9t3WgNq-MaHBc2U6k",
+      "name": "ĐỊNH VỊ.pdf",
+      "mime": "application/pdf",
+      "size": 951996,
+      "modified": "2026-08-15T05:17:20.000Z",
+      "checksum": "1cba384bc7d39a363f02ad492f90b702",
+      "folder": false
+    }
+  ]
+}

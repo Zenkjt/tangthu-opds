@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1qfxGik324sS0tMdCC20p4gmCQXcxK2eh",
+  "page": 1,
+  "items": [
+    {
+      "id": "1wJ21fNOFXcF96sXvyzplK6c9a4NLUVqI",
+      "parent_id": "1qfxGik324sS0tMdCC20p4gmCQXcxK2eh",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2947,
+      "modified": "2026-08-15T14:46:29.000Z",
+      "checksum": "bf2db552478c27f4ffaa95624b9cca34",
+      "folder": false
+    },
+    {
+      "id": "1d-VAxPUehtLDoRml33Vw_ce9qimaw_Zh",
+      "parent_id": "1qfxGik324sS0tMdCC20p4gmCQXcxK2eh",
+      "name": "TRỜI ĐẤT TÁC THÀNH.epub",
+      "mime": "application/epub+zip",
+      "size": 2070951,
+      "modified": "2026-08-15T14:46:37.000Z",
+      "checksum": "afb5d63fb3c28bc0c241f6aca9d549b7",
+      "folder": false
+    },
+    {
+      "id": "1aL-M6ycL9cGM86N8Cm6METr544qCWHM3",
+      "parent_id": "1qfxGik324sS0tMdCC20p4gmCQXcxK2eh",
+      "name": "TRỜI ĐẤT TÁC THÀNH.pdf",
+      "mime": "application/pdf",
+      "size": 1932102,
+      "modified": "2026-08-15T14:46:34.000Z",
+      "checksum": "e76d4bccf33f460de1afef55264d0f77",
+      "folder": false
+    }
+  ]
+}

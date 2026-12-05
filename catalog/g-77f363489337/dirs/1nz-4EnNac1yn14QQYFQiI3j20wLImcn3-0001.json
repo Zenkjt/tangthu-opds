@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1nz-4EnNac1yn14QQYFQiI3j20wLImcn3",
+  "page": 1,
+  "items": [
+    {
+      "id": "1wcnvxwKe-oJltkBiIKjBhhpZ4nF6dZo9",
+      "parent_id": "1nz-4EnNac1yn14QQYFQiI3j20wLImcn3",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3657,
+      "modified": "2026-08-15T16:54:20.000Z",
+      "checksum": "4ccf3c6cab7cdb1e8d42f55113c3a34f",
+      "folder": false
+    },
+    {
+      "id": "1DbvM8uVFaeRi9kHXjupHrhYQp9LNx6fO",
+      "parent_id": "1nz-4EnNac1yn14QQYFQiI3j20wLImcn3",
+      "name": "ỐC SÊN CHẠY.epub",
+      "mime": "application/epub+zip",
+      "size": 609491,
+      "modified": "2026-08-15T16:54:28.000Z",
+      "checksum": "0a648a3a353692725fd9768887287e28",
+      "folder": false
+    },
+    {
+      "id": "1HMba3dnB6Y7-PslbxSFQLVKe20Jqd5YJ",
+      "parent_id": "1nz-4EnNac1yn14QQYFQiI3j20wLImcn3",
+      "name": "ỐC SÊN CHẠY.pdf",
+      "mime": "application/pdf",
+      "size": 1631982,
+      "modified": "2026-08-15T16:54:25.000Z",
+      "checksum": "1e692cda138c53e89c606ce69e527e00",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1woPgOuR3qqeX9-Za53zEh16OYoWCOvYb",
+  "page": 1,
+  "items": [
+    {
+      "id": "1PpzDZ3TsaCK0QebPevq4AZtk8Eg_Qsyf",
+      "parent_id": "1woPgOuR3qqeX9-Za53zEh16OYoWCOvYb",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2895,
+      "modified": "2026-08-15T14:54:46.000Z",
+      "checksum": "c45b98ff523af5f7bc5de84f526b5dcf",
+      "folder": false
+    },
+    {
+      "id": "13iMsf2yNPqvDL6-eLC1atO7lM3exTqDM",
+      "parent_id": "1woPgOuR3qqeX9-Za53zEh16OYoWCOvYb",
+      "name": "PHIÊU LƯU NGOÀI THÂN THỂ.epub",
+      "mime": "application/epub+zip",
+      "size": 783576,
+      "modified": "2026-08-15T14:54:52.000Z",
+      "checksum": "366aa91cf20d2d8706d4701a426a7917",
+      "folder": false
+    },
+    {
+      "id": "1uw7MhCpX4EyFPqwETYF_LaJg7qGi8eo5",
+      "parent_id": "1woPgOuR3qqeX9-Za53zEh16OYoWCOvYb",
+      "name": "PHIÊU LƯU NGOÀI THÂN THỂ.pdf",
+      "mime": "application/pdf",
+      "size": 2215724,
+      "modified": "2026-08-15T14:54:50.000Z",
+      "checksum": "4bbdf70f9fb2d88a4c088f25aa45cb20",
+      "folder": false
+    }
+  ]
+}

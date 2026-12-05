@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1WwvZ24IbZijA1Pxx39d9vJT5q7qTFjRS",
+  "page": 1,
+  "items": [
+    {
+      "id": "13phA1z0V_PlWdZFmamfSWP6cofjJtbfY",
+      "parent_id": "1WwvZ24IbZijA1Pxx39d9vJT5q7qTFjRS",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1579,
+      "modified": "2026-08-15T11:44:08.000Z",
+      "checksum": "874073a1597962459d535e08ff3bd3a7",
+      "folder": false
+    },
+    {
+      "id": "1ikfB51OYBLcZ8KZ_l_GHHhSs--6gr4zz",
+      "parent_id": "1WwvZ24IbZijA1Pxx39d9vJT5q7qTFjRS",
+      "name": "HỌC CÁCH MỈM CƯỜI.epub",
+      "mime": "application/epub+zip",
+      "size": 212794,
+      "modified": "2026-08-15T11:44:14.000Z",
+      "checksum": "1470c92fd10b0ed910d6c69d08dd26f2",
+      "folder": false
+    },
+    {
+      "id": "1KDnncQwpEX7uX8Y-kPwdox3LvRvuy9nf",
+      "parent_id": "1WwvZ24IbZijA1Pxx39d9vJT5q7qTFjRS",
+      "name": "HỌC CÁCH MỈM CƯỜI.pdf",
+      "mime": "application/pdf",
+      "size": 455429,
+      "modified": "2026-08-15T11:44:11.000Z",
+      "checksum": "35a29f4782743d9b33ed90a3f367d1f3",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1NBcOI5ca3528DP3mV6QCq2JC48D9PYEL",
+  "page": 1,
+  "items": [
+    {
+      "id": "1ZBCmwvK8Iy-Y0e2jZ8E-lxPAcNFAN4Kw",
+      "parent_id": "1NBcOI5ca3528DP3mV6QCq2JC48D9PYEL",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2007,
+      "modified": "2026-08-15T04:55:50.000Z",
+      "checksum": "b1f2b5d03bf9ba014e03da9080df6d03",
+      "folder": false
+    },
+    {
+      "id": "1G55OpNK22u2Htt8SpY_85VxEJVB0bWxd",
+      "parent_id": "1NBcOI5ca3528DP3mV6QCq2JC48D9PYEL",
+      "name": "THOMAS ALVA EDISON LÀ AI.epub",
+      "mime": "application/epub+zip",
+      "size": 507495,
+      "modified": "2026-08-15T04:55:56.000Z",
+      "checksum": "7adac41f7bcdafed718ffed56bfd39de",
+      "folder": false
+    },
+    {
+      "id": "1XmebwaphAOvO7wFj5-Mah530QtkenF0a",
+      "parent_id": "1NBcOI5ca3528DP3mV6QCq2JC48D9PYEL",
+      "name": "THOMAS ALVA EDISON LÀ AI.pdf",
+      "mime": "application/pdf",
+      "size": 529269,
+      "modified": "2026-08-15T04:55:54.000Z",
+      "checksum": "30f46a5c5c7e5a04c62ec8957445c9d7",
+      "folder": false
+    }
+  ]
+}

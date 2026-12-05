@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1pvLivmgYJ_rIr1B9vmeN6R47ANXkPoS_",
+  "page": 1,
+  "items": [
+    {
+      "id": "1M0WRFjWfLZRC4XBylVN8wouZ02jIIA49",
+      "parent_id": "1pvLivmgYJ_rIr1B9vmeN6R47ANXkPoS_",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1341,
+      "modified": "2026-08-15T04:30:08.000Z",
+      "checksum": "425dff44465d3e4d9f6825d53f64caf9",
+      "folder": false
+    },
+    {
+      "id": "1GIrlpGV7pmKo6BpCBZT0_c-MNejd_QkH",
+      "parent_id": "1pvLivmgYJ_rIr1B9vmeN6R47ANXkPoS_",
+      "name": "TAM QUỐC CHÍ - NGỤY CHÍ.epub",
+      "mime": "application/epub+zip",
+      "size": 993759,
+      "modified": "2026-08-15T04:30:21.000Z",
+      "checksum": "b3623ba36072eff7fda61d41f8a7c198",
+      "folder": false
+    },
+    {
+      "id": "1aRtEL-thOqGsUmuZq0r-Do2kWu933U7X",
+      "parent_id": "1pvLivmgYJ_rIr1B9vmeN6R47ANXkPoS_",
+      "name": "TAM QUỐC CHÍ - NGỤY CHÍ.pdf",
+      "mime": "application/pdf",
+      "size": 4148440,
+      "modified": "2026-08-15T04:30:18.000Z",
+      "checksum": "4c08d413533cc4e10b70c6fda96b7eb2",
+      "folder": false
+    }
+  ]
+}

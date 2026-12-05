@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "19luQ6Av1DRVeVxtGUgvMS6supF11qMlt",
+  "page": 1,
+  "items": [
+    {
+      "id": "1I5seVHdiHsAaRe4dGqiFbNkRJYiP_1-L",
+      "parent_id": "19luQ6Av1DRVeVxtGUgvMS6supF11qMlt",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 15254,
+      "modified": "2026-08-15T04:31:11.000Z",
+      "checksum": "d2648be46e01d0225569ae0ba2083e86",
+      "folder": false
+    },
+    {
+      "id": "1XB7U00g5HwiSEK7oUGX0IhJuMFE5ws1f",
+      "parent_id": "19luQ6Av1DRVeVxtGUgvMS6supF11qMlt",
+      "name": "VỊNH TOKYO.epub",
+      "mime": "application/epub+zip",
+      "size": 721766,
+      "modified": "2026-08-15T04:31:21.000Z",
+      "checksum": "eed179e7af9d8868679d59d19c1a8ac2",
+      "folder": false
+    },
+    {
+      "id": "1z_yVJbx7pYrvxtm4ezJo8PAvokifsb5l",
+      "parent_id": "19luQ6Av1DRVeVxtGUgvMS6supF11qMlt",
+      "name": "VỊNH TOKYO.pdf",
+      "mime": "application/pdf",
+      "size": 1848152,
+      "modified": "2026-08-15T04:31:19.000Z",
+      "checksum": "49fa1a9100399b097097a28cc28a0a4c",
+      "folder": false
+    }
+  ]
+}

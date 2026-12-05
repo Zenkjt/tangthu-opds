@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1Bt4MDk5oH-m81vX_exVYhhvuFqthNnPD",
+  "page": 1,
+  "items": [
+    {
+      "id": "1gZvlm8mHOW2mHMU72dgboBaBET47039V",
+      "parent_id": "1Bt4MDk5oH-m81vX_exVYhhvuFqthNnPD",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2596,
+      "modified": "2026-08-15T12:05:05.000Z",
+      "checksum": "87eee0f754197fc2066e1c44b9e7578e",
+      "folder": false
+    },
+    {
+      "id": "1XSkobPDuqhZOV1fi0COjAiazF2NU7lgC",
+      "parent_id": "1Bt4MDk5oH-m81vX_exVYhhvuFqthNnPD",
+      "name": "NGHĨ LỚN ĐỂ THÀNH CÔNG.epub",
+      "mime": "application/epub+zip",
+      "size": 1035517,
+      "modified": "2026-08-15T12:05:13.000Z",
+      "checksum": "51c34bc58ae8f212ecad0db57952401d",
+      "folder": false
+    },
+    {
+      "id": "148PoQAG1jU7gzgvKiAxc-0oKkht1--VB",
+      "parent_id": "1Bt4MDk5oH-m81vX_exVYhhvuFqthNnPD",
+      "name": "NGHĨ LỚN ĐỂ THÀNH CÔNG.pdf",
+      "mime": "application/pdf",
+      "size": 2687587,
+      "modified": "2026-08-15T12:05:10.000Z",
+      "checksum": "d4d34c277c6b3c25de4a52bcc0c7e449",
+      "folder": false
+    }
+  ]
+}

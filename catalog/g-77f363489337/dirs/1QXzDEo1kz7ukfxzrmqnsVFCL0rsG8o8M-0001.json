@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1QXzDEo1kz7ukfxzrmqnsVFCL0rsG8o8M",
+  "page": 1,
+  "items": [
+    {
+      "id": "1XYypkd1n4kF6Ixd48uCdFxS2hWfQOFbM",
+      "parent_id": "1QXzDEo1kz7ukfxzrmqnsVFCL0rsG8o8M",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2815,
+      "modified": "2026-08-15T04:40:18.000Z",
+      "checksum": "49721f7ab69bedde6e6957f25728e2ed",
+      "folder": false
+    },
+    {
+      "id": "1ynEAG3Z3Cg-IAjCUzjTAmO4OPPO9HYsJ",
+      "parent_id": "1QXzDEo1kz7ukfxzrmqnsVFCL0rsG8o8M",
+      "name": "VỊ CHUẨN TƯỚNG CẬN THẦN.epub",
+      "mime": "application/epub+zip",
+      "size": 213085,
+      "modified": "2026-08-15T04:40:24.000Z",
+      "checksum": "c87425be9be3d4f1a0750e90341533fd",
+      "folder": false
+    },
+    {
+      "id": "15f1z2_8OowXXB05goxgj3jS0jC7rjFbG",
+      "parent_id": "1QXzDEo1kz7ukfxzrmqnsVFCL0rsG8o8M",
+      "name": "VỊ CHUẨN TƯỚNG CẬN THẦN.pdf",
+      "mime": "application/pdf",
+      "size": 220634,
+      "modified": "2026-08-15T04:40:21.000Z",
+      "checksum": "5cbaf1c38e59470e8c3bfbbc92f38e0d",
+      "folder": false
+    }
+  ]
+}

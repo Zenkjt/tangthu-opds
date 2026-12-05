@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1fKP5aXlSvgBpx6JG6OapsyxS62QT9C0X",
+  "page": 1,
+  "items": [
+    {
+      "id": "1VK0Az6eIcgO2WeSmtSPPGeEMUZizzbLY",
+      "parent_id": "1fKP5aXlSvgBpx6JG6OapsyxS62QT9C0X",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 9998,
+      "modified": "2026-08-15T05:17:24.000Z",
+      "checksum": "8093eed87e942f66b5d998523bcd9486",
+      "folder": false
+    },
+    {
+      "id": "1YOJ6ozDgCMjXadT4AE1hX1WjFXg3K5x_",
+      "parent_id": "1fKP5aXlSvgBpx6JG6OapsyxS62QT9C0X",
+      "name": "LỢI THẾ CẠNH TRANH.epub",
+      "mime": "application/epub+zip",
+      "size": 1645319,
+      "modified": "2026-08-15T05:17:34.000Z",
+      "checksum": "61da418c1d22a328d326b44694330eca",
+      "folder": false
+    },
+    {
+      "id": "1SWYGvDAhyyzjx7dxBbSkNdrY5HcIT-fv",
+      "parent_id": "1fKP5aXlSvgBpx6JG6OapsyxS62QT9C0X",
+      "name": "LỢI THẾ CẠNH TRANH.pdf",
+      "mime": "application/pdf",
+      "size": 4036064,
+      "modified": "2026-08-15T05:17:31.000Z",
+      "checksum": "bd71385a50e04545baacc7be5ef98a54",
+      "folder": false
+    }
+  ]
+}

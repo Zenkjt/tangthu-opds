@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1EC97kPQ1eYZB_wGzZfUdVSm8hlaEWUkB",
+  "page": 1,
+  "items": [
+    {
+      "id": "1M3f2cae6VBDULsW2672WuTOQzpLjqA_b",
+      "parent_id": "1EC97kPQ1eYZB_wGzZfUdVSm8hlaEWUkB",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3440,
+      "modified": "2026-08-15T05:17:14.000Z",
+      "checksum": "0dbcc1f2e76258a43a40fd897cb1411e",
+      "folder": false
+    },
+    {
+      "id": "1YHwSNFJQNzLkq1u3HqeOF73w4niroB00",
+      "parent_id": "1EC97kPQ1eYZB_wGzZfUdVSm8hlaEWUkB",
+      "name": "THUẦN HÓA SƯ TỬ.epub",
+      "mime": "application/epub+zip",
+      "size": 636068,
+      "modified": "2026-08-15T05:17:21.000Z",
+      "checksum": "8015f4bb1a1994241a995ffc609926b8",
+      "folder": false
+    },
+    {
+      "id": "1KDOy74YoBJg3f_PUHqAdVez7T-vHinid",
+      "parent_id": "1EC97kPQ1eYZB_wGzZfUdVSm8hlaEWUkB",
+      "name": "THUẦN HÓA SƯ TỬ.pdf",
+      "mime": "application/pdf",
+      "size": 1123920,
+      "modified": "2026-08-15T05:17:18.000Z",
+      "checksum": "a3a277ef50b67cd8ba50bdd60919aa97",
+      "folder": false
+    }
+  ]
+}

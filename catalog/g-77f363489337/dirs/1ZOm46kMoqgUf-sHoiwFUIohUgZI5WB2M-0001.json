@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1ZOm46kMoqgUf-sHoiwFUIohUgZI5WB2M",
+  "page": 1,
+  "items": [
+    {
+      "id": "1srBh_nb2J9DRShQBaS5Gy4jMD2qqkZza",
+      "parent_id": "1ZOm46kMoqgUf-sHoiwFUIohUgZI5WB2M",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2613,
+      "modified": "2026-08-15T05:18:46.000Z",
+      "checksum": "ac822ad9372a87692d80bdffebb2d875",
+      "folder": false
+    },
+    {
+      "id": "1faPcpayRSkGwIBViDQtCNALmoEvBTptG",
+      "parent_id": "1ZOm46kMoqgUf-sHoiwFUIohUgZI5WB2M",
+      "name": "LEAP - ĐỘT PHÁ TƯ DUY TRONG KINH DOANH.epub",
+      "mime": "application/epub+zip",
+      "size": 470888,
+      "modified": "2026-08-15T05:18:52.000Z",
+      "checksum": "345013998ee33b342a4d9c329df76752",
+      "folder": false
+    },
+    {
+      "id": "10Mmn6W5n5dskSoVuRB7sKB_kn_nrsOpT",
+      "parent_id": "1ZOm46kMoqgUf-sHoiwFUIohUgZI5WB2M",
+      "name": "LEAP - ĐỘT PHÁ TƯ DUY TRONG KINH DOANH.pdf",
+      "mime": "application/pdf",
+      "size": 832318,
+      "modified": "2026-08-15T05:18:50.000Z",
+      "checksum": "690c2183f22e9e7ca2c2db8f2222a954",
+      "folder": false
+    }
+  ]
+}

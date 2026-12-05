@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1zgiOkcW4kLfUZ4BbfIa91KFcYj2YxsKZ",
+  "page": 1,
+  "items": [
+    {
+      "id": "1I7tyu1OS06ONTPzZ9TE_al3vEge99VPZ",
+      "parent_id": "1zgiOkcW4kLfUZ4BbfIa91KFcYj2YxsKZ",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3597,
+      "modified": "2026-08-15T04:46:33.000Z",
+      "checksum": "5aca139bfd7106070a34a9d955708dbc",
+      "folder": false
+    },
+    {
+      "id": "1u_ByPu0Ejt_F4QNPRTJ3wmat2fpJIZBW",
+      "parent_id": "1zgiOkcW4kLfUZ4BbfIa91KFcYj2YxsKZ",
+      "name": "TỪ CHIẾN TRƯỜNG KHỐC LIỆT.epub",
+      "mime": "application/epub+zip",
+      "size": 956683,
+      "modified": "2026-08-15T04:46:46.000Z",
+      "checksum": "695e63296952a8b5bea27508f99a0498",
+      "folder": false
+    },
+    {
+      "id": "1t5X3skAsREFwKSFL9VSTvelauRffXvfg",
+      "parent_id": "1zgiOkcW4kLfUZ4BbfIa91KFcYj2YxsKZ",
+      "name": "TỪ CHIẾN TRƯỜNG KHỐC LIỆT.pdf",
+      "mime": "application/pdf",
+      "size": 1851261,
+      "modified": "2026-08-15T04:46:42.000Z",
+      "checksum": "ec94f40333c91c46e03b82179ae77d8d",
+      "folder": false
+    }
+  ]
+}

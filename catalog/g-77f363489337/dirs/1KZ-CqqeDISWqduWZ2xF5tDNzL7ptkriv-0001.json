@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1KZ-CqqeDISWqduWZ2xF5tDNzL7ptkriv",
+  "page": 1,
+  "items": [
+    {
+      "id": "1NNGpqdML9tFb_iMywH8qk_7T_JcgN8R5",
+      "parent_id": "1KZ-CqqeDISWqduWZ2xF5tDNzL7ptkriv",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 490,
+      "modified": "2026-08-15T05:20:11.000Z",
+      "checksum": "1a6a67a75add7980a83b96dc755278ec",
+      "folder": false
+    },
+    {
+      "id": "1XS8gxeS4g8EkRIKMJhIDXVjpxEj1Pdex",
+      "parent_id": "1KZ-CqqeDISWqduWZ2xF5tDNzL7ptkriv",
+      "name": "PHONG CÁCH VIRGIN.epub",
+      "mime": "application/epub+zip",
+      "size": 623051,
+      "modified": "2026-08-15T05:20:19.000Z",
+      "checksum": "5e89f0603e3955e52929e5cbbc9b1623",
+      "folder": false
+    },
+    {
+      "id": "1ZQGXBLonNvCZSuiCLB6XQxJqsTjMHAdF",
+      "parent_id": "1KZ-CqqeDISWqduWZ2xF5tDNzL7ptkriv",
+      "name": "PHONG CÁCH VIRGIN.pdf",
+      "mime": "application/pdf",
+      "size": 1457934,
+      "modified": "2026-08-15T05:20:17.000Z",
+      "checksum": "c9c756ccf60a6dc4ff66b3eb70c7aa97",
+      "folder": false
+    }
+  ]
+}

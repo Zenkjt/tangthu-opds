@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1PERU2WZG76FbuZOToP4KMsAVrUDk-Rzu",
+  "page": 1,
+  "items": [
+    {
+      "id": "1GE4pydIqwYhwmUCcdBUOANiAviSj2GII",
+      "parent_id": "1PERU2WZG76FbuZOToP4KMsAVrUDk-Rzu",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 7310,
+      "modified": "2026-08-15T11:53:45.000Z",
+      "checksum": "1aafd350b23bbfdf27b84cb76d800d71",
+      "folder": false
+    },
+    {
+      "id": "1tbrHnLIL3rzrdJjQK4pLpSOQmk3IP2UH",
+      "parent_id": "1PERU2WZG76FbuZOToP4KMsAVrUDk-Rzu",
+      "name": "IKIGAI - CHẤT NHẬT TRONG TỪNG KHOẢNH KHẮC.epub",
+      "mime": "application/epub+zip",
+      "size": 702387,
+      "modified": "2026-08-15T11:53:53.000Z",
+      "checksum": "37e098abdaa0c21dfad1b56eb40fe734",
+      "folder": false
+    },
+    {
+      "id": "1kj7VUG7zPZlDQMf__HsnNPOwS6Y0161w",
+      "parent_id": "1PERU2WZG76FbuZOToP4KMsAVrUDk-Rzu",
+      "name": "IKIGAI - CHẤT NHẬT TRONG TỪNG KHOẢNH KHẮC.pdf",
+      "mime": "application/pdf",
+      "size": 842462,
+      "modified": "2026-08-15T11:53:49.000Z",
+      "checksum": "9026717f02c8f8225fb019898a7a5706",
+      "folder": false
+    }
+  ]
+}

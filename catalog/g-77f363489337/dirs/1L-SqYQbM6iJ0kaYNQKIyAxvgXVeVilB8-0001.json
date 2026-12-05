@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1L-SqYQbM6iJ0kaYNQKIyAxvgXVeVilB8",
+  "page": 1,
+  "items": [
+    {
+      "id": "1-5eGoqJ7l6zXkc95qDzU82Z-Y4UekV4n",
+      "parent_id": "1L-SqYQbM6iJ0kaYNQKIyAxvgXVeVilB8",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 902,
+      "modified": "2026-08-15T04:54:17.000Z",
+      "checksum": "98876db4561491cf6bf52064cb8b2d0a",
+      "folder": false
+    },
+    {
+      "id": "1CW447d7oH8dhbcJ4NowL4l3wQ3V_0tuE",
+      "parent_id": "1L-SqYQbM6iJ0kaYNQKIyAxvgXVeVilB8",
+      "name": "NHÀ VĂN BÀ TÙNG LONG.epub",
+      "mime": "application/epub+zip",
+      "size": 253488,
+      "modified": "2026-08-15T04:54:25.000Z",
+      "checksum": "4fd5f86de26a70491cfee08b3fd8e829",
+      "folder": false
+    },
+    {
+      "id": "1XyND2F4aFKUQJCSeSEaILQq9Y9oKVES6",
+      "parent_id": "1L-SqYQbM6iJ0kaYNQKIyAxvgXVeVilB8",
+      "name": "NHÀ VĂN BÀ TÙNG LONG.pdf",
+      "mime": "application/pdf",
+      "size": 97161,
+      "modified": "2026-08-15T04:54:22.000Z",
+      "checksum": "cf34b851c3cd74619ae345ef691276ba",
+      "folder": false
+    }
+  ]
+}

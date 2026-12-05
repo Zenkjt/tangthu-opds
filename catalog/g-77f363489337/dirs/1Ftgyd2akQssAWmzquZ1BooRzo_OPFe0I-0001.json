@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1Ftgyd2akQssAWmzquZ1BooRzo_OPFe0I",
+  "page": 1,
+  "items": [
+    {
+      "id": "17IXIVZQBd-3aduNGkm3T0kwX9AwsEdj0",
+      "parent_id": "1Ftgyd2akQssAWmzquZ1BooRzo_OPFe0I",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 830,
+      "modified": "2026-08-15T04:54:20.000Z",
+      "checksum": "29b67465b906419c56caf06bc67b6eec",
+      "folder": false
+    },
+    {
+      "id": "1G7y3FMulhker6DFKDHV-OyY-Ok_dQhaw",
+      "parent_id": "1Ftgyd2akQssAWmzquZ1BooRzo_OPFe0I",
+      "name": "NHÀ THƠ BÙI GIÁNG.epub",
+      "mime": "application/epub+zip",
+      "size": 235251,
+      "modified": "2026-08-15T04:54:33.000Z",
+      "checksum": "7952716d376a51685fcb87551e8ba6d7",
+      "folder": false
+    },
+    {
+      "id": "1tqyhBnLnJLWBtYUTgHEEgqrr44g8M9SX",
+      "parent_id": "1Ftgyd2akQssAWmzquZ1BooRzo_OPFe0I",
+      "name": "NHÀ THƠ BÙI GIÁNG.pdf",
+      "mime": "application/pdf",
+      "size": 205544,
+      "modified": "2026-08-15T04:54:27.000Z",
+      "checksum": "9afae3e12e4f7d326fcccb0637e48a45",
+      "folder": false
+    }
+  ]
+}

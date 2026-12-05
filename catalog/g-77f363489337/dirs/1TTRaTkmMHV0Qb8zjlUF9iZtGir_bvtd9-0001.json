@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1TTRaTkmMHV0Qb8zjlUF9iZtGir_bvtd9",
+  "page": 1,
+  "items": [
+    {
+      "id": "1cRFdi_1S5rj08b1K0jzEI0e7-WjaZqNj",
+      "parent_id": "1TTRaTkmMHV0Qb8zjlUF9iZtGir_bvtd9",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 440,
+      "modified": "2026-08-15T12:02:52.000Z",
+      "checksum": "36544eb147b6dc66ab5d705ef016731d",
+      "folder": false
+    },
+    {
+      "id": "1x_LusAfAd2BYg2uY8W8j3GZg7_PiWkfN",
+      "parent_id": "1TTRaTkmMHV0Qb8zjlUF9iZtGir_bvtd9",
+      "name": "LỚP HỌC CUỐI CÙNG.epub",
+      "mime": "application/epub+zip",
+      "size": 299288,
+      "modified": "2026-08-15T12:02:58.000Z",
+      "checksum": "c8f461f0072f612224b554148ce0ed66",
+      "folder": false
+    },
+    {
+      "id": "1P-nA0_Zt4agxawPu_Fo2DnWzEuj--CFA",
+      "parent_id": "1TTRaTkmMHV0Qb8zjlUF9iZtGir_bvtd9",
+      "name": "LỚP HỌC CUỐI CÙNG.pdf",
+      "mime": "application/pdf",
+      "size": 574773,
+      "modified": "2026-08-15T12:02:56.000Z",
+      "checksum": "3581088791b1ed857c5533ab74ee2531",
+      "folder": false
+    }
+  ]
+}

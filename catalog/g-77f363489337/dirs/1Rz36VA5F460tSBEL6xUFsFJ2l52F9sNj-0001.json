@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1Rz36VA5F460tSBEL6xUFsFJ2l52F9sNj",
+  "page": 1,
+  "items": [
+    {
+      "id": "1_6XnDg0RI89-dmGz5UK01FHGRJ_U7PAE",
+      "parent_id": "1Rz36VA5F460tSBEL6xUFsFJ2l52F9sNj",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 11824,
+      "modified": "2026-08-15T05:14:42.000Z",
+      "checksum": "cba5074ce9b772fb5fef2a3143a2827d",
+      "folder": false
+    },
+    {
+      "id": "1G2hE4dIprTQCD1-L9yQ2Omf8R1-O-aGL",
+      "parent_id": "1Rz36VA5F460tSBEL6xUFsFJ2l52F9sNj",
+      "name": "NHỮNG ÔNG TRÙM TÀI CHÍNH.epub",
+      "mime": "application/epub+zip",
+      "size": 1580567,
+      "modified": "2026-08-15T05:14:53.000Z",
+      "checksum": "7646d089b15a21a442ee5f0ba7ca6351",
+      "folder": false
+    },
+    {
+      "id": "1BqHsyY1re3zCgVqN2fTmIGZp_BIw3O9U",
+      "parent_id": "1Rz36VA5F460tSBEL6xUFsFJ2l52F9sNj",
+      "name": "NHỮNG ÔNG TRÙM TÀI CHÍNH.pdf",
+      "mime": "application/pdf",
+      "size": 3959289,
+      "modified": "2026-08-15T05:14:51.000Z",
+      "checksum": "8ba4e2376e2d70e8090d765c26d5e284",
+      "folder": false
+    }
+  ]
+}

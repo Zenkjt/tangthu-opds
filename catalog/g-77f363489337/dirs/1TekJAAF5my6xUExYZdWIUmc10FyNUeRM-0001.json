@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1TekJAAF5my6xUExYZdWIUmc10FyNUeRM",
+  "page": 1,
+  "items": [
+    {
+      "id": "1DoZxyQ19C8TBRompyrqIZs8W4Y1EdTlO",
+      "parent_id": "1TekJAAF5my6xUExYZdWIUmc10FyNUeRM",
+      "name": "description.txt",
+      "mime": "audio/mp4a-latm",
+      "size": 1525,
+      "modified": "2026-08-15T04:48:25.000Z",
+      "checksum": "645b9f49cc05d7e3838e4e93f2a96078",
+      "folder": false
+    },
+    {
+      "id": "1yj_BA5iSx94VCUo3B7eqNG5BC8UlBY-2",
+      "parent_id": "1TekJAAF5my6xUExYZdWIUmc10FyNUeRM",
+      "name": "PHAN THANH GIẢN - NỖI ĐAU TRĂM NĂM.epub",
+      "mime": "application/epub+zip",
+      "size": 379567,
+      "modified": "2026-08-15T04:48:31.000Z",
+      "checksum": "2bd26ef28cfb712855e20aeac7666344",
+      "folder": false
+    },
+    {
+      "id": "11or98pP_A5bsKPSW-m4vttCRIArpnlyq",
+      "parent_id": "1TekJAAF5my6xUExYZdWIUmc10FyNUeRM",
+      "name": "PHAN THANH GIẢN - NỖI ĐAU TRĂM NĂM.pdf",
+      "mime": "application/pdf",
+      "size": 215257,
+      "modified": "2026-08-15T04:48:29.000Z",
+      "checksum": "5f47cc804f9e7e3685e80933e3f9e508",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1tcszuOvSxhd6fuIY3nikfOrheyKvmK3N",
+  "page": 1,
+  "items": [
+    {
+      "id": "1P9IzLVJd0YCvCHl4Yt7mfQkvahy55uEI",
+      "parent_id": "1tcszuOvSxhd6fuIY3nikfOrheyKvmK3N",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2129,
+      "modified": "2026-08-15T05:19:00.000Z",
+      "checksum": "13836c8972143c51ee971384825c7498",
+      "folder": false
+    },
+    {
+      "id": "1mBNnSFxiQhuDTKfa03H0gc1lCzKtg7SC",
+      "parent_id": "1tcszuOvSxhd6fuIY3nikfOrheyKvmK3N",
+      "name": "NHỮNG CUỘC PHIÊU LƯU TRONG KINH DOANH.epub",
+      "mime": "application/epub+zip",
+      "size": 621207,
+      "modified": "2026-08-15T05:19:07.000Z",
+      "checksum": "8d67bf15490d45fd8e94965613a01f1e",
+      "folder": false
+    },
+    {
+      "id": "12RSkVmcNxXB_mHJ9ulD3-OMkyVMUzZOk",
+      "parent_id": "1tcszuOvSxhd6fuIY3nikfOrheyKvmK3N",
+      "name": "NHỮNG CUỘC PHIÊU LƯU TRONG KINH DOANH.pdf",
+      "mime": "application/pdf",
+      "size": 1360528,
+      "modified": "2026-08-15T05:19:05.000Z",
+      "checksum": "5d15777d0571e2532da08f0987ec8219",
+      "folder": false
+    }
+  ]
+}

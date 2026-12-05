@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1nyJklKq_q98OClNUSyfuf3Buw_JgJ4-2",
+  "page": 1,
+  "items": [
+    {
+      "id": "1jKIbPrt5UcAYl_WumqhDnteRC4G_U1WK",
+      "parent_id": "1nyJklKq_q98OClNUSyfuf3Buw_JgJ4-2",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1266,
+      "modified": "2026-08-15T04:36:53.000Z",
+      "checksum": "dd95949b0a4f2b5d3c050a7f390159f3",
+      "folder": false
+    },
+    {
+      "id": "1W59O9kV9pRUIAKMC-pMA-Ew2hojFcBtA",
+      "parent_id": "1nyJklKq_q98OClNUSyfuf3Buw_JgJ4-2",
+      "name": "TUYÊN NGÔN ĐỘC LẬP.epub",
+      "mime": "application/epub+zip",
+      "size": 66866,
+      "modified": "2026-08-15T04:36:58.000Z",
+      "checksum": "bbe11b45593e112f6979319550dcb69c",
+      "folder": false
+    },
+    {
+      "id": "1EwgIqCmbZ3FSzDfqr8spd8YyTyCU6WDe",
+      "parent_id": "1nyJklKq_q98OClNUSyfuf3Buw_JgJ4-2",
+      "name": "TUYÊN NGÔN ĐỘC LẬP.pdf",
+      "mime": "application/pdf",
+      "size": 50408,
+      "modified": "2026-08-15T04:36:56.000Z",
+      "checksum": "61c553e1464d7e2011e405487a1b5279",
+      "folder": false
+    }
+  ]
+}

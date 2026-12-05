@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1FnA3SJftTaa5BO8JmyhYXas1zXsILiOz",
+  "page": 1,
+  "items": [
+    {
+      "id": "1iSb_7EaEru23KcIVW-9YhwfbYyD_pywF",
+      "parent_id": "1FnA3SJftTaa5BO8JmyhYXas1zXsILiOz",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1662,
+      "modified": "2026-08-15T04:36:45.000Z",
+      "checksum": "b94653356a5f88ac5e26e12bb99fa439",
+      "folder": false
+    },
+    {
+      "id": "1ETGzSyYJgaM_0WCyLw_ZrP1gpU2Vlskk",
+      "parent_id": "1FnA3SJftTaa5BO8JmyhYXas1zXsILiOz",
+      "name": "ĐẠI NAM LIỆT TRUYỆN - TẬP 2.epub",
+      "mime": "application/epub+zip",
+      "size": 689480,
+      "modified": "2026-08-15T04:36:53.000Z",
+      "checksum": "5603aa0631fbef953777be5309fedc17",
+      "folder": false
+    },
+    {
+      "id": "1qBvJSGAinOvmF5Df6c7tR9yaQeNERTi9",
+      "parent_id": "1FnA3SJftTaa5BO8JmyhYXas1zXsILiOz",
+      "name": "ĐẠI NAM LIỆT TRUYỆN - TẬP 2.pdf",
+      "mime": "application/pdf",
+      "size": 1279298,
+      "modified": "2026-08-15T04:36:50.000Z",
+      "checksum": "51cbe7dcf3aaa7f8e9e98bd6531f5b7a",
+      "folder": false
+    }
+  ]
+}

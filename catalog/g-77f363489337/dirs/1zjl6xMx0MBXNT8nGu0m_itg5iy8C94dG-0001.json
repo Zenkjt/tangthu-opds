@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1zjl6xMx0MBXNT8nGu0m_itg5iy8C94dG",
+  "page": 1,
+  "items": [
+    {
+      "id": "1zrp79Vk45-5b2XAaWXGO7wd50loXZgIJ",
+      "parent_id": "1zjl6xMx0MBXNT8nGu0m_itg5iy8C94dG",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 6555,
+      "modified": "2026-08-15T04:31:17.000Z",
+      "checksum": "cdfa1a03949abfe18ec162b8de5d50d3",
+      "folder": false
+    },
+    {
+      "id": "1gekk-5E2bGcFneSfBVy2ZcrvVtiFy0LX",
+      "parent_id": "1zjl6xMx0MBXNT8nGu0m_itg5iy8C94dG",
+      "name": "LỊCH SỬ DO THÁI.epub",
+      "mime": "application/epub+zip",
+      "size": 1560597,
+      "modified": "2026-08-15T04:31:32.000Z",
+      "checksum": "6e69294673b68950656e08267374aa4c",
+      "folder": false
+    },
+    {
+      "id": "1Nh9hTD63GP3UA2Cx8u777QqkTpgvpGLB",
+      "parent_id": "1zjl6xMx0MBXNT8nGu0m_itg5iy8C94dG",
+      "name": "LỊCH SỬ DO THÁI.pdf",
+      "mime": "application/pdf",
+      "size": 4653804,
+      "modified": "2026-08-15T04:31:28.000Z",
+      "checksum": "27b7002af7e2588a1f33fa5a397f565e",
+      "folder": false
+    }
+  ]
+}

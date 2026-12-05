@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "16MccZJECC3OT7ZBup5XqSYMHFuoWCI5w",
+  "page": 1,
+  "items": [
+    {
+      "id": "1r3bwh7mqKi8cJOATkCaqYALWdp6WFSOh",
+      "parent_id": "16MccZJECC3OT7ZBup5XqSYMHFuoWCI5w",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3151,
+      "modified": "2026-08-15T14:54:39.000Z",
+      "checksum": "71c312d0671cca44cd0b388cdca9df75",
+      "folder": false
+    },
+    {
+      "id": "1VN1USlYPFCti6oC4TS8ATGUi6HDbMVW9",
+      "parent_id": "16MccZJECC3OT7ZBup5XqSYMHFuoWCI5w",
+      "name": "NHỮNG CUỘC PHIÊU LƯU CỦA CÁO RƠNA.epub",
+      "mime": "application/epub+zip",
+      "size": 332070,
+      "modified": "2026-08-15T14:54:45.000Z",
+      "checksum": "1be11485282ece3c81b21b3a7764cc96",
+      "folder": false
+    },
+    {
+      "id": "12iKLppIikTED8TfBksHFdJtKwDXgjp1M",
+      "parent_id": "16MccZJECC3OT7ZBup5XqSYMHFuoWCI5w",
+      "name": "NHỮNG CUỘC PHIÊU LƯU CỦA CÁO RƠNA.pdf",
+      "mime": "application/pdf",
+      "size": 531187,
+      "modified": "2026-08-15T14:54:42.000Z",
+      "checksum": "47363255fef1707ed7a758b05a408bb4",
+      "folder": false
+    }
+  ]
+}

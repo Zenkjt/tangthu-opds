@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1TYMdoLgj_O2eTelXVAxz6vh1jIGW5_7B",
+  "page": 1,
+  "items": [
+    {
+      "id": "1nBcxFLQ7Qfdor1XV4B6IlnFa5GCPVuKf",
+      "parent_id": "1TYMdoLgj_O2eTelXVAxz6vh1jIGW5_7B",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2380,
+      "modified": "2026-08-15T11:59:08.000Z",
+      "checksum": "80feeca07301cbaa9575b5784955caf6",
+      "folder": false
+    },
+    {
+      "id": "1bEx8LbrcEm1PQmnbMDXjLeUj-Y7P44W9",
+      "parent_id": "1TYMdoLgj_O2eTelXVAxz6vh1jIGW5_7B",
+      "name": "TỰ TRUYỆN CỦA MỘT YOGI.epub",
+      "mime": "application/epub+zip",
+      "size": 3398364,
+      "modified": "2026-08-15T12:00:35.000Z",
+      "checksum": "ee0a171b0d20965421bb553a6ea8ce44",
+      "folder": false
+    },
+    {
+      "id": "10oOjgSYA8snm1hctrrVjCCDeiqKtMDHF",
+      "parent_id": "1TYMdoLgj_O2eTelXVAxz6vh1jIGW5_7B",
+      "name": "TỰ TRUYỆN CỦA MỘT YOGI.pdf",
+      "mime": "application/pdf",
+      "size": 5955244,
+      "modified": "2026-08-15T11:59:59.000Z",
+      "checksum": "4cc6bbf9c74aff25f0f77c5a20396840",
+      "folder": false
+    }
+  ]
+}

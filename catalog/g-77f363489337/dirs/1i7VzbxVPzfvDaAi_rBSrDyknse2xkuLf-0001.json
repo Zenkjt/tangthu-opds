@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1i7VzbxVPzfvDaAi_rBSrDyknse2xkuLf",
+  "page": 1,
+  "items": [
+    {
+      "id": "19n_KbUEQ_OYIfKdC-DqogyvP4gyhIIF3",
+      "parent_id": "1i7VzbxVPzfvDaAi_rBSrDyknse2xkuLf",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 11006,
+      "modified": "2026-08-15T05:17:14.000Z",
+      "checksum": "9a518a3958ea90597d0413f90823592d",
+      "folder": false
+    },
+    {
+      "id": "10vjNGUxHsG_Mne952qAd0KdsaFjIifkB",
+      "parent_id": "1i7VzbxVPzfvDaAi_rBSrDyknse2xkuLf",
+      "name": "ĐỒNG TIỀN LÊN NGÔI.epub",
+      "mime": "application/epub+zip",
+      "size": 2225798,
+      "modified": "2026-08-15T05:17:24.000Z",
+      "checksum": "2b6024d5a55831105d74c77bc800451a",
+      "folder": false
+    },
+    {
+      "id": "1sKF-VyJ1Joh7TEVXJ6fJwWlzIpyEqAfz",
+      "parent_id": "1i7VzbxVPzfvDaAi_rBSrDyknse2xkuLf",
+      "name": "ĐỒNG TIỀN LÊN NGÔI.pdf",
+      "mime": "application/pdf",
+      "size": 3754480,
+      "modified": "2026-08-15T05:17:21.000Z",
+      "checksum": "b67028940a3837d39576f66e31528aca",
+      "folder": false
+    }
+  ]
+}

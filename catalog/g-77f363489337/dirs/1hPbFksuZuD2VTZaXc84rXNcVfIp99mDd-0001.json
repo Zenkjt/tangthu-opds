@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1hPbFksuZuD2VTZaXc84rXNcVfIp99mDd",
+  "page": 1,
+  "items": [
+    {
+      "id": "1DXUAYR9TYR5Kd6iWnAOB2W1qherWoS8I",
+      "parent_id": "1hPbFksuZuD2VTZaXc84rXNcVfIp99mDd",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3764,
+      "modified": "2026-08-15T04:44:40.000Z",
+      "checksum": "2a40b0b99a43c2c494315c24ffabfc1f",
+      "folder": false
+    },
+    {
+      "id": "1dpf4IV429Zk_L2lbTcpivZeOlkFapR3y",
+      "parent_id": "1hPbFksuZuD2VTZaXc84rXNcVfIp99mDd",
+      "name": "HỒ SƠ QUYỀN LỰC KENNEDY.epub",
+      "mime": "application/epub+zip",
+      "size": 603773,
+      "modified": "2026-08-15T04:44:50.000Z",
+      "checksum": "b0563c851551866a19ce82eb5c6f561d",
+      "folder": false
+    },
+    {
+      "id": "1w1ZIZy1cvRAPcw-zNLBYf26B5dNLK4RV",
+      "parent_id": "1hPbFksuZuD2VTZaXc84rXNcVfIp99mDd",
+      "name": "HỒ SƠ QUYỀN LỰC KENNEDY.pdf",
+      "mime": "application/pdf",
+      "size": 1886577,
+      "modified": "2026-08-15T04:44:47.000Z",
+      "checksum": "7b19ff85b0528652e1451adab66325aa",
+      "folder": false
+    }
+  ]
+}

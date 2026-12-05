@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1hq_qWsGt87A9j9fPciGyqA4-RoZlsLZq",
+  "page": 1,
+  "items": [
+    {
+      "id": "1e0QxslmUH6pbL-4GtjiRQMc7AWm19Bnn",
+      "parent_id": "1hq_qWsGt87A9j9fPciGyqA4-RoZlsLZq",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 13773,
+      "modified": "2026-08-15T04:38:12.000Z",
+      "checksum": "f4b98bc4375438b2b9200634c3006989",
+      "folder": false
+    },
+    {
+      "id": "1CZf5Y9RhDO0Hi75UL6fptxBlIcF8g62s",
+      "parent_id": "1hq_qWsGt87A9j9fPciGyqA4-RoZlsLZq",
+      "name": "MÊ CUNG.epub",
+      "mime": "application/epub+zip",
+      "size": 481826,
+      "modified": "2026-08-15T04:38:18.000Z",
+      "checksum": "9fd25f38354658cf1dd8ed47148376b7",
+      "folder": false
+    },
+    {
+      "id": "1YAfG2asFoQKLSiF81XiBTOhdEQp6Oyjs",
+      "parent_id": "1hq_qWsGt87A9j9fPciGyqA4-RoZlsLZq",
+      "name": "MÊ CUNG.pdf",
+      "mime": "application/pdf",
+      "size": 694827,
+      "modified": "2026-08-15T04:38:15.000Z",
+      "checksum": "a3f1da6a702c355e045c4a78449d3661",
+      "folder": false
+    }
+  ]
+}

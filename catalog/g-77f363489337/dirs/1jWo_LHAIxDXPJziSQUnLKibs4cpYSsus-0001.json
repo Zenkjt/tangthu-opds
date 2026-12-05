@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1jWo_LHAIxDXPJziSQUnLKibs4cpYSsus",
+  "page": 1,
+  "items": [
+    {
+      "id": "1vuzP19-0aGBnIwni2DS-yHvER_Er-1Mi",
+      "parent_id": "1jWo_LHAIxDXPJziSQUnLKibs4cpYSsus",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 9107,
+      "modified": "2026-08-15T04:33:30.000Z",
+      "checksum": "77f003dd54f399bfbade4ed96681db89",
+      "folder": false
+    },
+    {
+      "id": "1fio3gft06nb-HB1iTbnhJb2qm-3sCTU9",
+      "parent_id": "1jWo_LHAIxDXPJziSQUnLKibs4cpYSsus",
+      "name": "LỊCH SỬ DÂN TỘC MỸ.epub",
+      "mime": "application/epub+zip",
+      "size": 1144001,
+      "modified": "2026-08-15T04:33:48.000Z",
+      "checksum": "c0bbde8d1a90c9e70bd76eabb75fe53b",
+      "folder": false
+    },
+    {
+      "id": "1ak9ELPaoJpbiHXqga9eDe5RYRBl_LQjO",
+      "parent_id": "1jWo_LHAIxDXPJziSQUnLKibs4cpYSsus",
+      "name": "LỊCH SỬ DÂN TỘC MỸ.pdf",
+      "mime": "application/pdf",
+      "size": 4299312,
+      "modified": "2026-08-15T04:33:44.000Z",
+      "checksum": "fac2867bd52e556dc1da1ffb4f971bd8",
+      "folder": false
+    }
+  ]
+}

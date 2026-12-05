@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1odzyBkXrpJRH7VWyT2qJdRWRrMVyFnDU",
+  "page": 1,
+  "items": [
+    {
+      "id": "1GDIHB7NZxpPdYc0QJ8_jceOw6E_kyTMt",
+      "parent_id": "1odzyBkXrpJRH7VWyT2qJdRWRrMVyFnDU",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3764,
+      "modified": "2026-08-15T04:17:49.000Z",
+      "checksum": "cdb474eb104e35c97f9e80bbde28a4e9",
+      "folder": false
+    },
+    {
+      "id": "1xR-cpCksrGZIpyzmqQulSUhH5BOzC1tQ",
+      "parent_id": "1odzyBkXrpJRH7VWyT2qJdRWRrMVyFnDU",
+      "name": "GIEO MẦM TRÊN SA MẠC.epub",
+      "mime": "application/epub+zip",
+      "size": 792790,
+      "modified": "2026-08-15T04:17:55.000Z",
+      "checksum": "13d3dce2c21de9befef97b1bf862c3b1",
+      "folder": false
+    },
+    {
+      "id": "1mPEGMAA8fafhzK_HtF4DKsEbw1nj1nMs",
+      "parent_id": "1odzyBkXrpJRH7VWyT2qJdRWRrMVyFnDU",
+      "name": "GIEO MẦM TRÊN SA MẠC.pdf",
+      "mime": "application/pdf",
+      "size": 1426358,
+      "modified": "2026-08-15T04:17:53.000Z",
+      "checksum": "cee7dc1f996a8574dc973431d31c0dac",
+      "folder": false
+    }
+  ]
+}

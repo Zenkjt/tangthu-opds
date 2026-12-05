@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1tywciX6DyJ3aeHFDHbTXkRLctiacnmNp",
+  "page": 1,
+  "items": [
+    {
+      "id": "1R4yMr7Ffcsu4jGq0MHgP8ZYzJH8XK9tv",
+      "parent_id": "1tywciX6DyJ3aeHFDHbTXkRLctiacnmNp",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2972,
+      "modified": "2026-08-15T04:49:51.000Z",
+      "checksum": "cc384e123e311754ddfcfe0f57fdbcab",
+      "folder": false
+    },
+    {
+      "id": "18LXICmwEItr5ePJUH6Bs8Tw1Lp1Jb-HK",
+      "parent_id": "1tywciX6DyJ3aeHFDHbTXkRLctiacnmNp",
+      "name": "GƯƠNG SỬ NAM.epub",
+      "mime": "application/epub+zip",
+      "size": 273489,
+      "modified": "2026-08-15T04:49:58.000Z",
+      "checksum": "33c44c7135acf905ba61216d6c82cb08",
+      "folder": false
+    },
+    {
+      "id": "1Q2U0kyl3hTA_2lc_f6O4CfAJF4H4n8Vw",
+      "parent_id": "1tywciX6DyJ3aeHFDHbTXkRLctiacnmNp",
+      "name": "GƯƠNG SỬ NAM.pdf",
+      "mime": "application/pdf",
+      "size": 270764,
+      "modified": "2026-08-15T04:49:55.000Z",
+      "checksum": "4c63056e20d68446368e00b7e5284036",
+      "folder": false
+    }
+  ]
+}

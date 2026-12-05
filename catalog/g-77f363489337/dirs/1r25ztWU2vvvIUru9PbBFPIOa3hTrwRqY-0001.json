@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1r25ztWU2vvvIUru9PbBFPIOa3hTrwRqY",
+  "page": 1,
+  "items": [
+    {
+      "id": "1xZ5JCS9_xFAL6LC_q9fdef0-3Qy48Uz6",
+      "parent_id": "1r25ztWU2vvvIUru9PbBFPIOa3hTrwRqY",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1752,
+      "modified": "2026-08-15T05:17:10.000Z",
+      "checksum": "d77f49cd2bc71e9974b99b5af8bf7bef",
+      "folder": false
+    },
+    {
+      "id": "1l-F0LtnvJZj4kEqylYi6lQ8B_v5etXLb",
+      "parent_id": "1r25ztWU2vvvIUru9PbBFPIOa3hTrwRqY",
+      "name": "GIÀU TỪ CHỨNG KHOÁN.epub",
+      "mime": "application/epub+zip",
+      "size": 788996,
+      "modified": "2026-08-15T05:17:17.000Z",
+      "checksum": "25e0321fa72cfea8b156a1025026c613",
+      "folder": false
+    },
+    {
+      "id": "1wd115dEyjxAjrzX4MbCuK3JRPyeYCmiL",
+      "parent_id": "1r25ztWU2vvvIUru9PbBFPIOa3hTrwRqY",
+      "name": "GIÀU TỪ CHỨNG KHOÁN.pdf",
+      "mime": "application/pdf",
+      "size": 1154681,
+      "modified": "2026-08-15T05:17:14.000Z",
+      "checksum": "f66568d809dd74d8751ede8dd1c1a889",
+      "folder": false
+    }
+  ]
+}

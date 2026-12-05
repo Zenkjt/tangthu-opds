@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "10_rA66pBv8mItsOnJBxRr1YnzLxZCtaA",
+  "page": 1,
+  "items": [
+    {
+      "id": "17N8I8l-jas_oRPZyi4o8PRjlec928VNP",
+      "parent_id": "10_rA66pBv8mItsOnJBxRr1YnzLxZCtaA",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2801,
+      "modified": "2026-08-15T16:41:07.000Z",
+      "checksum": "0032bc304b9cb38b8d6c277730e9c98a",
+      "folder": false
+    },
+    {
+      "id": "1hxHD-pbA1M5fbVjyxvN-5nxIC81kW_FP",
+      "parent_id": "10_rA66pBv8mItsOnJBxRr1YnzLxZCtaA",
+      "name": "ĐỐI LOẠN NGHỊCH LUÂN.epub",
+      "mime": "application/epub+zip",
+      "size": 686900,
+      "modified": "2026-08-15T16:41:13.000Z",
+      "checksum": "878f3ff80c2d12cccbcbc1cb5cc06925",
+      "folder": false
+    },
+    {
+      "id": "1TRUyn12oHlgQhG6axDYXg10TMq_rLNbz",
+      "parent_id": "10_rA66pBv8mItsOnJBxRr1YnzLxZCtaA",
+      "name": "ĐỐI LOẠN NGHỊCH LUÂN.pdf",
+      "mime": "application/pdf",
+      "size": 677165,
+      "modified": "2026-08-15T16:41:11.000Z",
+      "checksum": "c8233e7913922e435a734e90b2e62ca1",
+      "folder": false
+    }
+  ]
+}

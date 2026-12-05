@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "14eXf25nOQLII7qhkUPEknvWurVMPG8J8",
+  "page": 1,
+  "items": [
+    {
+      "id": "1Ombpi-ns6OPh1ifTQ26VsQqRqWqbyxIS",
+      "parent_id": "14eXf25nOQLII7qhkUPEknvWurVMPG8J8",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 7520,
+      "modified": "2026-08-15T04:37:55.000Z",
+      "checksum": "0ad5c2804d02eb1109a274f0a3e18c81",
+      "folder": false
+    },
+    {
+      "id": "1o87_iK5vBZ00kblQhbb_exuGp5OxYTTz",
+      "parent_id": "14eXf25nOQLII7qhkUPEknvWurVMPG8J8",
+      "name": "ĐẠI VIỆT SỬ LƯỢC.epub",
+      "mime": "application/epub+zip",
+      "size": 241940,
+      "modified": "2026-08-15T04:38:01.000Z",
+      "checksum": "26c7020aba953884c51cc636ddde8df4",
+      "folder": false
+    },
+    {
+      "id": "1tr33JBhVvCxzbJJEiWo6aOzUWGxw-R8f",
+      "parent_id": "14eXf25nOQLII7qhkUPEknvWurVMPG8J8",
+      "name": "ĐẠI VIỆT SỬ LƯỢC.pdf",
+      "mime": "application/pdf",
+      "size": 900647,
+      "modified": "2026-08-15T04:37:59.000Z",
+      "checksum": "8ba0a86672e978a732b8b3479d97dcf4",
+      "folder": false
+    }
+  ]
+}

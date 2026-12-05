@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1qDF2eBY_qTcfUa-COI00ty9-s8Elbf1x",
+  "page": 1,
+  "items": [
+    {
+      "id": "1XiJTm1P-SVX8EPqkYGu1wnJZiiWIDCdJ",
+      "parent_id": "1qDF2eBY_qTcfUa-COI00ty9-s8Elbf1x",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 510,
+      "modified": "2026-08-15T17:00:06.000Z",
+      "checksum": "1495336f756f1401c0d32a1b0bd9536b",
+      "folder": false
+    },
+    {
+      "id": "1ospgCMQGKYFvMI7Sl2vg2oKJTdWrlZaE",
+      "parent_id": "1qDF2eBY_qTcfUa-COI00ty9-s8Elbf1x",
+      "name": "ĐỘT KÍCH TRÁI TIM THIẾU NỮ.epub",
+      "mime": "application/epub+zip",
+      "size": 635854,
+      "modified": "2026-08-15T17:00:13.000Z",
+      "checksum": "0d96d54d251223961df839f4b55e2822",
+      "folder": false
+    },
+    {
+      "id": "1nLaejlF6OtPAH8Str8CJ4nX1XIA9LWtB",
+      "parent_id": "1qDF2eBY_qTcfUa-COI00ty9-s8Elbf1x",
+      "name": "ĐỘT KÍCH TRÁI TIM THIẾU NỮ.pdf",
+      "mime": "application/pdf",
+      "size": 1841545,
+      "modified": "2026-08-15T17:00:10.000Z",
+      "checksum": "31747128d20e0d642eacd400e1c9b858",
+      "folder": false
+    }
+  ]
+}

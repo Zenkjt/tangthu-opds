@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1YXM7M_u82uuMmSA7aUgHEH1wyweJ-quq",
+  "page": 1,
+  "items": [
+    {
+      "id": "1L1BGjnfmUZfsXZ42IIiLxviuBd1qw_ZS",
+      "parent_id": "1YXM7M_u82uuMmSA7aUgHEH1wyweJ-quq",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1356,
+      "modified": "2026-08-15T14:46:05.000Z",
+      "checksum": "0ce616c7d6ecb0d70f9af645a3a58e3c",
+      "folder": false
+    },
+    {
+      "id": "1R11mmYM7oSN74ABPC2ytUk7ZdynGyjZq",
+      "parent_id": "1YXM7M_u82uuMmSA7aUgHEH1wyweJ-quq",
+      "name": "NHỮNG CUỘC PHIÊU LƯU CỦA TOM SAWYER.epub",
+      "mime": "application/epub+zip",
+      "size": 404433,
+      "modified": "2026-08-15T14:46:11.000Z",
+      "checksum": "322171f06007e57532da4d4756462ce6",
+      "folder": false
+    },
+    {
+      "id": "1jxrLJjjROZhsCXXtjCcHcdDcjU9AOCKJ",
+      "parent_id": "1YXM7M_u82uuMmSA7aUgHEH1wyweJ-quq",
+      "name": "NHỮNG CUỘC PHIÊU LƯU CỦA TOM SAWYER.pdf",
+      "mime": "application/pdf",
+      "size": 569126,
+      "modified": "2026-08-15T14:46:08.000Z",
+      "checksum": "2cec81d38a29fd9e84fa8f79d5bd3306",
+      "folder": false
+    }
+  ]
+}

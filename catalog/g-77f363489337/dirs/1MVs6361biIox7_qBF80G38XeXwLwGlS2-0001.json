@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1MVs6361biIox7_qBF80G38XeXwLwGlS2",
+  "page": 1,
+  "items": [
+    {
+      "id": "1oxoWkiDVnP9ryS2lddciPSEeHQl6ioyX",
+      "parent_id": "1MVs6361biIox7_qBF80G38XeXwLwGlS2",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3460,
+      "modified": "2026-08-15T04:52:07.000Z",
+      "checksum": "b5ac206bc5fe7edf090e238497a07380",
+      "folder": false
+    },
+    {
+      "id": "1W57ZPb6uk8_mSp7OlybaNvc1ki9G5DUk",
+      "parent_id": "1MVs6361biIox7_qBF80G38XeXwLwGlS2",
+      "name": "LƯƠNG NGỌC QUYẾN.epub",
+      "mime": "application/epub+zip",
+      "size": 826809,
+      "modified": "2026-08-15T04:52:15.000Z",
+      "checksum": "9199b78cb0c797d3c3d46d87d74009ed",
+      "folder": false
+    },
+    {
+      "id": "19DSQ0_7zDi2mpXd6PnjKBtMDurmtAmfu",
+      "parent_id": "1MVs6361biIox7_qBF80G38XeXwLwGlS2",
+      "name": "LƯƠNG NGỌC QUYẾN.pdf",
+      "mime": "application/pdf",
+      "size": 720782,
+      "modified": "2026-08-15T04:52:13.000Z",
+      "checksum": "302b91739cffaa7de318e2f8bd68b54f",
+      "folder": false
+    }
+  ]
+}

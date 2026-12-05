@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1d7Ans6m-eCaPSezz7fnkox9Qgf68vkeG",
+  "page": 1,
+  "items": [
+    {
+      "id": "1-6WY3M8Bw33xI8eJvVXeoOYPWz_9Ft5k",
+      "parent_id": "1d7Ans6m-eCaPSezz7fnkox9Qgf68vkeG",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1351,
+      "modified": "2026-08-15T04:17:56.000Z",
+      "checksum": "bb50a058b61e43ffc69a1213b9d0a27f",
+      "folder": false
+    },
+    {
+      "id": "11B-04whQQz_6tG28PV0pSPnFzXqFvV4z",
+      "parent_id": "1d7Ans6m-eCaPSezz7fnkox9Qgf68vkeG",
+      "name": "HƯỚNG DẪN PHƯƠNG PHÁP KHUYẾN NÔNG.epub",
+      "mime": "application/epub+zip",
+      "size": 1762686,
+      "modified": "2026-08-15T04:18:04.000Z",
+      "checksum": "1383571498ed2e0d31947eb084d93a32",
+      "folder": false
+    },
+    {
+      "id": "1oVrJuIVy-K-R2VwQCchClBfLybGaHrGU",
+      "parent_id": "1d7Ans6m-eCaPSezz7fnkox9Qgf68vkeG",
+      "name": "HƯỚNG DẪN PHƯƠNG PHÁP KHUYẾN NÔNG.pdf",
+      "mime": "application/pdf",
+      "size": 1340510,
+      "modified": "2026-08-15T04:18:00.000Z",
+      "checksum": "f43a9cecdfdd17798b5667bd1863d0dd",
+      "folder": false
+    }
+  ]
+}

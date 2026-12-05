@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1vLnqDW9rNc1clxo0WMNWtD8F6PJX8Rxy",
+  "page": 1,
+  "items": [
+    {
+      "id": "11N02mejBJOshgnVnOlaegk6B7upLn8d5",
+      "parent_id": "1vLnqDW9rNc1clxo0WMNWtD8F6PJX8Rxy",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3340,
+      "modified": "2026-08-15T12:05:22.000Z",
+      "checksum": "d4ed75a3e2470016cf67da3050fd28e9",
+      "folder": false
+    },
+    {
+      "id": "11TBvbLTImDWPA_WT45M3Md_Du1k-ERiD",
+      "parent_id": "1vLnqDW9rNc1clxo0WMNWtD8F6PJX8Rxy",
+      "name": "SINH TỒN NƠI HOANG DÃ.epub",
+      "mime": "application/epub+zip",
+      "size": 27461828,
+      "modified": "2026-08-15T12:07:41.000Z",
+      "checksum": "7fc4bcfa98917c0d79a9a096ea97c2f9",
+      "folder": false
+    },
+    {
+      "id": "1dMsBxjo4r7syCf3DI8zhFsoOrk8az-oP",
+      "parent_id": "1vLnqDW9rNc1clxo0WMNWtD8F6PJX8Rxy",
+      "name": "SINH TỒN NƠI HOANG DÃ.pdf",
+      "mime": "application/pdf",
+      "size": 26306568,
+      "modified": "2026-08-15T12:07:33.000Z",
+      "checksum": "9f4f1f933aac8d879cb8ded9cfb3cc19",
+      "folder": false
+    }
+  ]
+}

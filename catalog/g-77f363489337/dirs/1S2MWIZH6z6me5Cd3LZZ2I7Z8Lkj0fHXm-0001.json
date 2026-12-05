@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1S2MWIZH6z6me5Cd3LZZ2I7Z8Lkj0fHXm",
+  "page": 1,
+  "items": [
+    {
+      "id": "1GX2SuGraYUwQOmddcemQDuHIDJPn52xF",
+      "parent_id": "1S2MWIZH6z6me5Cd3LZZ2I7Z8Lkj0fHXm",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2157,
+      "modified": "2026-08-15T05:18:15.000Z",
+      "checksum": "46c3954e03bc67bb6f26286ecef50534",
+      "folder": false
+    },
+    {
+      "id": "1uVt3qS-_hbTv62yl87DWwqeAjc8TgRIc",
+      "parent_id": "1S2MWIZH6z6me5Cd3LZZ2I7Z8Lkj0fHXm",
+      "name": "SỨC MẠNH CỦA TỊNH KHẨU.epub",
+      "mime": "application/epub+zip",
+      "size": 123797,
+      "modified": "2026-08-15T05:18:21.000Z",
+      "checksum": "4a4b691ffab582e6962fe979cfaf81b8",
+      "folder": false
+    },
+    {
+      "id": "1AIBtJT1a8wdMxNuSiU-Fh58QgoZ-OtR-",
+      "parent_id": "1S2MWIZH6z6me5Cd3LZZ2I7Z8Lkj0fHXm",
+      "name": "SỨC MẠNH CỦA TỊNH KHẨU.pdf",
+      "mime": "application/pdf",
+      "size": 109776,
+      "modified": "2026-08-15T05:18:18.000Z",
+      "checksum": "c12d04c2c7e21eb947f73fd8883e62df",
+      "folder": false
+    }
+  ]
+}

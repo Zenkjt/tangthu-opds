@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1NnIDWOCyqScCXXA3R_V4OM1_EWxhfudI",
+  "page": 1,
+  "items": [
+    {
+      "id": "1jFrUAXWEWKWHd6h11ZsyLIiIKXcNWMZv",
+      "parent_id": "1NnIDWOCyqScCXXA3R_V4OM1_EWxhfudI",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 9467,
+      "modified": "2026-08-15T04:48:29.000Z",
+      "checksum": "0dd49b86764fb81a9cae4c7851325be1",
+      "folder": false
+    },
+    {
+      "id": "1flfBmJm_cLldjDyGuDq_jyxh2inYJj4v",
+      "parent_id": "1NnIDWOCyqScCXXA3R_V4OM1_EWxhfudI",
+      "name": "NHỮNG NHÀ CẢI CÁCH VIỆT NAM.epub",
+      "mime": "application/epub+zip",
+      "size": 2947720,
+      "modified": "2026-08-15T04:48:39.000Z",
+      "checksum": "749c0e157557ca000fa21a843adc403b",
+      "folder": false
+    },
+    {
+      "id": "1hNkxN1UZA_rPlNWmNrAJbQtSUeRTEiFL",
+      "parent_id": "1NnIDWOCyqScCXXA3R_V4OM1_EWxhfudI",
+      "name": "NHỮNG NHÀ CẢI CÁCH VIỆT NAM.pdf",
+      "mime": "application/pdf",
+      "size": 3154686,
+      "modified": "2026-08-15T04:48:35.000Z",
+      "checksum": "015af0dc530f846e03fe924da273f43b",
+      "folder": false
+    }
+  ]
+}

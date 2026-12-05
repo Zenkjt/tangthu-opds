@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1P2NrtiagR9x3caSuAlmauiGtkUgalwbG",
+  "page": 1,
+  "items": [
+    {
+      "id": "1aRCwu1xl9AsV69z2c1fY42OwwyP-cIyv",
+      "parent_id": "1P2NrtiagR9x3caSuAlmauiGtkUgalwbG",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4652,
+      "modified": "2026-08-15T11:49:24.000Z",
+      "checksum": "9a01c4858a27ccdabf4a730297a04d10",
+      "folder": false
+    },
+    {
+      "id": "1glzs29dWS5kl2VGTNWK-dfogR3F_YcmG",
+      "parent_id": "1P2NrtiagR9x3caSuAlmauiGtkUgalwbG",
+      "name": "SỨC MẠNH CỦA SỰ KHÁC BIỆT.epub",
+      "mime": "application/epub+zip",
+      "size": 2833927,
+      "modified": "2026-08-15T11:49:33.000Z",
+      "checksum": "4c7ad52c227fcb4dfb670d8fcfa099e9",
+      "folder": false
+    },
+    {
+      "id": "1lhNJ41RsgwpuAsFDSYtIwc6p_H7SIjmq",
+      "parent_id": "1P2NrtiagR9x3caSuAlmauiGtkUgalwbG",
+      "name": "SỨC MẠNH CỦA SỰ KHÁC BIỆT.pdf",
+      "mime": "application/pdf",
+      "size": 3365491,
+      "modified": "2026-08-15T11:49:29.000Z",
+      "checksum": "460e6058a800f3125ce92486d7a6e65f",
+      "folder": false
+    }
+  ]
+}

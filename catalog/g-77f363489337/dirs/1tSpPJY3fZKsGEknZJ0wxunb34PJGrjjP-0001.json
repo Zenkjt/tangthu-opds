@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1tSpPJY3fZKsGEknZJ0wxunb34PJGrjjP",
+  "page": 1,
+  "items": [
+    {
+      "id": "1pPjVQapJ0dHu7AABuNbGTtPJvvaV4iU5",
+      "parent_id": "1tSpPJY3fZKsGEknZJ0wxunb34PJGrjjP",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 10847,
+      "modified": "2026-08-15T04:52:23.000Z",
+      "checksum": "01c1cf625a1cac3b0ed820044255db09",
+      "folder": false
+    },
+    {
+      "id": "1byFA1w_1Tj2TTzKG783c9dS-41uuSB-f",
+      "parent_id": "1tSpPJY3fZKsGEknZJ0wxunb34PJGrjjP",
+      "name": "VUA HÀM NGHI.epub",
+      "mime": "application/epub+zip",
+      "size": 279274,
+      "modified": "2026-08-15T04:52:30.000Z",
+      "checksum": "5c72a930185a708c14967d4dd27d20b2",
+      "folder": false
+    },
+    {
+      "id": "1bLG9rw_tmuHTJBLlP-3b7CQuYDsZNEZH",
+      "parent_id": "1tSpPJY3fZKsGEknZJ0wxunb34PJGrjjP",
+      "name": "VUA HÀM NGHI.pdf",
+      "mime": "application/pdf",
+      "size": 610263,
+      "modified": "2026-08-15T04:52:28.000Z",
+      "checksum": "a676701a5ad09d5338139b8dfe31bdcf",
+      "folder": false
+    }
+  ]
+}

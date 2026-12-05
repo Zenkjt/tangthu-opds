@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1bSDyzyHvKdoJqwZJAgvmIbiiXISRSqcP",
+  "page": 1,
+  "items": [
+    {
+      "id": "1L7doMCvnRw6seC-bvWuerStn1JYD9mzI",
+      "parent_id": "1bSDyzyHvKdoJqwZJAgvmIbiiXISRSqcP",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2801,
+      "modified": "2026-08-15T05:21:08.000Z",
+      "checksum": "75a2e19c7a2d525d33721fea24f496ba",
+      "folder": false
+    },
+    {
+      "id": "1a41rygMWqkM-qI_fyagFRgyOToO0TCHt",
+      "parent_id": "1bSDyzyHvKdoJqwZJAgvmIbiiXISRSqcP",
+      "name": "PHƯƠNG THỨC DẪN ĐẦU THỊ TRƯỜNG.epub",
+      "mime": "application/epub+zip",
+      "size": 722748,
+      "modified": "2026-08-15T05:21:14.000Z",
+      "checksum": "96b0eff73cb0c896e0a82ade8b5b7ac3",
+      "folder": false
+    },
+    {
+      "id": "1-iNPvUGs6z_t9m8h0pWUe5O02H3k59wT",
+      "parent_id": "1bSDyzyHvKdoJqwZJAgvmIbiiXISRSqcP",
+      "name": "PHƯƠNG THỨC DẪN ĐẦU THỊ TRƯỜNG.pdf",
+      "mime": "application/pdf",
+      "size": 1176901,
+      "modified": "2026-08-15T05:21:11.000Z",
+      "checksum": "5fe8bda344ff5c9942663d939ba8a39a",
+      "folder": false
+    }
+  ]
+}

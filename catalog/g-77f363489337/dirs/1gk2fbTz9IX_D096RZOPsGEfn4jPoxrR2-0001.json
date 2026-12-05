@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1gk2fbTz9IX_D096RZOPsGEfn4jPoxrR2",
+  "page": 1,
+  "items": [
+    {
+      "id": "11usadSRm-VmV63eQUrYKh4X_XGIvYBB8",
+      "parent_id": "1gk2fbTz9IX_D096RZOPsGEfn4jPoxrR2",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 476,
+      "modified": "2026-08-15T11:57:00.000Z",
+      "checksum": "001c2715a19b66111e41348709a56b6b",
+      "folder": false
+    },
+    {
+      "id": "1ZTKAMytGNj6tKQcsEI-t5JQJpzwwiWYF",
+      "parent_id": "1gk2fbTz9IX_D096RZOPsGEfn4jPoxrR2",
+      "name": "GƯƠNG NGƯỜI XƯA.epub",
+      "mime": "application/epub+zip",
+      "size": 304073,
+      "modified": "2026-08-15T11:57:09.000Z",
+      "checksum": "a4fdfa1ad4beaedcdaf9b4c154e2b4f5",
+      "folder": false
+    },
+    {
+      "id": "1PuV51d4M43RaDKnqKWbGm5YPsOQvpiCI",
+      "parent_id": "1gk2fbTz9IX_D096RZOPsGEfn4jPoxrR2",
+      "name": "GƯƠNG NGƯỜI XƯA.pdf",
+      "mime": "application/pdf",
+      "size": 487782,
+      "modified": "2026-08-15T11:57:04.000Z",
+      "checksum": "af3718a460ca85de9bc5bf0b80bed086",
+      "folder": false
+    }
+  ]
+}

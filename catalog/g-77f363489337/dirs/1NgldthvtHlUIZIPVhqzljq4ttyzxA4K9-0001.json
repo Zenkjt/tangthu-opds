@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1NgldthvtHlUIZIPVhqzljq4ttyzxA4K9",
+  "page": 1,
+  "items": [
+    {
+      "id": "1jbo9WnT2hZfK2wGHQAix1CINlQwyPFSz",
+      "parent_id": "1NgldthvtHlUIZIPVhqzljq4ttyzxA4K9",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1109,
+      "modified": "2026-08-15T05:17:59.000Z",
+      "checksum": "e7895a54d29df02867b366a8087fa674",
+      "folder": false
+    },
+    {
+      "id": "1MDF-uBlvA-Y8k-a55UdqlEZpYMlOE9VM",
+      "parent_id": "1NgldthvtHlUIZIPVhqzljq4ttyzxA4K9",
+      "name": "ĐẶT TÊN CHO THƯƠNG HIỆU.epub",
+      "mime": "application/epub+zip",
+      "size": 569052,
+      "modified": "2026-08-15T05:18:07.000Z",
+      "checksum": "b9180710ed479a17808509cb9e80e079",
+      "folder": false
+    },
+    {
+      "id": "1WSFelDzduV8R04i59ZWt6halMztBA4Zg",
+      "parent_id": "1NgldthvtHlUIZIPVhqzljq4ttyzxA4K9",
+      "name": "ĐẶT TÊN CHO THƯƠNG HIỆU.pdf",
+      "mime": "application/pdf",
+      "size": 1447934,
+      "modified": "2026-08-15T05:18:04.000Z",
+      "checksum": "45995d02333c1fafb3c9c11b438c8733",
+      "folder": false
+    }
+  ]
+}

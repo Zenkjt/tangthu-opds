@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1-WKA8DKatLAe2nX2K-55JpPhRI_MtOiK",
+  "page": 1,
+  "items": [
+    {
+      "id": "1RjVzRSyITk7S0pZ6312_Xj86kTNxi9hp",
+      "parent_id": "1-WKA8DKatLAe2nX2K-55JpPhRI_MtOiK",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 873,
+      "modified": "2026-08-15T05:23:40.000Z",
+      "checksum": "4379f17f449e2a39e228eae01ca551a2",
+      "folder": false
+    },
+    {
+      "id": "1jjtEtONSB7VENPeowR9dLevTT048DEPV",
+      "parent_id": "1-WKA8DKatLAe2nX2K-55JpPhRI_MtOiK",
+      "name": "THÓI QUEN THỨ 8.epub",
+      "mime": "application/epub+zip",
+      "size": 835926,
+      "modified": "2026-08-15T05:23:47.000Z",
+      "checksum": "679dbbab61d53888385a4d50a8df28df",
+      "folder": false
+    },
+    {
+      "id": "1vBRL_Oo9F1ug1cq6Ld6IqqlYl6a5bf-8",
+      "parent_id": "1-WKA8DKatLAe2nX2K-55JpPhRI_MtOiK",
+      "name": "THÓI QUEN THỨ 8.pdf",
+      "mime": "application/pdf",
+      "size": 6306337,
+      "modified": "2026-08-15T05:23:45.000Z",
+      "checksum": "a5062a2904bea161cc0e87f44140d9c3",
+      "folder": false
+    }
+  ]
+}

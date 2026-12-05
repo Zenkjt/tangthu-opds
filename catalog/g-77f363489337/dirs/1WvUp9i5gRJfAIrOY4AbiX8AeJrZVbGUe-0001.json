@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1WvUp9i5gRJfAIrOY4AbiX8AeJrZVbGUe",
+  "page": 1,
+  "items": [
+    {
+      "id": "1Xy3LARbcFDW213HcSjHiCcl6gj_kkiDV",
+      "parent_id": "1WvUp9i5gRJfAIrOY4AbiX8AeJrZVbGUe",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3257,
+      "modified": "2026-08-15T05:13:33.000Z",
+      "checksum": "345e49ab950da0175c8836b048d75cb8",
+      "folder": false
+    },
+    {
+      "id": "1igNgf4EudkYb5GR1KAWCXhs5IJy1Bhbz",
+      "parent_id": "1WvUp9i5gRJfAIrOY4AbiX8AeJrZVbGUe",
+      "name": "VÔ NGÃ - NO EGO.epub",
+      "mime": "application/epub+zip",
+      "size": 543303,
+      "modified": "2026-08-15T05:13:39.000Z",
+      "checksum": "239d5b746f9be7684fd0ccef4fbc1715",
+      "folder": false
+    },
+    {
+      "id": "1hPQLpgGKyveeME-pQXq0gk4ubXI7onZ1",
+      "parent_id": "1WvUp9i5gRJfAIrOY4AbiX8AeJrZVbGUe",
+      "name": "VÔ NGÃ - NO EGO.pdf",
+      "mime": "application/pdf",
+      "size": 1106014,
+      "modified": "2026-08-15T05:13:37.000Z",
+      "checksum": "fbdde5522f6de6a606947aabec30e706",
+      "folder": false
+    }
+  ]
+}

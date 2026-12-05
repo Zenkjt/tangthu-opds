@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1-g_5HiY1VFjjB5ixAqJGKeWxqJGuB8c0",
+  "page": 1,
+  "items": [
+    {
+      "id": "1RZOyNUiTT5uCyA4GggPluBCyFjx7HXqi",
+      "parent_id": "1-g_5HiY1VFjjB5ixAqJGKeWxqJGuB8c0",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4102,
+      "modified": "2026-08-15T04:29:39.000Z",
+      "checksum": "e44e825b58dda697ef7a874174613534",
+      "folder": false
+    },
+    {
+      "id": "1C7ubRds3UjBWqM6ISbtkEumJqNz2yVkp",
+      "parent_id": "1-g_5HiY1VFjjB5ixAqJGKeWxqJGuB8c0",
+      "name": "GIA ĐÌNH MÁ BẢY.epub",
+      "mime": "application/epub+zip",
+      "size": 457276,
+      "modified": "2026-08-15T04:29:46.000Z",
+      "checksum": "723292e87588cdf4d76d1a27f57d65b1",
+      "folder": false
+    },
+    {
+      "id": "1G1gZMMdJ0IArt_rbr36kSIVmtkUUJSce",
+      "parent_id": "1-g_5HiY1VFjjB5ixAqJGKeWxqJGuB8c0",
+      "name": "GIA ĐÌNH MÁ BẢY.pdf",
+      "mime": "application/pdf",
+      "size": 1175061,
+      "modified": "2026-08-15T04:29:43.000Z",
+      "checksum": "01b5dbec30cd839b321ff07d6300b062",
+      "folder": false
+    }
+  ]
+}

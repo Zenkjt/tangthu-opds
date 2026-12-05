@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1RmKQq61mV4c6ER-5voSygsnVIT4cdWx2",
+  "page": 1,
+  "items": [
+    {
+      "id": "17yzpi0Rd2lxZGGV9wgl20rsxSXRHuhDb",
+      "parent_id": "1RmKQq61mV4c6ER-5voSygsnVIT4cdWx2",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 6214,
+      "modified": "2026-08-15T04:32:00.000Z",
+      "checksum": "7fffd23759757203fdd4e064065d954d",
+      "folder": false
+    },
+    {
+      "id": "1L1aztcjRNKcztN_KTqvR12q_CZ3a4rjX",
+      "parent_id": "1RmKQq61mV4c6ER-5voSygsnVIT4cdWx2",
+      "name": "VIỆT ĐIỆN U LINH TẬP.epub",
+      "mime": "application/epub+zip",
+      "size": 367493,
+      "modified": "2026-08-15T04:32:07.000Z",
+      "checksum": "4e21342a73e695b32d5a7d5b6619f954",
+      "folder": false
+    },
+    {
+      "id": "1F_uhjzaPJ9nJ38SEcYipwPmZuIkchegv",
+      "parent_id": "1RmKQq61mV4c6ER-5voSygsnVIT4cdWx2",
+      "name": "VIỆT ĐIỆN U LINH TẬP.pdf",
+      "mime": "application/pdf",
+      "size": 591094,
+      "modified": "2026-08-15T04:32:05.000Z",
+      "checksum": "887cef8fe3ba231f8cf293196a8f4ffc",
+      "folder": false
+    }
+  ]
+}

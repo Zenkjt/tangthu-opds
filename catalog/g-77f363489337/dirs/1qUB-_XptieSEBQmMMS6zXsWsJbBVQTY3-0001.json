@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1qUB-_XptieSEBQmMMS6zXsWsJbBVQTY3",
+  "page": 1,
+  "items": [
+    {
+      "id": "1R8AKqs3U_aYEZzFCwqrRrbA-CYKOUwf2",
+      "parent_id": "1qUB-_XptieSEBQmMMS6zXsWsJbBVQTY3",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2657,
+      "modified": "2026-08-15T16:27:52.000Z",
+      "checksum": "62672ecfc97a10a128f34e9b48bbbeac",
+      "folder": false
+    },
+    {
+      "id": "1MvjocGdWblRXVxa3s-G1mJH7EK97QhNJ",
+      "parent_id": "1qUB-_XptieSEBQmMMS6zXsWsJbBVQTY3",
+      "name": "ĐỘC SỦNG THÁNH TÂM.epub",
+      "mime": "application/epub+zip",
+      "size": 1470924,
+      "modified": "2026-08-15T16:28:06.000Z",
+      "checksum": "879ed6382fe2f4b151c2ede755365a2c",
+      "folder": false
+    },
+    {
+      "id": "1BIHl30jObVvj8gN95mCnj13cSJ4oJgdK",
+      "parent_id": "1qUB-_XptieSEBQmMMS6zXsWsJbBVQTY3",
+      "name": "ĐỘC SỦNG THÁNH TÂM.pdf",
+      "mime": "application/pdf",
+      "size": 6169802,
+      "modified": "2026-08-15T16:28:03.000Z",
+      "checksum": "29ce6939e534466cf6326b8a4ca2b8e7",
+      "folder": false
+    }
+  ]
+}

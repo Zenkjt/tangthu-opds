@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1wWDKYrAccM-ujThwAsDDQOj-ZJxbkxec",
+  "page": 1,
+  "items": [
+    {
+      "id": "1GDjz5mMxWtwOPUcNlWODuX0ZgmVnvB-u",
+      "parent_id": "1wWDKYrAccM-ujThwAsDDQOj-ZJxbkxec",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4278,
+      "modified": "2026-08-15T05:38:19.000Z",
+      "checksum": "6d764dc28c2d344bbbbcc9eafa7899dd",
+      "folder": false
+    },
+    {
+      "id": "1MT-KfR1Bl8A7SsOq-N-UcstbGT6qEKI-",
+      "parent_id": "1wWDKYrAccM-ujThwAsDDQOj-ZJxbkxec",
+      "name": "NGHỆ THUẬT “CÂU” LIKE.epub",
+      "mime": "application/epub+zip",
+      "size": 1219852,
+      "modified": "2026-08-15T05:38:26.000Z",
+      "checksum": "989fa6481ce1e7e03a6b02f8c4054c4c",
+      "folder": false
+    },
+    {
+      "id": "1jeY5VwG42XWTU9vAm9KVMQ0OtZI9ks9s",
+      "parent_id": "1wWDKYrAccM-ujThwAsDDQOj-ZJxbkxec",
+      "name": "NGHỆ THUẬT “CÂU” LIKE.pdf",
+      "mime": "application/pdf",
+      "size": 2658711,
+      "modified": "2026-08-15T05:38:24.000Z",
+      "checksum": "584ff7c1a6c381c0eda77af72bd9d269",
+      "folder": false
+    }
+  ]
+}

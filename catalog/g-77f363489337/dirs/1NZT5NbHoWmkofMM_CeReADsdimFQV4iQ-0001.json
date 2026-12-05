@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1NZT5NbHoWmkofMM_CeReADsdimFQV4iQ",
+  "page": 1,
+  "items": [
+    {
+      "id": "16LaX3btyK7NyhdHkMXpqSY45Hh9ZRPWq",
+      "parent_id": "1NZT5NbHoWmkofMM_CeReADsdimFQV4iQ",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 440,
+      "modified": "2026-08-15T04:54:14.000Z",
+      "checksum": "9d0085bf059a4244dd0e74e19b6cc15d",
+      "folder": false
+    },
+    {
+      "id": "1Ms3HqSZFETMw7K8MvXqrNW4REQOelHsH",
+      "parent_id": "1NZT5NbHoWmkofMM_CeReADsdimFQV4iQ",
+      "name": "NHÀ VĂN NỮ NGUYỄN NGỌC TƯ.epub",
+      "mime": "application/epub+zip",
+      "size": 219775,
+      "modified": "2026-08-15T04:54:23.000Z",
+      "checksum": "d34f3335dcc467c0a9ba34ed06828413",
+      "folder": false
+    },
+    {
+      "id": "1tmHj6AtspvBYt_9POJBYiscBtItW2aNt",
+      "parent_id": "1NZT5NbHoWmkofMM_CeReADsdimFQV4iQ",
+      "name": "NHÀ VĂN NỮ NGUYỄN NGỌC TƯ.pdf",
+      "mime": "application/pdf",
+      "size": 88518,
+      "modified": "2026-08-15T04:54:18.000Z",
+      "checksum": "baceeb87864b42f05e3c7c4527d13c6c",
+      "folder": false
+    }
+  ]
+}

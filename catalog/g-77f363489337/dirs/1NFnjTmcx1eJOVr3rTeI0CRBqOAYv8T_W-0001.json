@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1NFnjTmcx1eJOVr3rTeI0CRBqOAYv8T_W",
+  "page": 1,
+  "items": [
+    {
+      "id": "1TActyXPBtE9CZ9wEj2_h8pTRqxAKzdgx",
+      "parent_id": "1NFnjTmcx1eJOVr3rTeI0CRBqOAYv8T_W",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3135,
+      "modified": "2026-08-15T05:14:09.000Z",
+      "checksum": "cc6edf38af8958f4d113e42bd39cbfa7",
+      "folder": false
+    },
+    {
+      "id": "1TaViABsLZv3ebplyZF-uuS0yKvo_A2Sd",
+      "parent_id": "1NFnjTmcx1eJOVr3rTeI0CRBqOAYv8T_W",
+      "name": "TRUY TÌM CĂN NGUYÊN TĂNG TRƯỞNG.epub",
+      "mime": "application/epub+zip",
+      "size": 863117,
+      "modified": "2026-08-15T05:14:18.000Z",
+      "checksum": "ee8c1a099de7fafdf88493b8416e0556",
+      "folder": false
+    },
+    {
+      "id": "1vrsMlJvIOxlj9Por44uxnI2J-kELbbYq",
+      "parent_id": "1NFnjTmcx1eJOVr3rTeI0CRBqOAYv8T_W",
+      "name": "TRUY TÌM CĂN NGUYÊN TĂNG TRƯỞNG.pdf",
+      "mime": "application/pdf",
+      "size": 2343655,
+      "modified": "2026-08-15T05:14:15.000Z",
+      "checksum": "a0d2921eda3e92cac3e9b452628e2678",
+      "folder": false
+    }
+  ]
+}

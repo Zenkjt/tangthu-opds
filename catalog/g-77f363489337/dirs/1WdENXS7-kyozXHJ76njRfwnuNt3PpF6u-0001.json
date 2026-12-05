@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1WdENXS7-kyozXHJ76njRfwnuNt3PpF6u",
+  "page": 1,
+  "items": [
+    {
+      "id": "1cIBizZqA0UwhcGJ8XMF7aCsdr2mBL5eF",
+      "parent_id": "1WdENXS7-kyozXHJ76njRfwnuNt3PpF6u",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 8330,
+      "modified": "2026-08-15T05:15:21.000Z",
+      "checksum": "f991a77fd4f4aac49c0db7067c28c4b5",
+      "folder": false
+    },
+    {
+      "id": "1cK6AK4bPjAwak0rHXrGMcpo2DFdjqwEo",
+      "parent_id": "1WdENXS7-kyozXHJ76njRfwnuNt3PpF6u",
+      "name": "HƠN CẢ TIỀN.epub",
+      "mime": "application/epub+zip",
+      "size": 331840,
+      "modified": "2026-08-15T05:15:27.000Z",
+      "checksum": "8d4faa7a83a91df9f173ebf56b393c9e",
+      "folder": false
+    },
+    {
+      "id": "1H5nDj7EkmOtRzZdMpwCyaHfO3H47HDY0",
+      "parent_id": "1WdENXS7-kyozXHJ76njRfwnuNt3PpF6u",
+      "name": "HƠN CẢ TIỀN.pdf",
+      "mime": "application/pdf",
+      "size": 670292,
+      "modified": "2026-08-15T05:15:25.000Z",
+      "checksum": "0f735c2a9925d97fd0709623dce68631",
+      "folder": false
+    }
+  ]
+}

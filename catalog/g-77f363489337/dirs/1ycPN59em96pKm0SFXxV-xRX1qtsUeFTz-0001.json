@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1ycPN59em96pKm0SFXxV-xRX1qtsUeFTz",
+  "page": 1,
+  "items": [
+    {
+      "id": "1TzJV6K89Koy-5AZsaEKDeHSnhdclXjVF",
+      "parent_id": "1ycPN59em96pKm0SFXxV-xRX1qtsUeFTz",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1044,
+      "modified": "2026-08-15T05:38:41.000Z",
+      "checksum": "12d2c9de62a83823d8d93e0f4ba0d742",
+      "folder": false
+    },
+    {
+      "id": "1slBkP51iwIEWreKD6DPYbX7pHnURKvX5",
+      "parent_id": "1ycPN59em96pKm0SFXxV-xRX1qtsUeFTz",
+      "name": "WALMART - SIÊU THỊ BÁN LẺ.epub",
+      "mime": "application/epub+zip",
+      "size": 749114,
+      "modified": "2026-08-15T05:38:48.000Z",
+      "checksum": "98bba1b574e7aca88111ae5a85049a82",
+      "folder": false
+    },
+    {
+      "id": "1yyoscf-yui3k6oL2eI7WY4R-ThZLv3xY",
+      "parent_id": "1ycPN59em96pKm0SFXxV-xRX1qtsUeFTz",
+      "name": "WALMART - SIÊU THỊ BÁN LẺ.pdf",
+      "mime": "application/pdf",
+      "size": 833500,
+      "modified": "2026-08-15T05:38:45.000Z",
+      "checksum": "067594bf3098ccd35bbc685d070983dc",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1DYIvuzJs2nLl420P1SF9K3cJg5uEptHi",
+  "page": 1,
+  "items": [
+    {
+      "id": "14KegO3nKfkeyNf_1WItTL8qbRCjEgJl9",
+      "parent_id": "1DYIvuzJs2nLl420P1SF9K3cJg5uEptHi",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 610,
+      "modified": "2026-08-15T04:40:47.000Z",
+      "checksum": "0a7d977e620d76100194f85be3672ad6",
+      "folder": false
+    },
+    {
+      "id": "1lWlywZNZ4rw93YrB8ChterJvgng2p2NQ",
+      "parent_id": "1DYIvuzJs2nLl420P1SF9K3cJg5uEptHi",
+      "name": "THẾ THỨ CÁC TRIỀU VUA VIỆT NAM.epub",
+      "mime": "application/epub+zip",
+      "size": 627956,
+      "modified": "2026-08-15T04:40:53.000Z",
+      "checksum": "69c6c3dd96f5fc82315292ce150eb39b",
+      "folder": false
+    },
+    {
+      "id": "1RsE2Sx1A7VgNfDDp6Vp_OXVLKzloFAPU",
+      "parent_id": "1DYIvuzJs2nLl420P1SF9K3cJg5uEptHi",
+      "name": "THẾ THỨ CÁC TRIỀU VUA VIỆT NAM.pdf",
+      "mime": "application/pdf",
+      "size": 602926,
+      "modified": "2026-08-15T04:40:50.000Z",
+      "checksum": "ae261697c5ada11b289c0069da04fbe7",
+      "folder": false
+    }
+  ]
+}

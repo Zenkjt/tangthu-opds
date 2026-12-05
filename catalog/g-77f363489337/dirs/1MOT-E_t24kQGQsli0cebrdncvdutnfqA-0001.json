@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1MOT-E_t24kQGQsli0cebrdncvdutnfqA",
+  "page": 1,
+  "items": [
+    {
+      "id": "11VZH62eYI1mnsXVT3txNP3MqXhh73Q-7",
+      "parent_id": "1MOT-E_t24kQGQsli0cebrdncvdutnfqA",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 542,
+      "modified": "2026-08-15T04:54:04.000Z",
+      "checksum": "414c90bb708cdefa2a39b3426a786264",
+      "folder": false
+    },
+    {
+      "id": "1rqesGP3knX7FRMZZThf5wIT8IMgcRQsz",
+      "parent_id": "1MOT-E_t24kQGQsli0cebrdncvdutnfqA",
+      "name": "NHÀ VĂN NGUYỄN CÔNG HOAN.epub",
+      "mime": "application/epub+zip",
+      "size": 232954,
+      "modified": "2026-08-15T04:54:18.000Z",
+      "checksum": "de8dbfd30a60807e24409a3e6103df8b",
+      "folder": false
+    },
+    {
+      "id": "1M7sOH837gXwt_C884taBWWyRgWiaI9TM",
+      "parent_id": "1MOT-E_t24kQGQsli0cebrdncvdutnfqA",
+      "name": "NHÀ VĂN NGUYỄN CÔNG HOAN.pdf",
+      "mime": "application/pdf",
+      "size": 107776,
+      "modified": "2026-08-15T04:54:12.000Z",
+      "checksum": "acd5a6eba4caab3a462104e89ac6f6b4",
+      "folder": false
+    }
+  ]
+}

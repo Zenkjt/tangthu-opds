@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1PTnawKkMGlciCLhjEm_8918p6GaKD-8p",
+  "page": 1,
+  "items": [
+    {
+      "id": "1e-57tgfYtfodG7hqaIDy_fIkAoIZIqp3",
+      "parent_id": "1PTnawKkMGlciCLhjEm_8918p6GaKD-8p",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3821,
+      "modified": "2026-08-15T04:36:33.000Z",
+      "checksum": "dc2572fd14577898b2d001fd4024ec8f",
+      "folder": false
+    },
+    {
+      "id": "1x7sLpa7hz7KsLANEAgawaTsPzirFiKrs",
+      "parent_id": "1PTnawKkMGlciCLhjEm_8918p6GaKD-8p",
+      "name": "HOÀNG ĐẾ CUỐI CÙNG.epub",
+      "mime": "application/epub+zip",
+      "size": 595531,
+      "modified": "2026-08-15T04:36:44.000Z",
+      "checksum": "465ce3333e3d6dbe90198deeaae6ad0d",
+      "folder": false
+    },
+    {
+      "id": "1HXHjj6ZUk7KQQBZFf8qHM5mP_Q8X358u",
+      "parent_id": "1PTnawKkMGlciCLhjEm_8918p6GaKD-8p",
+      "name": "HOÀNG ĐẾ CUỐI CÙNG.pdf",
+      "mime": "application/pdf",
+      "size": 1339779,
+      "modified": "2026-08-15T04:36:39.000Z",
+      "checksum": "9e7b3efd07e18662cfacf328a21f9fcd",
+      "folder": false
+    }
+  ]
+}

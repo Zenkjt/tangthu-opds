@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1j7P0e8u0iqsIb3uyM1wvS0Um80sb7fr_",
+  "page": 1,
+  "items": [
+    {
+      "id": "1Np1rzwBpztBG3sPB6z5ukaAl4qK9IN5K",
+      "parent_id": "1j7P0e8u0iqsIb3uyM1wvS0Um80sb7fr_",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3424,
+      "modified": "2026-08-15T05:38:03.000Z",
+      "checksum": "31c3cfb2d29245e8b86d9737ada35d94",
+      "folder": false
+    },
+    {
+      "id": "1Bvk7g04d1cMYLUIlKyD99mnekzPBcQtx",
+      "parent_id": "1j7P0e8u0iqsIb3uyM1wvS0Um80sb7fr_",
+      "name": "MARKETING CHO BÁN LẺ.epub",
+      "mime": "application/epub+zip",
+      "size": 694227,
+      "modified": "2026-08-15T05:38:11.000Z",
+      "checksum": "082629c7c663f2d14d7b1032d1b7cec8",
+      "folder": false
+    },
+    {
+      "id": "1fLYR63_xqPqjD-jd-QDI1a09IV5paOmO",
+      "parent_id": "1j7P0e8u0iqsIb3uyM1wvS0Um80sb7fr_",
+      "name": "MARKETING CHO BÁN LẺ.pdf",
+      "mime": "application/pdf",
+      "size": 1117884,
+      "modified": "2026-08-15T05:38:08.000Z",
+      "checksum": "664c7fee12da2d2a04ab8598e48bb7a0",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1OGAGjCyti_CkPCj4CbfYAnCwnX9ZYycN",
+  "page": 1,
+  "items": [
+    {
+      "id": "1chyFnIfAcH3eLFgG31fi-e61DGB78jiR",
+      "parent_id": "1OGAGjCyti_CkPCj4CbfYAnCwnX9ZYycN",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 885,
+      "modified": "2026-08-15T05:22:31.000Z",
+      "checksum": "833319d65a20608f9a793ef94e06f583",
+      "folder": false
+    },
+    {
+      "id": "1T1QTrqhwOXlQ1Wmu6JMAj_wISobvKkwF",
+      "parent_id": "1OGAGjCyti_CkPCj4CbfYAnCwnX9ZYycN",
+      "name": "NÓI LUÔN CHO NÓ VUÔNG.epub",
+      "mime": "application/epub+zip",
+      "size": 282410,
+      "modified": "2026-08-15T05:22:38.000Z",
+      "checksum": "ba4d1892097835a923acc3cc022b2aee",
+      "folder": false
+    },
+    {
+      "id": "12CxzQ2AWzMp9dhb12MLWNTO1HZ_DDmRE",
+      "parent_id": "1OGAGjCyti_CkPCj4CbfYAnCwnX9ZYycN",
+      "name": "NÓI LUÔN CHO NÓ VUÔNG.pdf",
+      "mime": "application/pdf",
+      "size": 902856,
+      "modified": "2026-08-15T05:22:36.000Z",
+      "checksum": "b7d9858a6e7f77ff5393502dbb1a39de",
+      "folder": false
+    }
+  ]
+}

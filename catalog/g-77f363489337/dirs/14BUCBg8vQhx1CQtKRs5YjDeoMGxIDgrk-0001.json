@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "14BUCBg8vQhx1CQtKRs5YjDeoMGxIDgrk",
+  "page": 1,
+  "items": [
+    {
+      "id": "1JrTyelyrPDjBkuevOPAoRK9CqfvSwW32",
+      "parent_id": "14BUCBg8vQhx1CQtKRs5YjDeoMGxIDgrk",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4217,
+      "modified": "2026-08-15T12:07:37.000Z",
+      "checksum": "932baaac036a278e80a075d2bc4ac1dd",
+      "folder": false
+    },
+    {
+      "id": "1MUQsNkX9rBqyq1cUG-XrpohCTw36ac0w",
+      "parent_id": "14BUCBg8vQhx1CQtKRs5YjDeoMGxIDgrk",
+      "name": "SA MẠC NỞ HOA.epub",
+      "mime": "application/epub+zip",
+      "size": 423151,
+      "modified": "2026-08-15T12:07:43.000Z",
+      "checksum": "31962756914831abdd07aad8599046c7",
+      "folder": false
+    },
+    {
+      "id": "1er-pjp1qaNPV1owHn7DHBAcLUlymt4um",
+      "parent_id": "14BUCBg8vQhx1CQtKRs5YjDeoMGxIDgrk",
+      "name": "SA MẠC NỞ HOA.pdf",
+      "mime": "application/pdf",
+      "size": 837163,
+      "modified": "2026-08-15T12:07:41.000Z",
+      "checksum": "78534e8cf7a3ea69000c2463512dc023",
+      "folder": false
+    }
+  ]
+}

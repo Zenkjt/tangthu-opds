@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1PiDRD6YwgXrRSmFJKkogFvG-A1mP1yWO",
+  "page": 1,
+  "items": [
+    {
+      "id": "1UxSXdtp8kCw7myPMKscmXjIpYFBrKNlA",
+      "parent_id": "1PiDRD6YwgXrRSmFJKkogFvG-A1mP1yWO",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3019,
+      "modified": "2026-08-15T14:52:50.000Z",
+      "checksum": "3e8097bc0489795f3080c691a1a2135a",
+      "folder": false
+    },
+    {
+      "id": "1-NlRkSkk9qL0cPgs6Knu8mM1qY8PLhHA",
+      "parent_id": "1PiDRD6YwgXrRSmFJKkogFvG-A1mP1yWO",
+      "name": "NHỮNG CUỘC PHIÊU LƯU CỦA HUCKLEBERRY FINN.epub",
+      "mime": "application/epub+zip",
+      "size": 466394,
+      "modified": "2026-08-15T14:53:01.000Z",
+      "checksum": "8eb49220be324948fb2a2f2274a32b51",
+      "folder": false
+    },
+    {
+      "id": "1o7nRAaO06_Q0NNpDb5lwwTqQPKo1iZpp",
+      "parent_id": "1PiDRD6YwgXrRSmFJKkogFvG-A1mP1yWO",
+      "name": "NHỮNG CUỘC PHIÊU LƯU CỦA HUCKLEBERRY FINN.pdf",
+      "mime": "application/pdf",
+      "size": 1268215,
+      "modified": "2026-08-15T14:52:58.000Z",
+      "checksum": "ec7fe7f0e0a46250f146c1f1b2ca4d27",
+      "folder": false
+    }
+  ]
+}

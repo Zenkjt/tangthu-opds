@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1weO8ggh6k2FbpkvrFKmMywyNpSrG3TVO",
+  "page": 1,
+  "items": [
+    {
+      "id": "19N73tNPQ7xsJrIc8RzeyizPd6rawShdn",
+      "parent_id": "1weO8ggh6k2FbpkvrFKmMywyNpSrG3TVO",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1138,
+      "modified": "2026-08-15T04:26:33.000Z",
+      "checksum": "7c1e3e324df47bcf4f9745f21494b931",
+      "folder": false
+    },
+    {
+      "id": "1hmD8-MdM-MXrWCf4IMYt2826MgIAE_cj",
+      "parent_id": "1weO8ggh6k2FbpkvrFKmMywyNpSrG3TVO",
+      "name": "VIỆT NAM SỬ LƯỢC.epub",
+      "mime": "application/epub+zip",
+      "size": 753350,
+      "modified": "2026-08-15T04:26:44.000Z",
+      "checksum": "90e49c0207db348dde01726166c01cc8",
+      "folder": false
+    },
+    {
+      "id": "1l_wPX996Zm2BPxS8axPkVZzyJiV93cw0",
+      "parent_id": "1weO8ggh6k2FbpkvrFKmMywyNpSrG3TVO",
+      "name": "VIỆT NAM SỬ LƯỢC.pdf",
+      "mime": "application/pdf",
+      "size": 2146356,
+      "modified": "2026-08-15T04:26:41.000Z",
+      "checksum": "c2668f9a5e47b2ff2233f3cd8fe95dab",
+      "folder": false
+    }
+  ]
+}

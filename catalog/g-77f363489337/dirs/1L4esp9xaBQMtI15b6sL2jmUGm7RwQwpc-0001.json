@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1L4esp9xaBQMtI15b6sL2jmUGm7RwQwpc",
+  "page": 1,
+  "items": [
+    {
+      "id": "1yMZN2hKw9ZazjkUXBWcqx00nQartFLvW",
+      "parent_id": "1L4esp9xaBQMtI15b6sL2jmUGm7RwQwpc",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4424,
+      "modified": "2026-08-15T11:34:55.000Z",
+      "checksum": "29b426ec9d2210e53f503a38441e36c6",
+      "folder": false
+    },
+    {
+      "id": "1meZbsNs5C_iaT1K3gkaBhDOSiIfayfih",
+      "parent_id": "1L4esp9xaBQMtI15b6sL2jmUGm7RwQwpc",
+      "name": "THIỀN HÀNH YẾU CHỈ.epub",
+      "mime": "application/epub+zip",
+      "size": 160632,
+      "modified": "2026-08-15T11:35:01.000Z",
+      "checksum": "7569013643225b426c7e6071896f0e0d",
+      "folder": false
+    },
+    {
+      "id": "1iQgm783TNp4Y8fwac7P3WYl3hED_sdkL",
+      "parent_id": "1L4esp9xaBQMtI15b6sL2jmUGm7RwQwpc",
+      "name": "THIỀN HÀNH YẾU CHỈ.pdf",
+      "mime": "application/pdf",
+      "size": 282850,
+      "modified": "2026-08-15T11:34:58.000Z",
+      "checksum": "d95ce96ca56be5136c4afc3f65b697d4",
+      "folder": false
+    }
+  ]
+}

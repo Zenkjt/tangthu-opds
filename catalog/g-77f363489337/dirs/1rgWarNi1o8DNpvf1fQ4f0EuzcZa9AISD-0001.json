@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1rgWarNi1o8DNpvf1fQ4f0EuzcZa9AISD",
+  "page": 1,
+  "items": [
+    {
+      "id": "1cMF2rznfNGIWs6-mVuai91qxTIldMigI",
+      "parent_id": "1rgWarNi1o8DNpvf1fQ4f0EuzcZa9AISD",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 5066,
+      "modified": "2026-08-15T04:48:02.000Z",
+      "checksum": "b2d01de68214437a0c9952de26533ca7",
+      "folder": false
+    },
+    {
+      "id": "1LT_S_9TqAxIl7jCv6CN53YXFCDsPZSy1",
+      "parent_id": "1rgWarNi1o8DNpvf1fQ4f0EuzcZa9AISD",
+      "name": "SỬ KÝ TƯ MÃ THIÊN.epub",
+      "mime": "application/epub+zip",
+      "size": 602523,
+      "modified": "2026-08-15T04:48:13.000Z",
+      "checksum": "ff88c5b470d5da4f81ee773481635d34",
+      "folder": false
+    },
+    {
+      "id": "1pdUs31Vr4rr0BRzZuRRPSycpwc8NOZxn",
+      "parent_id": "1rgWarNi1o8DNpvf1fQ4f0EuzcZa9AISD",
+      "name": "SỬ KÝ TƯ MÃ THIÊN.pdf",
+      "mime": "application/pdf",
+      "size": 2347324,
+      "modified": "2026-08-15T04:48:10.000Z",
+      "checksum": "6ec02efed46d9e7c981735e5858f85e2",
+      "folder": false
+    }
+  ]
+}

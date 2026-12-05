@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1qyptVZABx6S-r3AqndNeK08TJ0u-1zLa",
+  "page": 1,
+  "items": [
+    {
+      "id": "1BTSwoNViKXp1StQPqwbUJs-YA5X_x0Ol",
+      "parent_id": "1qyptVZABx6S-r3AqndNeK08TJ0u-1zLa",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 575,
+      "modified": "2026-08-15T12:02:36.000Z",
+      "checksum": "8141372578abfe0f4a3aaf1c8dd6fa9a",
+      "folder": false
+    },
+    {
+      "id": "1lzEbs7EaGNIf-0E49tD3cDm9vRn__sBx",
+      "parent_id": "1qyptVZABx6S-r3AqndNeK08TJ0u-1zLa",
+      "name": "NHỊ THẬP TỨ HIẾU.epub",
+      "mime": "application/epub+zip",
+      "size": 1485602,
+      "modified": "2026-08-15T12:02:46.000Z",
+      "checksum": "e87bc9ba032b07585816a80eb1b21c4b",
+      "folder": false
+    },
+    {
+      "id": "1QDQXbQhIIBeVSmPHqOxVGg2u47dmHxnl",
+      "parent_id": "1qyptVZABx6S-r3AqndNeK08TJ0u-1zLa",
+      "name": "NHỊ THẬP TỨ HIẾU.pdf",
+      "mime": "application/pdf",
+      "size": 1221719,
+      "modified": "2026-08-15T12:02:42.000Z",
+      "checksum": "f5b9f791bdcd8c3b1ba3d8d070afbcbc",
+      "folder": false
+    }
+  ]
+}

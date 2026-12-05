@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1pggVAjZmtzVB0z1Dwoye5Sf6ktHURemr",
+  "page": 1,
+  "items": [
+    {
+      "id": "1G9u8GNUKVAy8kPCn7iEtrh1J0k7BhkxT",
+      "parent_id": "1pggVAjZmtzVB0z1Dwoye5Sf6ktHURemr",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3930,
+      "modified": "2026-08-15T05:23:40.000Z",
+      "checksum": "07f6a2b555b1d43adafb84a000b273f6",
+      "folder": false
+    },
+    {
+      "id": "1oIcbJLO3XdnMlnESOb8zkTD3j1yy3tcu",
+      "parent_id": "1pggVAjZmtzVB0z1Dwoye5Sf6ktHURemr",
+      "name": "VĨ ĐẠI DO LỰA CHỌN.epub",
+      "mime": "application/epub+zip",
+      "size": 603862,
+      "modified": "2026-08-15T05:23:47.000Z",
+      "checksum": "74d5e50ce4ce293f2c886817c7fc790c",
+      "folder": false
+    },
+    {
+      "id": "1tHpH2nC0rk7bBuNvR9alqv2WpPgw0qbo",
+      "parent_id": "1pggVAjZmtzVB0z1Dwoye5Sf6ktHURemr",
+      "name": "VĨ ĐẠI DO LỰA CHỌN.pdf",
+      "mime": "application/pdf",
+      "size": 1650946,
+      "modified": "2026-08-15T05:23:44.000Z",
+      "checksum": "e6ffb5767f477ff533e0df952c624aab",
+      "folder": false
+    }
+  ]
+}

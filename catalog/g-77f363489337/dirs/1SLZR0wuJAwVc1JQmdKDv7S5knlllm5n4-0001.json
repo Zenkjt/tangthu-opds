@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1SLZR0wuJAwVc1JQmdKDv7S5knlllm5n4",
+  "page": 1,
+  "items": [
+    {
+      "id": "1u0DHdQoySzTIVEJmRXUlvtR1hJ2brIqg",
+      "parent_id": "1SLZR0wuJAwVc1JQmdKDv7S5knlllm5n4",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 5654,
+      "modified": "2026-08-15T04:33:27.000Z",
+      "checksum": "d08edb9a1365408ff7759c920af97034",
+      "folder": false
+    },
+    {
+      "id": "1GrJE4Uq7n5pKHHU73NCPFsHa9yP7xhgb",
+      "parent_id": "1SLZR0wuJAwVc1JQmdKDv7S5knlllm5n4",
+      "name": "KÝ ỨC KHÔNG QUÊN.epub",
+      "mime": "application/epub+zip",
+      "size": 779312,
+      "modified": "2026-08-15T04:33:35.000Z",
+      "checksum": "432ea8050935742e4deaaa915d7046d3",
+      "folder": false
+    },
+    {
+      "id": "1YJO4GFu7pTxX1WjBxsF-vihPQdAbQ_tx",
+      "parent_id": "1SLZR0wuJAwVc1JQmdKDv7S5knlllm5n4",
+      "name": "KÝ ỨC KHÔNG QUÊN.pdf",
+      "mime": "application/pdf",
+      "size": 1179064,
+      "modified": "2026-08-15T04:33:32.000Z",
+      "checksum": "7978cfe94ba33620b925f75a75929e60",
+      "folder": false
+    }
+  ]
+}

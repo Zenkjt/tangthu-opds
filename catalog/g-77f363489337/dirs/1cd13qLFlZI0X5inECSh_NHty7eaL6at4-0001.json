@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1cd13qLFlZI0X5inECSh_NHty7eaL6at4",
+  "page": 1,
+  "items": [
+    {
+      "id": "1M-dxtsEPqy3VNVNFbPq7qe7Vg_8oLMWg",
+      "parent_id": "1cd13qLFlZI0X5inECSh_NHty7eaL6at4",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 799,
+      "modified": "2026-08-15T12:02:35.000Z",
+      "checksum": "2220eb4c129de1b70bed92908947e1b6",
+      "folder": false
+    },
+    {
+      "id": "1jkD2555jj_sxr9c15NKl6VCPnlgDe3jQ",
+      "parent_id": "1cd13qLFlZI0X5inECSh_NHty7eaL6at4",
+      "name": "NHỮNG CHUYỆN ĐÁNG SUY NGẪM.epub",
+      "mime": "application/epub+zip",
+      "size": 429183,
+      "modified": "2026-08-15T12:02:43.000Z",
+      "checksum": "c0b45c7ebfea38ee3f8a8c65b1017859",
+      "folder": false
+    },
+    {
+      "id": "1U0zVRTiWdBFMLTZqZvnLyKptwIIh2FaD",
+      "parent_id": "1cd13qLFlZI0X5inECSh_NHty7eaL6at4",
+      "name": "NHỮNG CHUYỆN ĐÁNG SUY NGẪM.pdf",
+      "mime": "application/pdf",
+      "size": 370253,
+      "modified": "2026-08-15T12:02:40.000Z",
+      "checksum": "3d81ee9d49ad30033616fd9daf93a07b",
+      "folder": false
+    }
+  ]
+}

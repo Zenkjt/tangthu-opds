@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1kIOrVKnQQe5xcfSSxMir7byL8JxH1khN",
+  "page": 1,
+  "items": [
+    {
+      "id": "17J04SlOiTtMR5YeKcQgAUL4-uazejGYe",
+      "parent_id": "1kIOrVKnQQe5xcfSSxMir7byL8JxH1khN",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1792,
+      "modified": "2026-08-15T04:19:39.000Z",
+      "checksum": "f85252f27a85b23345b24df92d5c7bd2",
+      "folder": false
+    },
+    {
+      "id": "1X-uVqVjoDKpNs67QncbbdLfapH4rzW1q",
+      "parent_id": "1kIOrVKnQQe5xcfSSxMir7byL8JxH1khN",
+      "name": "NÔNG SẢN ĐẬM ĐÀ.epub",
+      "mime": "application/epub+zip",
+      "size": 1947368,
+      "modified": "2026-08-15T04:19:46.000Z",
+      "checksum": "0fde70fa0caf17e7cd3be53da46a3f50",
+      "folder": false
+    },
+    {
+      "id": "1VnLE_y7k7PP4HUXQriX5-EQd-66NLMpI",
+      "parent_id": "1kIOrVKnQQe5xcfSSxMir7byL8JxH1khN",
+      "name": "NÔNG SẢN ĐẬM ĐÀ.pdf",
+      "mime": "application/pdf",
+      "size": 2024387,
+      "modified": "2026-08-15T04:19:43.000Z",
+      "checksum": "2358309e867aad5a46333da2919e2baa",
+      "folder": false
+    }
+  ]
+}

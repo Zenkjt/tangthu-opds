@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1BR7fPpMpQtED3lzQNCXSOhazUD4P_V1Q",
+  "page": 1,
+  "items": [
+    {
+      "id": "1GlZRyAXx3JO-NlOihHDT9fbWTfXx6R9c",
+      "parent_id": "1BR7fPpMpQtED3lzQNCXSOhazUD4P_V1Q",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3010,
+      "modified": "2026-08-15T05:20:27.000Z",
+      "checksum": "71e19fdab1b5e87c8a47e90beb359ecc",
+      "folder": false
+    },
+    {
+      "id": "1dsOwtBjmtquM7ikf11Lv0a2YTmp3W1L2",
+      "parent_id": "1BR7fPpMpQtED3lzQNCXSOhazUD4P_V1Q",
+      "name": "NHỮNG QUY TẮC ĐỂ GIÀU CÓ.epub",
+      "mime": "application/epub+zip",
+      "size": 347935,
+      "modified": "2026-08-15T05:20:33.000Z",
+      "checksum": "d5d9e470bec88d31a043e53cafa4df7e",
+      "folder": false
+    },
+    {
+      "id": "1L56SFDDrV2ZxEGOlCS5HNa40jLxlCaU3",
+      "parent_id": "1BR7fPpMpQtED3lzQNCXSOhazUD4P_V1Q",
+      "name": "NHỮNG QUY TẮC ĐỂ GIÀU CÓ.pdf",
+      "mime": "application/pdf",
+      "size": 672516,
+      "modified": "2026-08-15T05:20:31.000Z",
+      "checksum": "0af85f714023a009589f73653be32c95",
+      "folder": false
+    }
+  ]
+}

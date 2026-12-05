@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1yZ2-QG2vWhthhF-bpHP1s6YVmDBXMwz5",
+  "page": 1,
+  "items": [
+    {
+      "id": "1rVxk2lCNAWKss50RmNSZ2fxHFFIamJJQ",
+      "parent_id": "1yZ2-QG2vWhthhF-bpHP1s6YVmDBXMwz5",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 869,
+      "modified": "2026-08-15T04:54:31.000Z",
+      "checksum": "05983307264007b0edc2a83b4b3e5351",
+      "folder": false
+    },
+    {
+      "id": "1SDUkPnW78EhuJJkNPdt4Kb2QybzWnU7m",
+      "parent_id": "1yZ2-QG2vWhthhF-bpHP1s6YVmDBXMwz5",
+      "name": "NGUYỄN DU (1766-1820).epub",
+      "mime": "application/epub+zip",
+      "size": 379313,
+      "modified": "2026-08-15T04:54:38.000Z",
+      "checksum": "b6be55a57f0648cf6285fc5f0fa257de",
+      "folder": false
+    },
+    {
+      "id": "1nAkz3ARdVHifY1kFVrD0IuP_HuMlW7Rm",
+      "parent_id": "1yZ2-QG2vWhthhF-bpHP1s6YVmDBXMwz5",
+      "name": "NGUYỄN DU (1766-1820).pdf",
+      "mime": "application/pdf",
+      "size": 94326,
+      "modified": "2026-08-15T04:54:35.000Z",
+      "checksum": "e143198e1049b29b3a07f1cec3f4a366",
+      "folder": false
+    }
+  ]
+}

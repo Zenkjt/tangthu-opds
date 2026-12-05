@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1kvtkLs9HVtteHoEIu5s-HJ_3DUS6jFmq",
+  "page": 1,
+  "items": [
+    {
+      "id": "15LVpdIDhljMZdBVCeqInj3xkJOp5VbRa",
+      "parent_id": "1kvtkLs9HVtteHoEIu5s-HJ_3DUS6jFmq",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4041,
+      "modified": "2026-08-15T04:50:24.000Z",
+      "checksum": "6eb42a895700d23d47ec6f75a2cbf1b2",
+      "folder": false
+    },
+    {
+      "id": "1uhN-cpT0MMqD4CY9-z33VH0dUlTL2kYd",
+      "parent_id": "1kvtkLs9HVtteHoEIu5s-HJ_3DUS6jFmq",
+      "name": "HỒ CẨM ĐÀO - CON ĐƯỜNG PHÍA TRƯỚC.epub",
+      "mime": "application/epub+zip",
+      "size": 612928,
+      "modified": "2026-08-15T04:50:36.000Z",
+      "checksum": "da1910e3c8471abcf9e393d915507460",
+      "folder": false
+    },
+    {
+      "id": "1bkRYgP-xOBbMwRRn30DUnkXcCA0lgSXe",
+      "parent_id": "1kvtkLs9HVtteHoEIu5s-HJ_3DUS6jFmq",
+      "name": "HỒ CẨM ĐÀO - CON ĐƯỜNG PHÍA TRƯỚC.pdf",
+      "mime": "application/pdf",
+      "size": 1692360,
+      "modified": "2026-08-15T04:50:31.000Z",
+      "checksum": "039eab68e751e81aab715bab23f72f22",
+      "folder": false
+    }
+  ]
+}

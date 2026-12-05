@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1tRsWNoqPUta3VmunkmPmRjXedwqgPcny",
+  "page": 1,
+  "items": [
+    {
+      "id": "1ah1SskLuulylT-NlN6KH2QqjXBkTF99U",
+      "parent_id": "1tRsWNoqPUta3VmunkmPmRjXedwqgPcny",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4168,
+      "modified": "2026-08-15T05:17:29.000Z",
+      "checksum": "f62d6af0c37344ef12e215152bd5d71c",
+      "folder": false
+    },
+    {
+      "id": "1M-S9gaS-vExya3_s9Zyf_QlPBWqyGC8g",
+      "parent_id": "1tRsWNoqPUta3VmunkmPmRjXedwqgPcny",
+      "name": "HƯỚNG DẪN GIAO DỊCH THEO SÓNG ELLIOTT.epub",
+      "mime": "application/epub+zip",
+      "size": 2915048,
+      "modified": "2026-08-15T05:17:37.000Z",
+      "checksum": "5bbbc7951f85bbf79b9355f866530cdb",
+      "folder": false
+    },
+    {
+      "id": "1EDAucZOGC6HXhUNa58dfDMSAzRcwSc1M",
+      "parent_id": "1tRsWNoqPUta3VmunkmPmRjXedwqgPcny",
+      "name": "HƯỚNG DẪN GIAO DỊCH THEO SÓNG ELLIOTT.pdf",
+      "mime": "application/pdf",
+      "size": 2563050,
+      "modified": "2026-08-15T05:17:33.000Z",
+      "checksum": "ee68bd6f19b53b72816dfa16311e50d3",
+      "folder": false
+    }
+  ]
+}

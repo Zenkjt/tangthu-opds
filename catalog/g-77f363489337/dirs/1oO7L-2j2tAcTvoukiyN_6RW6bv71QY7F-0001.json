@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1oO7L-2j2tAcTvoukiyN_6RW6bv71QY7F",
+  "page": 1,
+  "items": [
+    {
+      "id": "1KCht9IL_Bfuq3y1lyZcdoFr9WcdgKQAe",
+      "parent_id": "1oO7L-2j2tAcTvoukiyN_6RW6bv71QY7F",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2447,
+      "modified": "2026-08-15T04:32:30.000Z",
+      "checksum": "a12873639b6f64959491d3f908d91125",
+      "folder": false
+    },
+    {
+      "id": "1VSpycJC8i8MRH5OGP33LCMEbEiI_1pc-",
+      "parent_id": "1oO7L-2j2tAcTvoukiyN_6RW6bv71QY7F",
+      "name": "TÂY NINH XƯA.epub",
+      "mime": "application/epub+zip",
+      "size": 588497,
+      "modified": "2026-08-15T04:32:38.000Z",
+      "checksum": "e4bec0c338764f1ed8cb367148a322e7",
+      "folder": false
+    },
+    {
+      "id": "1K5X8LVn2uoMJC4gS6rOMp5Pgayhz6mpA",
+      "parent_id": "1oO7L-2j2tAcTvoukiyN_6RW6bv71QY7F",
+      "name": "TÂY NINH XƯA.pdf",
+      "mime": "application/pdf",
+      "size": 982066,
+      "modified": "2026-08-15T04:32:35.000Z",
+      "checksum": "dea9e0033df737cc49ad33d0974cab86",
+      "folder": false
+    }
+  ]
+}

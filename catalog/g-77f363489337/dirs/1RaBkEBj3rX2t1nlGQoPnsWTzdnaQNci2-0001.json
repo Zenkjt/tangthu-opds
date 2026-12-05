@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1RaBkEBj3rX2t1nlGQoPnsWTzdnaQNci2",
+  "page": 1,
+  "items": [
+    {
+      "id": "1__8zMe2p9ZS_Rx1tBYe33NddEfepNbR0",
+      "parent_id": "1RaBkEBj3rX2t1nlGQoPnsWTzdnaQNci2",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 16822,
+      "modified": "2026-08-15T04:55:19.000Z",
+      "checksum": "5e81f2ac56335f513708234110ce6946",
+      "folder": false
+    },
+    {
+      "id": "1jIms2MUsfuYOqIOh6QMR3twL91zA11cO",
+      "parent_id": "1RaBkEBj3rX2t1nlGQoPnsWTzdnaQNci2",
+      "name": "EINSTEIN CUỘC ĐỜI VÀ VŨ TRỤ.epub",
+      "mime": "application/epub+zip",
+      "size": 1529171,
+      "modified": "2026-08-15T04:55:34.000Z",
+      "checksum": "4d0e7b1d3e8c46bd6759f47967bb7090",
+      "folder": false
+    },
+    {
+      "id": "1Soo7yNIhCbABBuMne4WX5y711Pzhm1tM",
+      "parent_id": "1RaBkEBj3rX2t1nlGQoPnsWTzdnaQNci2",
+      "name": "EINSTEIN CUỘC ĐỜI VÀ VŨ TRỤ.pdf",
+      "mime": "application/pdf",
+      "size": 2963194,
+      "modified": "2026-08-15T04:55:31.000Z",
+      "checksum": "d3cccde28f009a5f9adf144534543765",
+      "folder": false
+    }
+  ]
+}

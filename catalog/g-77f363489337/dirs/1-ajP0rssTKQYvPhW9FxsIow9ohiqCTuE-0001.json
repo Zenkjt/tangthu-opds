@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1-ajP0rssTKQYvPhW9FxsIow9ohiqCTuE",
+  "page": 1,
+  "items": [
+    {
+      "id": "1ZeYVlsJZzNExhNcML57mUDF5y_h9yw3L",
+      "parent_id": "1-ajP0rssTKQYvPhW9FxsIow9ohiqCTuE",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 6556,
+      "modified": "2026-08-15T05:23:32.000Z",
+      "checksum": "26c3537b905cecebc0ca727cf94a54a9",
+      "folder": false
+    },
+    {
+      "id": "1FsAM19XfAs9KcppiZdYNNzRvpiwDrE2A",
+      "parent_id": "1-ajP0rssTKQYvPhW9FxsIow9ohiqCTuE",
+      "name": "NHỮNG KHOẢNH KHẮC XUẤT THẦN.epub",
+      "mime": "application/epub+zip",
+      "size": 569337,
+      "modified": "2026-08-15T05:23:39.000Z",
+      "checksum": "8b45a94aa0a4f5baef8380bb4cd393e2",
+      "folder": false
+    },
+    {
+      "id": "1S1OtAIZkn0Yc5YC7Ff0zUqR1bTuOOgrM",
+      "parent_id": "1-ajP0rssTKQYvPhW9FxsIow9ohiqCTuE",
+      "name": "NHỮNG KHOẢNH KHẮC XUẤT THẦN.pdf",
+      "mime": "application/pdf",
+      "size": 1450581,
+      "modified": "2026-08-15T05:23:37.000Z",
+      "checksum": "1fd622f0cad760b847e675128b119dd8",
+      "folder": false
+    }
+  ]
+}

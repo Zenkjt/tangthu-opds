@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1jFFvq81KQjjLprm4HhuImfo2HbxICP5q",
+  "page": 1,
+  "items": [
+    {
+      "id": "1OK-fnrx4D2hYIGTaGrrml66HAyVSP1lm",
+      "parent_id": "1jFFvq81KQjjLprm4HhuImfo2HbxICP5q",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2948,
+      "modified": "2026-08-15T04:41:22.000Z",
+      "checksum": "5b78dd9b14ba638c6a3fa805d1b5788b",
+      "folder": false
+    },
+    {
+      "id": "1us3WMFN770PsZvuKROeNOljOabpIAkFP",
+      "parent_id": "1jFFvq81KQjjLprm4HhuImfo2HbxICP5q",
+      "name": "TÂN CHÂU XƯA.epub",
+      "mime": "application/epub+zip",
+      "size": 1193809,
+      "modified": "2026-08-15T04:41:29.000Z",
+      "checksum": "be097194d644f4cacb39d9e536d579c5",
+      "folder": false
+    },
+    {
+      "id": "193oB7nvm4DC_Do3UP8bnpwiEHvnlbsod",
+      "parent_id": "1jFFvq81KQjjLprm4HhuImfo2HbxICP5q",
+      "name": "TÂN CHÂU XƯA.pdf",
+      "mime": "application/pdf",
+      "size": 2490113,
+      "modified": "2026-08-15T04:41:26.000Z",
+      "checksum": "dccdcd835ee1ea6825e2cb002f5bbe41",
+      "folder": false
+    }
+  ]
+}

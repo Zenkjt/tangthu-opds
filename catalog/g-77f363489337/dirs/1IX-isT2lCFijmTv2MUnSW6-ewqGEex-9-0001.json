@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1IX-isT2lCFijmTv2MUnSW6-ewqGEex-9",
+  "page": 1,
+  "items": [
+    {
+      "id": "1nw_pHGCVtpb0-vIPuYC-czKuJrjFt9Uf",
+      "parent_id": "1IX-isT2lCFijmTv2MUnSW6-ewqGEex-9",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 8560,
+      "modified": "2026-08-15T05:38:13.000Z",
+      "checksum": "90c6beeb3ce8c592bf6d8f824f7ee48c",
+      "folder": false
+    },
+    {
+      "id": "11kdmHuCIviDPIrzplMgG7u3q6YfSZYWs",
+      "parent_id": "1IX-isT2lCFijmTv2MUnSW6-ewqGEex-9",
+      "name": "SÁT THỦ BÁN HÀNG.epub",
+      "mime": "application/epub+zip",
+      "size": 4072349,
+      "modified": "2026-08-15T05:38:22.000Z",
+      "checksum": "8007dd8f8bdd0b4e9b977cb29edcd68b",
+      "folder": false
+    },
+    {
+      "id": "1UTqdX3B6G9Ej0ZGq5-5xs9Y6U_QK7Yyv",
+      "parent_id": "1IX-isT2lCFijmTv2MUnSW6-ewqGEex-9",
+      "name": "SÁT THỦ BÁN HÀNG.pdf",
+      "mime": "application/pdf",
+      "size": 1397929,
+      "modified": "2026-08-15T05:38:18.000Z",
+      "checksum": "689a799f1d4adc7e1945ec2919c0fef2",
+      "folder": false
+    }
+  ]
+}

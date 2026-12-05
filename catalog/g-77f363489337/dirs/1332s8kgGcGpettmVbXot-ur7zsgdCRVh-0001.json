@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1332s8kgGcGpettmVbXot-ur7zsgdCRVh",
+  "page": 1,
+  "items": [
+    {
+      "id": "1bPFXAvHf9LLklFDxx0UDaqe2ckuBKvhI",
+      "parent_id": "1332s8kgGcGpettmVbXot-ur7zsgdCRVh",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 9464,
+      "modified": "2026-08-15T04:35:59.000Z",
+      "checksum": "11ddd6ecc167a9dec06beff1e532414f",
+      "folder": false
+    },
+    {
+      "id": "1khgFRIRYbmJ7ccFQrLv5Ugv_alkv_Ywo",
+      "parent_id": "1332s8kgGcGpettmVbXot-ur7zsgdCRVh",
+      "name": "LỊCH SỬ THẾ GIỚI CẬN ĐẠI.epub",
+      "mime": "application/epub+zip",
+      "size": 1075434,
+      "modified": "2026-08-15T04:36:11.000Z",
+      "checksum": "6db5a67cd85dbbfca63ce198dbb7c8c8",
+      "folder": false
+    },
+    {
+      "id": "1EjDvtBmXc_F1Zx7Q2Su7Z4RTpkJwx56a",
+      "parent_id": "1332s8kgGcGpettmVbXot-ur7zsgdCRVh",
+      "name": "LỊCH SỬ THẾ GIỚI CẬN ĐẠI.pdf",
+      "mime": "application/pdf",
+      "size": 3287060,
+      "modified": "2026-08-15T04:36:07.000Z",
+      "checksum": "92d078ce76d87fad82ac06036772cab5",
+      "folder": false
+    }
+  ]
+}

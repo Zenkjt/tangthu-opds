@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1BCCZuL8lM-maNo23FJ-Pi8DME1CVGvBm",
+  "page": 1,
+  "items": [
+    {
+      "id": "1f2dv2as2CdSeMQmuSrtd_S-xf09lbcVr",
+      "parent_id": "1BCCZuL8lM-maNo23FJ-Pi8DME1CVGvBm",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1549,
+      "modified": "2026-08-15T11:41:13.000Z",
+      "checksum": "208676339b3f84cb1b368d404927e06b",
+      "folder": false
+    },
+    {
+      "id": "1Ay538FPk9t3y1JnIAQddljGUYGL1WLyl",
+      "parent_id": "1BCCZuL8lM-maNo23FJ-Pi8DME1CVGvBm",
+      "name": "ĐỜI NGẮN ĐỪNG NGỦ DÀI.epub",
+      "mime": "application/epub+zip",
+      "size": 426933,
+      "modified": "2026-08-15T11:41:22.000Z",
+      "checksum": "cedac3e5cb0a5bf4826d4f4ce42304bc",
+      "folder": false
+    },
+    {
+      "id": "1z09q29YjSDwY6SngP6fiMq1uhj1SYAg_",
+      "parent_id": "1BCCZuL8lM-maNo23FJ-Pi8DME1CVGvBm",
+      "name": "ĐỜI NGẮN ĐỪNG NGỦ DÀI.pdf",
+      "mime": "application/pdf",
+      "size": 602408,
+      "modified": "2026-08-15T11:41:18.000Z",
+      "checksum": "d635bfff81cb293aefc34a682cc7d48a",
+      "folder": false
+    }
+  ]
+}

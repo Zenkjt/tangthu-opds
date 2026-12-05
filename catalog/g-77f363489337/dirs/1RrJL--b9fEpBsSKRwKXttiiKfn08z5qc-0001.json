@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1RrJL--b9fEpBsSKRwKXttiiKfn08z5qc",
+  "page": 1,
+  "items": [
+    {
+      "id": "1B1oxVie71SoGO-fmGR06SgMqSFtABXe_",
+      "parent_id": "1RrJL--b9fEpBsSKRwKXttiiKfn08z5qc",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3397,
+      "modified": "2026-08-15T04:31:06.000Z",
+      "checksum": "a0a7472b300ea64d750369e7cefb560e",
+      "folder": false
+    },
+    {
+      "id": "1rK_WmmZ0seRw17dmZ9YRv2FNWBoc8C34",
+      "parent_id": "1RrJL--b9fEpBsSKRwKXttiiKfn08z5qc",
+      "name": "VIỆT NAM DANH TƯỚNG YẾU MỤC.epub",
+      "mime": "application/epub+zip",
+      "size": 348373,
+      "modified": "2026-08-15T04:31:12.000Z",
+      "checksum": "f269c99265f6817534df77ef379eed9b",
+      "folder": false
+    },
+    {
+      "id": "1J0vnjl15G694G8YmNxfGnbuQJkFB4zni",
+      "parent_id": "1RrJL--b9fEpBsSKRwKXttiiKfn08z5qc",
+      "name": "VIỆT NAM DANH TƯỚNG YẾU MỤC.pdf",
+      "mime": "application/pdf",
+      "size": 251577,
+      "modified": "2026-08-15T04:31:10.000Z",
+      "checksum": "b8048e2966986ad3367f50a059ca18b7",
+      "folder": false
+    }
+  ]
+}

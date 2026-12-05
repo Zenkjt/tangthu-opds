@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1r6g4gTF5V-5xMIxRJwXti7bT_lZKPdI6",
+  "page": 1,
+  "items": [
+    {
+      "id": "17vXT3csuN2L-RGR9NSBDeXzmB8JPKD38",
+      "parent_id": "1r6g4gTF5V-5xMIxRJwXti7bT_lZKPdI6",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2863,
+      "modified": "2026-08-15T04:40:09.000Z",
+      "checksum": "57ef56ab0dfa3be05aefbc2d1035b1f3",
+      "folder": false
+    },
+    {
+      "id": "1nC-bBrOgBrqEswSa63t0a_2gLWCXgB0v",
+      "parent_id": "1r6g4gTF5V-5xMIxRJwXti7bT_lZKPdI6",
+      "name": "VINH QUANG VÔ ÍCH.epub",
+      "mime": "application/epub+zip",
+      "size": 251513,
+      "modified": "2026-08-15T04:40:15.000Z",
+      "checksum": "b3263704af05b3b68ad5673c5931dffc",
+      "folder": false
+    },
+    {
+      "id": "1Mm6yMAArN3W3RR_HYksh80mW7DMDbt9q",
+      "parent_id": "1r6g4gTF5V-5xMIxRJwXti7bT_lZKPdI6",
+      "name": "VINH QUANG VÔ ÍCH.pdf",
+      "mime": "application/pdf",
+      "size": 383834,
+      "modified": "2026-08-15T04:40:12.000Z",
+      "checksum": "c039ee38f14391cc4c953516d94a0e89",
+      "folder": false
+    }
+  ]
+}

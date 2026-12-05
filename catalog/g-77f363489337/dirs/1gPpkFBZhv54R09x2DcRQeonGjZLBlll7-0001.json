@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1gPpkFBZhv54R09x2DcRQeonGjZLBlll7",
+  "page": 1,
+  "items": [
+    {
+      "id": "1yZt3afFMz2-U_coZWX08RwFYn9Y2dTNt",
+      "parent_id": "1gPpkFBZhv54R09x2DcRQeonGjZLBlll7",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2331,
+      "modified": "2026-08-15T11:35:03.000Z",
+      "checksum": "bff024a8b4fd066cd6318c2116fca935",
+      "folder": false
+    },
+    {
+      "id": "1PGjeFpaNBaMHPlrizGOGIqIjIjYOlgrl",
+      "parent_id": "1gPpkFBZhv54R09x2DcRQeonGjZLBlll7",
+      "name": "PHƯƠNG PHÁP THIỀN TẬP.epub",
+      "mime": "application/epub+zip",
+      "size": 259626,
+      "modified": "2026-08-15T11:35:08.000Z",
+      "checksum": "bc6e1e33fe0a7519ecab0ea18b824dde",
+      "folder": false
+    },
+    {
+      "id": "1bAEIKeckGg7eNGDZnkuaG1PFg8IITVHi",
+      "parent_id": "1gPpkFBZhv54R09x2DcRQeonGjZLBlll7",
+      "name": "PHƯƠNG PHÁP THIỀN TẬP.pdf",
+      "mime": "application/pdf",
+      "size": 206517,
+      "modified": "2026-08-15T11:35:06.000Z",
+      "checksum": "7f475faea7d3199327e5a75a52c4fa19",
+      "folder": false
+    }
+  ]
+}

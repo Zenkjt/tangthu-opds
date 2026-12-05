@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1Ty0vnEsllx7Lb2pnIaliyAn3qaJRIYaF",
+  "page": 1,
+  "items": [
+    {
+      "id": "1V2TdYDlsiayNjiBeDA6ULbIJczuTYUX0",
+      "parent_id": "1Ty0vnEsllx7Lb2pnIaliyAn3qaJRIYaF",
+      "name": "description.txt",
+      "mime": "audio/mp4a-latm",
+      "size": 2970,
+      "modified": "2026-08-15T04:46:16.000Z",
+      "checksum": "e5936a30427ff0775bd74e67767f0f0c",
+      "folder": false
+    },
+    {
+      "id": "1ByujYjEKR_oM8Gu3gDRJTSZpSdLUwy2K",
+      "parent_id": "1Ty0vnEsllx7Lb2pnIaliyAn3qaJRIYaF",
+      "name": "JOHN ĐI TÌM HÙNG.epub",
+      "mime": "application/epub+zip",
+      "size": 418805,
+      "modified": "2026-08-15T04:46:31.000Z",
+      "checksum": "448db936035c7fdcb8fc4a737f76950f",
+      "folder": false
+    },
+    {
+      "id": "1ytrSrq89xmJydTwUoUinQuQi458UhtV8",
+      "parent_id": "1Ty0vnEsllx7Lb2pnIaliyAn3qaJRIYaF",
+      "name": "JOHN ĐI TÌM HÙNG.pdf",
+      "mime": "application/pdf",
+      "size": 1767511,
+      "modified": "2026-08-15T04:46:28.000Z",
+      "checksum": "05bc5d5c6f6be820f2202ed4a06c6d85",
+      "folder": false
+    }
+  ]
+}

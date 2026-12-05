@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "150qLWY91XmotaqaM7tvGK7f6pe9yP91q",
+  "page": 1,
+  "items": [
+    {
+      "id": "1xIqjiYbQhGes0zIq7cTR01ckeqCBCic9",
+      "parent_id": "150qLWY91XmotaqaM7tvGK7f6pe9yP91q",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1068,
+      "modified": "2026-08-15T05:22:51.000Z",
+      "checksum": "977bb4d76a8f87398b42bea87e7d7364",
+      "folder": false
+    },
+    {
+      "id": "11HCQFIfLMUbFgp15YlI2NVQ0d6ftYBgA",
+      "parent_id": "150qLWY91XmotaqaM7tvGK7f6pe9yP91q",
+      "name": "LÀM GIÀU TỪ CHĂN NUÔI.epub",
+      "mime": "application/epub+zip",
+      "size": 1487391,
+      "modified": "2026-08-15T05:22:58.000Z",
+      "checksum": "cd6c4f811a644c0eeb551e3296c0340e",
+      "folder": false
+    },
+    {
+      "id": "1ZzuatAIyop31WjZxqnGJqnoNX3A6OLau",
+      "parent_id": "150qLWY91XmotaqaM7tvGK7f6pe9yP91q",
+      "name": "LÀM GIÀU TỪ CHĂN NUÔI.pdf",
+      "mime": "application/pdf",
+      "size": 1413127,
+      "modified": "2026-08-15T05:22:55.000Z",
+      "checksum": "61efad456dfd6b365a8f88785c68c69b",
+      "folder": false
+    }
+  ]
+}

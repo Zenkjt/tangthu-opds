@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1i8h15V8I3NMBF0bUepiTFjh7mRAfe912",
+  "page": 1,
+  "items": [
+    {
+      "id": "1DtCwPZPl3iCoFar6G8YxHXsYqFzy66ak",
+      "parent_id": "1i8h15V8I3NMBF0bUepiTFjh7mRAfe912",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 945,
+      "modified": "2026-08-15T04:51:50.000Z",
+      "checksum": "842b66785f239c91fb331f3587eed561",
+      "folder": false
+    },
+    {
+      "id": "1d_z6o0VzZWzDNeKY-HWCg8XV4nQFT1Cy",
+      "parent_id": "1i8h15V8I3NMBF0bUepiTFjh7mRAfe912",
+      "name": "OSS VÀ HỒ CHÍ MINH.epub",
+      "mime": "application/epub+zip",
+      "size": 1480163,
+      "modified": "2026-08-15T04:52:01.000Z",
+      "checksum": "0d43267563c85d77d4292a64b3b27fa8",
+      "folder": false
+    },
+    {
+      "id": "1FqUuxQ9ymyMQIisGn0QfsVPEPPR9Xsrz",
+      "parent_id": "1i8h15V8I3NMBF0bUepiTFjh7mRAfe912",
+      "name": "OSS VÀ HỒ CHÍ MINH.pdf",
+      "mime": "application/pdf",
+      "size": 2862712,
+      "modified": "2026-08-15T04:51:58.000Z",
+      "checksum": "d9359b08fa9930a8fc0941383f15910f",
+      "folder": false
+    }
+  ]
+}

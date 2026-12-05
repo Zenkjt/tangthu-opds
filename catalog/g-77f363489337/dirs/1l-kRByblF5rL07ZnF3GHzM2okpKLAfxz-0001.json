@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1l-kRByblF5rL07ZnF3GHzM2okpKLAfxz",
+  "page": 1,
+  "items": [
+    {
+      "id": "1EY7IOjngwHB6FoKmcV3Sts5eUXg3wLso",
+      "parent_id": "1l-kRByblF5rL07ZnF3GHzM2okpKLAfxz",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 8561,
+      "modified": "2026-08-15T04:38:03.000Z",
+      "checksum": "ffc8a04bc4ed317230700e9d1f6e8f9d",
+      "folder": false
+    },
+    {
+      "id": "1UYQyd83GV882HOElkU0D2-ct5yxPP0uz",
+      "parent_id": "1l-kRByblF5rL07ZnF3GHzM2okpKLAfxz",
+      "name": "MỘT CHIẾN THẮNG BỊ BỎ LỠ.epub",
+      "mime": "application/epub+zip",
+      "size": 581682,
+      "modified": "2026-08-15T04:38:10.000Z",
+      "checksum": "12c3204c117b436dc46daaf35a2a7f5a",
+      "folder": false
+    },
+    {
+      "id": "1kydED3Bfk5X-4VmeM6Mo8QsDsMu_LYDB",
+      "parent_id": "1l-kRByblF5rL07ZnF3GHzM2okpKLAfxz",
+      "name": "MỘT CHIẾN THẮNG BỊ BỎ LỠ.pdf",
+      "mime": "application/pdf",
+      "size": 1549731,
+      "modified": "2026-08-15T04:38:08.000Z",
+      "checksum": "e6fcc1d83f51214e63d1dc7859e79c7f",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1TZ01HF_aTdCWofLY3vwzZNmjBdPwCYIo",
+  "page": 1,
+  "items": [
+    {
+      "id": "1fgMl3JudiRXsSmTTI-wsgXnw4QbOviPU",
+      "parent_id": "1TZ01HF_aTdCWofLY3vwzZNmjBdPwCYIo",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 15667,
+      "modified": "2026-08-15T05:14:55.000Z",
+      "checksum": "4663fe3d0878114b9d416ccc7fe31c85",
+      "folder": false
+    },
+    {
+      "id": "1upzD2M_iFxUqV1yNDDWn4C-qcUzjaAlh",
+      "parent_id": "1TZ01HF_aTdCWofLY3vwzZNmjBdPwCYIo",
+      "name": "LÊN GÁC RÚT THANG.epub",
+      "mime": "application/epub+zip",
+      "size": 998228,
+      "modified": "2026-08-15T05:15:02.000Z",
+      "checksum": "cf46e4c3a9bae0566d6b734d52f1fd2a",
+      "folder": false
+    },
+    {
+      "id": "1G4Ltft5uUTZBaIMp-JtUgkt1F4KOEvNK",
+      "parent_id": "1TZ01HF_aTdCWofLY3vwzZNmjBdPwCYIo",
+      "name": "LÊN GÁC RÚT THANG.pdf",
+      "mime": "application/pdf",
+      "size": 2083221,
+      "modified": "2026-08-15T05:14:59.000Z",
+      "checksum": "3b868f818dcbb47b73a3878e744aa275",
+      "folder": false
+    }
+  ]
+}

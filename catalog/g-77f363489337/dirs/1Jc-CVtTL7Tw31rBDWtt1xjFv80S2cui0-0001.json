@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1Jc-CVtTL7Tw31rBDWtt1xjFv80S2cui0",
+  "page": 1,
+  "items": [
+    {
+      "id": "1WijmmFVxAwuJ_lmcm03rYA3QFNN2mlWG",
+      "parent_id": "1Jc-CVtTL7Tw31rBDWtt1xjFv80S2cui0",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2395,
+      "modified": "2026-08-15T04:35:42.000Z",
+      "checksum": "fff8234d0856caab2b9e1e2fa8aef08e",
+      "folder": false
+    },
+    {
+      "id": "1TS1dSK7mJyxuB06v_vSWy3HQqhvpELsw",
+      "parent_id": "1Jc-CVtTL7Tw31rBDWtt1xjFv80S2cui0",
+      "name": "ĐỘI CẤN KHỞI NGHĨA.epub",
+      "mime": "application/epub+zip",
+      "size": 394660,
+      "modified": "2026-08-15T04:35:49.000Z",
+      "checksum": "d7d032c3a2d9266a3127781a3e161f1a",
+      "folder": false
+    },
+    {
+      "id": "14A42ETZAWcVYehl91dSKFoPIzqApDtge",
+      "parent_id": "1Jc-CVtTL7Tw31rBDWtt1xjFv80S2cui0",
+      "name": "ĐỘI CẤN KHỞI NGHĨA.pdf",
+      "mime": "application/pdf",
+      "size": 425091,
+      "modified": "2026-08-15T04:35:46.000Z",
+      "checksum": "4ee62724fc2f959d5b343953223d2fed",
+      "folder": false
+    }
+  ]
+}

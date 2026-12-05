@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1rbhd2T4GiA6qhSF09CCcD9u13bqMPOhA",
+  "page": 1,
+  "items": [
+    {
+      "id": "1B1FCglhBknIbARIcMvZfllAgQxVjB4uG",
+      "parent_id": "1rbhd2T4GiA6qhSF09CCcD9u13bqMPOhA",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 6865,
+      "modified": "2026-08-15T04:33:41.000Z",
+      "checksum": "87a04aef08baab9c3040e3e91ea9c0ff",
+      "folder": false
+    },
+    {
+      "id": "1YErquMe4wX14k6ZZLGm32D3KWI9ti5VU",
+      "parent_id": "1rbhd2T4GiA6qhSF09CCcD9u13bqMPOhA",
+      "name": "MAO TRẠCH ĐÔNG - NGÀN NĂM CÔNG TỘI.epub",
+      "mime": "application/epub+zip",
+      "size": 470443,
+      "modified": "2026-08-15T04:33:50.000Z",
+      "checksum": "b929e0dca4d328490365b623036e7c86",
+      "folder": false
+    },
+    {
+      "id": "1YgbfxFzJFAybE2L1sho4kLNeU2O714_8",
+      "parent_id": "1rbhd2T4GiA6qhSF09CCcD9u13bqMPOhA",
+      "name": "MAO TRẠCH ĐÔNG - NGÀN NĂM CÔNG TỘI.pdf",
+      "mime": "application/pdf",
+      "size": 1228772,
+      "modified": "2026-08-15T04:33:47.000Z",
+      "checksum": "9f6cdcc143b2a67cc48eb757c728b80e",
+      "folder": false
+    }
+  ]
+}

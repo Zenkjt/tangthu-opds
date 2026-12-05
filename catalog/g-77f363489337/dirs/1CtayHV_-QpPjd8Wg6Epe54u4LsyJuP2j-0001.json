@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1CtayHV_-QpPjd8Wg6Epe54u4LsyJuP2j",
+  "page": 1,
+  "items": [
+    {
+      "id": "1FCLIK9Njx_iBU1CO_gyWHyL3n1BAkuY1",
+      "parent_id": "1CtayHV_-QpPjd8Wg6Epe54u4LsyJuP2j",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 6573,
+      "modified": "2026-08-15T11:55:07.000Z",
+      "checksum": "881568fb199625285bfd6fdc27ec9ed2",
+      "folder": false
+    },
+    {
+      "id": "1J42wpny3CwoPUdiau5IGhEh1v0BfFuXy",
+      "parent_id": "1CtayHV_-QpPjd8Wg6Epe54u4LsyJuP2j",
+      "name": "TRÍ TUỆ DO THÁI.epub",
+      "mime": "application/epub+zip",
+      "size": 606804,
+      "modified": "2026-08-15T11:56:10.000Z",
+      "checksum": "35e931861e73282f248a736d1e4c4400",
+      "folder": false
+    },
+    {
+      "id": "1c12TnFehX2aXaUrrJBDpda_6J1qjGI4e",
+      "parent_id": "1CtayHV_-QpPjd8Wg6Epe54u4LsyJuP2j",
+      "name": "TRÍ TUỆ DO THÁI.pdf",
+      "mime": "application/pdf",
+      "size": 3672432,
+      "modified": "2026-08-15T11:56:01.000Z",
+      "checksum": "d3e46c7421af0a1b66cd28f43c5f788c",
+      "folder": false
+    }
+  ]
+}

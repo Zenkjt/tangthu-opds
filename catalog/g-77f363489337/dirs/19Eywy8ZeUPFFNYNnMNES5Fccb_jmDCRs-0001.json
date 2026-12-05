@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "19Eywy8ZeUPFFNYNnMNES5Fccb_jmDCRs",
+  "page": 1,
+  "items": [
+    {
+      "id": "1mqc4rVjnqpBwXUFPPMDfWEPMmKpzUwqi",
+      "parent_id": "19Eywy8ZeUPFFNYNnMNES5Fccb_jmDCRs",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 558,
+      "modified": "2026-08-15T04:54:20.000Z",
+      "checksum": "77334263efb745f496a87b9b4a38c79f",
+      "folder": false
+    },
+    {
+      "id": "1wfRSZe4GdZPhAn2mG5Q066nq84xbptZH",
+      "parent_id": "19Eywy8ZeUPFFNYNnMNES5Fccb_jmDCRs",
+      "name": "NHÀ VĂN HANS CHRISTIAN ANDERSEN.epub",
+      "mime": "application/epub+zip",
+      "size": 192150,
+      "modified": "2026-08-15T04:54:29.000Z",
+      "checksum": "245c5fc202cecb897b7db7ad6682a8ad",
+      "folder": false
+    },
+    {
+      "id": "1mVCNmbRHo77lEZpIAzNJqxFNYuGTvUYP",
+      "parent_id": "19Eywy8ZeUPFFNYNnMNES5Fccb_jmDCRs",
+      "name": "NHÀ VĂN HANS CHRISTIAN ANDERSEN.pdf",
+      "mime": "application/pdf",
+      "size": 76005,
+      "modified": "2026-08-15T04:54:24.000Z",
+      "checksum": "f4025eedff52719d3a7ff41b282fa698",
+      "folder": false
+    }
+  ]
+}

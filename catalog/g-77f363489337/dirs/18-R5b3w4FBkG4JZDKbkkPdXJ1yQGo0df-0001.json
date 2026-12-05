@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "18-R5b3w4FBkG4JZDKbkkPdXJ1yQGo0df",
+  "page": 1,
+  "items": [
+    {
+      "id": "1TIRy65RYoji-iNNBJZm_qJMj1sulyYlD",
+      "parent_id": "18-R5b3w4FBkG4JZDKbkkPdXJ1yQGo0df",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3750,
+      "modified": "2026-08-15T05:39:26.000Z",
+      "checksum": "036a76e11a9494fb98111ef016b90476",
+      "folder": false
+    },
+    {
+      "id": "1g6FiDV-qxL35T9Va0ropyPxDzSV_SvVw",
+      "parent_id": "18-R5b3w4FBkG4JZDKbkkPdXJ1yQGo0df",
+      "name": "VUA BÁN LẺ.epub",
+      "mime": "application/epub+zip",
+      "size": 692409,
+      "modified": "2026-08-15T05:39:34.000Z",
+      "checksum": "c60d6d9a4f39dbb9680a65ae6595a750",
+      "folder": false
+    },
+    {
+      "id": "1lKcn2Dss0Bf87j0E0I_J_dVhBZrMuoW-",
+      "parent_id": "18-R5b3w4FBkG4JZDKbkkPdXJ1yQGo0df",
+      "name": "VUA BÁN LẺ.pdf",
+      "mime": "application/pdf",
+      "size": 1530089,
+      "modified": "2026-08-15T05:39:31.000Z",
+      "checksum": "159eb1537cc6ab95be17a329eadb4577",
+      "folder": false
+    }
+  ]
+}

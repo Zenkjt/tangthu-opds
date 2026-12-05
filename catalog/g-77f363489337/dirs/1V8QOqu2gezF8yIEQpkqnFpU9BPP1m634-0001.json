@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1V8QOqu2gezF8yIEQpkqnFpU9BPP1m634",
+  "page": 1,
+  "items": [
+    {
+      "id": "1j7lVZRI7ueHLJzyIKar7C_CBl1lmBwSH",
+      "parent_id": "1V8QOqu2gezF8yIEQpkqnFpU9BPP1m634",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 7859,
+      "modified": "2026-08-15T05:15:59.000Z",
+      "checksum": "32761cb2d3a2ab5065db814a4a8096aa",
+      "folder": false
+    },
+    {
+      "id": "1HLVo_binuflsfEh5rUuj0iUcQZ0d9-Jf",
+      "parent_id": "1V8QOqu2gezF8yIEQpkqnFpU9BPP1m634",
+      "name": "DU HÀNH TRONG THẾ GIỚI SÁNG TẠO.epub",
+      "mime": "application/epub+zip",
+      "size": 559683,
+      "modified": "2026-08-15T05:16:07.000Z",
+      "checksum": "ea685701b82b68f386f72acccdba3446",
+      "folder": false
+    },
+    {
+      "id": "1ddwVl9tXB1ubIT1SGnYHl-df4VpVYCTw",
+      "parent_id": "1V8QOqu2gezF8yIEQpkqnFpU9BPP1m634",
+      "name": "DU HÀNH TRONG THẾ GIỚI SÁNG TẠO.pdf",
+      "mime": "application/pdf",
+      "size": 745183,
+      "modified": "2026-08-15T05:16:03.000Z",
+      "checksum": "da2074bc55f864168b222626377dad82",
+      "folder": false
+    }
+  ]
+}

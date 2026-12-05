@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1JsMPB5Dw5eQdIJ2n0-17_b5cIsQtTewq",
+  "page": 1,
+  "items": [
+    {
+      "id": "1OD7b4SH1hFnO3PUaszwWDS7_nz2F3nr8",
+      "parent_id": "1JsMPB5Dw5eQdIJ2n0-17_b5cIsQtTewq",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1121,
+      "modified": "2026-08-15T04:18:39.000Z",
+      "checksum": "bba180305f7e2823885c44f6a547b2ba",
+      "folder": false
+    },
+    {
+      "id": "1XmhpuAup8OZ3xxBcZwfZ4hTOy-nRGi-m",
+      "parent_id": "1JsMPB5Dw5eQdIJ2n0-17_b5cIsQtTewq",
+      "name": "NÔNG DÂN LÀM GIÀU.epub",
+      "mime": "application/epub+zip",
+      "size": 313537,
+      "modified": "2026-08-15T04:18:45.000Z",
+      "checksum": "65b90e6b434bfc44b8e2e9f8d1f7033e",
+      "folder": false
+    },
+    {
+      "id": "1yJtn2eQ2hRQtAvCMx5VQzLykKCq5SdBG",
+      "parent_id": "1JsMPB5Dw5eQdIJ2n0-17_b5cIsQtTewq",
+      "name": "NÔNG DÂN LÀM GIÀU.pdf",
+      "mime": "application/pdf",
+      "size": 666829,
+      "modified": "2026-08-15T04:18:43.000Z",
+      "checksum": "bee4e9b55fbfa0598dc38e8123549138",
+      "folder": false
+    }
+  ]
+}

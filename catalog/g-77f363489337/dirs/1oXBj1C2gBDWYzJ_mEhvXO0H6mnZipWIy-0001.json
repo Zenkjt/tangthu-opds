@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1oXBj1C2gBDWYzJ_mEhvXO0H6mnZipWIy",
+  "page": 1,
+  "items": [
+    {
+      "id": "1ItBWX_-vyK9le6-inWkLFkeSBG3hDqCq",
+      "parent_id": "1oXBj1C2gBDWYzJ_mEhvXO0H6mnZipWIy",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 12066,
+      "modified": "2026-08-15T05:13:40.000Z",
+      "checksum": "2c707f38b9ac045510212d844105983c",
+      "folder": false
+    },
+    {
+      "id": "11Bhjpuae3aSeSOH8wsW4gTPdjdh_HRk2",
+      "parent_id": "1oXBj1C2gBDWYzJ_mEhvXO0H6mnZipWIy",
+      "name": "LÀM ĐIỀU QUAN TRỌNG.epub",
+      "mime": "application/epub+zip",
+      "size": 509355,
+      "modified": "2026-08-15T05:13:48.000Z",
+      "checksum": "582797986963000762b506718c3b656f",
+      "folder": false
+    },
+    {
+      "id": "1eWN07uAGtYJCJunA-qJzCEQl1q-TZdut",
+      "parent_id": "1oXBj1C2gBDWYzJ_mEhvXO0H6mnZipWIy",
+      "name": "LÀM ĐIỀU QUAN TRỌNG.pdf",
+      "mime": "application/pdf",
+      "size": 1762792,
+      "modified": "2026-08-15T05:13:45.000Z",
+      "checksum": "9ef35efa0df9632e9ec0858dcab0baf4",
+      "folder": false
+    }
+  ]
+}

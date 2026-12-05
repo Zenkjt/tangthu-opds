@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1-f8t9d0X53-FGbDkPYQahr8mfTfy-QaY",
+  "page": 1,
+  "items": [
+    {
+      "id": "1-r6K8WymCDLfGboFTmp08Wmzva3fObjS",
+      "parent_id": "1-f8t9d0X53-FGbDkPYQahr8mfTfy-QaY",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3208,
+      "modified": "2026-08-15T14:55:10.000Z",
+      "checksum": "f95d8f1f74cdaa2909850edcda52629d",
+      "folder": false
+    },
+    {
+      "id": "1_SPzj8qXZGBlRrYQRcjiM9MC1pZu0kmM",
+      "parent_id": "1-f8t9d0X53-FGbDkPYQahr8mfTfy-QaY",
+      "name": "SỐ 10 PHỐ YÊN ĐẠI TÀ.epub",
+      "mime": "application/epub+zip",
+      "size": 1323602,
+      "modified": "2026-08-15T14:55:16.000Z",
+      "checksum": "54e0d4dc0b1e38a71be93b0a4107b3d6",
+      "folder": false
+    },
+    {
+      "id": "14W8VWYjhJ4tExh_vzkcY4z0JET0-yhzT",
+      "parent_id": "1-f8t9d0X53-FGbDkPYQahr8mfTfy-QaY",
+      "name": "SỐ 10 PHỐ YÊN ĐẠI TÀ.pdf",
+      "mime": "application/pdf",
+      "size": 1272383,
+      "modified": "2026-08-15T14:55:14.000Z",
+      "checksum": "7a590f9e37347d2de4d602f8fe857d2c",
+      "folder": false
+    }
+  ]
+}

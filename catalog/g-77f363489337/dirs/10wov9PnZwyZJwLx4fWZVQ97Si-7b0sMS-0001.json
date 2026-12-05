@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "10wov9PnZwyZJwLx4fWZVQ97Si-7b0sMS",
+  "page": 1,
+  "items": [
+    {
+      "id": "11VlMjTHMcls3ahH9Hs8ZgNGz2bMji3_I",
+      "parent_id": "10wov9PnZwyZJwLx4fWZVQ97Si-7b0sMS",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1887,
+      "modified": "2026-08-15T12:08:16.000Z",
+      "checksum": "bbe8dadcf9117eee438db8c83f4d945a",
+      "folder": false
+    },
+    {
+      "id": "1keNF5fGYKm6kO1l6q8eI9VX4d1wOX5GP",
+      "parent_id": "10wov9PnZwyZJwLx4fWZVQ97Si-7b0sMS",
+      "name": "ĐỊNH VỊ CÁ NHÂN.epub",
+      "mime": "application/epub+zip",
+      "size": 1354221,
+      "modified": "2026-08-15T12:08:24.000Z",
+      "checksum": "5a3ad66aad4aae7354ed19ce7c8856b2",
+      "folder": false
+    },
+    {
+      "id": "1AHBcbuW7x0KbQV5LQb3aCK6X66lCwaWh",
+      "parent_id": "10wov9PnZwyZJwLx4fWZVQ97Si-7b0sMS",
+      "name": "ĐỊNH VỊ CÁ NHÂN.pdf",
+      "mime": "application/pdf",
+      "size": 2038686,
+      "modified": "2026-08-15T12:08:21.000Z",
+      "checksum": "2ed5316ea0b2adfc063be0017409e1f6",
+      "folder": false
+    }
+  ]
+}

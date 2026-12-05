@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1XskthIgHW72Ws1e40_YKUmM0x9OgjvI_",
+  "page": 1,
+  "items": [
+    {
+      "id": "1o2mQyzcp8gxtQqOOpmvYfM0klRcC-Tn3",
+      "parent_id": "1XskthIgHW72Ws1e40_YKUmM0x9OgjvI_",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4991,
+      "modified": "2026-08-15T05:12:42.000Z",
+      "checksum": "6811fb6e9d4b9804f31095ab7cc0a822",
+      "folder": false
+    },
+    {
+      "id": "1FauaHa6ValxKiuS0uDZWBRZH0bna34FX",
+      "parent_id": "1XskthIgHW72Ws1e40_YKUmM0x9OgjvI_",
+      "name": "NHÀ TỰ NHIÊN KINH TẾ.epub",
+      "mime": "application/epub+zip",
+      "size": 2546592,
+      "modified": "2026-08-15T05:12:52.000Z",
+      "checksum": "8cb2696bbdd04fe8999059db1c38ee72",
+      "folder": false
+    },
+    {
+      "id": "1n-pF_b8SiSWSgqOMaDO88ExuqmMp-PDk",
+      "parent_id": "1XskthIgHW72Ws1e40_YKUmM0x9OgjvI_",
+      "name": "NHÀ TỰ NHIÊN KINH TẾ.pdf",
+      "mime": "application/pdf",
+      "size": 3317044,
+      "modified": "2026-08-15T05:12:48.000Z",
+      "checksum": "d0a88b7f9da496e3f3a8d245def7e07b",
+      "folder": false
+    }
+  ]
+}

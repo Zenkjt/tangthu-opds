@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1h-knUXHZGCHlGHnBCPaQ5fjJAewjMLUU",
+  "page": 1,
+  "items": [
+    {
+      "id": "1evdFFNUfatkmlhL5LtHqJQNZqvVT5_t4",
+      "parent_id": "1h-knUXHZGCHlGHnBCPaQ5fjJAewjMLUU",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2099,
+      "modified": "2026-08-15T05:38:07.000Z",
+      "checksum": "93d52c07c0ef33be60815d3b28133f92",
+      "folder": false
+    },
+    {
+      "id": "1Yra7f6n6tJ7nUNHYMkbOaeeUgUGZRxB_",
+      "parent_id": "1h-knUXHZGCHlGHnBCPaQ5fjJAewjMLUU",
+      "name": "LỢI THẾ BÁN HÀNG.epub",
+      "mime": "application/epub+zip",
+      "size": 1784253,
+      "modified": "2026-08-15T05:38:17.000Z",
+      "checksum": "d25d5316e73aa8d9589f7660fc28c8d6",
+      "folder": false
+    },
+    {
+      "id": "1uVvmyjn2DQfs3b7OVJ1FKu354_5hr9Ag",
+      "parent_id": "1h-knUXHZGCHlGHnBCPaQ5fjJAewjMLUU",
+      "name": "LỢI THẾ BÁN HÀNG.pdf",
+      "mime": "application/pdf",
+      "size": 1160395,
+      "modified": "2026-08-15T05:38:12.000Z",
+      "checksum": "d3266d85bdf18d414734f2749f4be7ad",
+      "folder": false
+    }
+  ]
+}

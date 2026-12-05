@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1rKSvHk8aFj6TGo9HKmEbKfMpSgSA5CPw",
+  "page": 1,
+  "items": [
+    {
+      "id": "1-otvDWMe1rLt0B7VudG-Jc46HopCMTv_",
+      "parent_id": "1rKSvHk8aFj6TGo9HKmEbKfMpSgSA5CPw",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 634,
+      "modified": "2026-08-15T04:43:44.000Z",
+      "checksum": "edfdbaac6a08660328a75e1a60324462",
+      "folder": false
+    },
+    {
+      "id": "18w2R3fjX4GUelhu2qjV5N01KKE5kwnlQ",
+      "parent_id": "1rKSvHk8aFj6TGo9HKmEbKfMpSgSA5CPw",
+      "name": "KỴ SĨ THỨ 5.epub",
+      "mime": "application/epub+zip",
+      "size": 514881,
+      "modified": "2026-08-15T04:43:54.000Z",
+      "checksum": "2a7b73182b317badded35b78a6b93d42",
+      "folder": false
+    },
+    {
+      "id": "1xn4zsnAnyueqCDc73SVMPjaTt9aWEB2Q",
+      "parent_id": "1rKSvHk8aFj6TGo9HKmEbKfMpSgSA5CPw",
+      "name": "KỴ SĨ THỨ 5.pdf",
+      "mime": "application/pdf",
+      "size": 1746536,
+      "modified": "2026-08-15T04:43:51.000Z",
+      "checksum": "860f864667398c79de4027c1b70d6241",
+      "folder": false
+    }
+  ]
+}

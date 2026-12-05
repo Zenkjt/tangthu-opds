@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1QPn0CuGLo6XR-1co5pkqHgpP42Z3rEMF",
+  "page": 1,
+  "items": [
+    {
+      "id": "1ffJlKtB0BFaXnR1ZCawFcjhUL8_iyFIt",
+      "parent_id": "1QPn0CuGLo6XR-1co5pkqHgpP42Z3rEMF",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1083,
+      "modified": "2026-08-15T05:39:30.000Z",
+      "checksum": "18e457f4763c4819233c30d67397382b",
+      "folder": false
+    },
+    {
+      "id": "1m0BmXJPLc3ydKPDtRj8V3ge5Ri5eKr0X",
+      "parent_id": "1QPn0CuGLo6XR-1co5pkqHgpP42Z3rEMF",
+      "name": "MARKETING TRUYỀN MIỆNG.epub",
+      "mime": "application/epub+zip",
+      "size": 733217,
+      "modified": "2026-08-15T05:39:37.000Z",
+      "checksum": "fb94815ffa1eb75be8244087d6e53da8",
+      "folder": false
+    },
+    {
+      "id": "1_Rn240VqcM7-mhqs6-zlye7RC6ryn7M2",
+      "parent_id": "1QPn0CuGLo6XR-1co5pkqHgpP42Z3rEMF",
+      "name": "MARKETING TRUYỀN MIỆNG.pdf",
+      "mime": "application/pdf",
+      "size": 1114127,
+      "modified": "2026-08-15T05:39:34.000Z",
+      "checksum": "6b7bff44e44b00d128df10c2daa4b097",
+      "folder": false
+    }
+  ]
+}

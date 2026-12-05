@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1AUxmS9lxqwdppFHRMmrTrXVUSpWtaX27",
+  "page": 1,
+  "items": [
+    {
+      "id": "1vwDGEa0fmr-m7PbXrR3i_Q-6qYR2-bRa",
+      "parent_id": "1AUxmS9lxqwdppFHRMmrTrXVUSpWtaX27",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2424,
+      "modified": "2026-08-15T11:35:21.000Z",
+      "checksum": "44464340ca9e554a11d87f2f559a8662",
+      "folder": false
+    },
+    {
+      "id": "1s4evJRWCB5JZEomKyURiSwHAuML_ykOQ",
+      "parent_id": "1AUxmS9lxqwdppFHRMmrTrXVUSpWtaX27",
+      "name": "JOSÉ MOURINHO TỰ TRUYỆN.epub",
+      "mime": "application/epub+zip",
+      "size": 578780,
+      "modified": "2026-08-15T11:35:27.000Z",
+      "checksum": "812fbdaa7adce8c86b4a9a22cfbceb74",
+      "folder": false
+    },
+    {
+      "id": "1eEOLiZL85AalRbKJeYnoWCCWoHRGordd",
+      "parent_id": "1AUxmS9lxqwdppFHRMmrTrXVUSpWtaX27",
+      "name": "JOSÉ MOURINHO TỰ TRUYỆN.pdf",
+      "mime": "application/pdf",
+      "size": 600266,
+      "modified": "2026-08-15T11:35:24.000Z",
+      "checksum": "c2d8f25d4cb1513810b2e4d20a6e88d9",
+      "folder": false
+    }
+  ]
+}

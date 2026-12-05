@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1ZzyYKdanLmK57vyn8O1TYenjl_wQCcUj",
+  "page": 1,
+  "items": [
+    {
+      "id": "1ZCRtlD63-YN_bc5zMaRAZdsX_U0uBZJS",
+      "parent_id": "1ZzyYKdanLmK57vyn8O1TYenjl_wQCcUj",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1054,
+      "modified": "2026-08-15T04:17:34.000Z",
+      "checksum": "53feaeb82cf5c1af5d4609c83aae7505",
+      "folder": false
+    },
+    {
+      "id": "1mMFFN1jqee0lT-e8Q2neTEGfvI1U3Pmb",
+      "parent_id": "1ZzyYKdanLmK57vyn8O1TYenjl_wQCcUj",
+      "name": "NHÀ NÔNG CẦN BIẾT.epub",
+      "mime": "application/epub+zip",
+      "size": 292977,
+      "modified": "2026-08-15T04:17:39.000Z",
+      "checksum": "41d990b4525fb822a47148c87c12222a",
+      "folder": false
+    },
+    {
+      "id": "1Odt5AfY_T2y35AGuJUZhrdFZF6nyY3T5",
+      "parent_id": "1ZzyYKdanLmK57vyn8O1TYenjl_wQCcUj",
+      "name": "NHÀ NÔNG CẦN BIẾT.pdf",
+      "mime": "application/pdf",
+      "size": 693471,
+      "modified": "2026-08-15T04:17:37.000Z",
+      "checksum": "75209265c83743c728a876e6b0024170",
+      "folder": false
+    }
+  ]
+}

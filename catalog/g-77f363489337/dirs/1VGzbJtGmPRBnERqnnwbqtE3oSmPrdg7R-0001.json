@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1VGzbJtGmPRBnERqnnwbqtE3oSmPrdg7R",
+  "page": 1,
+  "items": [
+    {
+      "id": "1on0SEpp1YPyLJ1a9VdxJIj6l2fzz2C_1",
+      "parent_id": "1VGzbJtGmPRBnERqnnwbqtE3oSmPrdg7R",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3273,
+      "modified": "2026-08-15T05:21:19.000Z",
+      "checksum": "328926a27ce79cdd30d99de1469dd403",
+      "folder": false
+    },
+    {
+      "id": "1HETkHEnXsIR_jaKXD6gDT8V_Ef059Dou",
+      "parent_id": "1VGzbJtGmPRBnERqnnwbqtE3oSmPrdg7R",
+      "name": "TẬP TRUNG HAY LÀ CHẾT.epub",
+      "mime": "application/epub+zip",
+      "size": 589836,
+      "modified": "2026-08-15T05:21:26.000Z",
+      "checksum": "25b259e15a67da3e9ef1dc4ceaf1ae70",
+      "folder": false
+    },
+    {
+      "id": "14grwgZkAB3MAE6QQRDnuIZVRwGg0rhcv",
+      "parent_id": "1VGzbJtGmPRBnERqnnwbqtE3oSmPrdg7R",
+      "name": "TẬP TRUNG HAY LÀ CHẾT.pdf",
+      "mime": "application/pdf",
+      "size": 1025890,
+      "modified": "2026-08-15T05:21:24.000Z",
+      "checksum": "f9b1ff6790bae64ec00eb1469f5fd714",
+      "folder": false
+    }
+  ]
+}

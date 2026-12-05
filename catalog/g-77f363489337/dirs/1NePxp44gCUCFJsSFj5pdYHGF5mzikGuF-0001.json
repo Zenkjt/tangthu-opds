@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1NePxp44gCUCFJsSFj5pdYHGF5mzikGuF",
+  "page": 1,
+  "items": [
+    {
+      "id": "1YUDxYMliOPUvtdfo-rLiYVFiHwlt66jv",
+      "parent_id": "1NePxp44gCUCFJsSFj5pdYHGF5mzikGuF",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3629,
+      "modified": "2026-08-15T14:46:40.000Z",
+      "checksum": "0e73d5cb03b494bb756638440b24ae95",
+      "folder": false
+    },
+    {
+      "id": "1MfC6bCYjFAaxl9If7JOnh5chXKAXJ02C",
+      "parent_id": "1NePxp44gCUCFJsSFj5pdYHGF5mzikGuF",
+      "name": "ULYSSES MOORE TẬP 3 NGÔI NHÀ GƯƠNG.epub",
+      "mime": "application/epub+zip",
+      "size": 990361,
+      "modified": "2026-08-15T14:46:50.000Z",
+      "checksum": "d6bb3fd3d659470ac7795c67288c6ab4",
+      "folder": false
+    },
+    {
+      "id": "1KuphqNjsfQT_yHXfX5VSqQMrlt0Lvtg9",
+      "parent_id": "1NePxp44gCUCFJsSFj5pdYHGF5mzikGuF",
+      "name": "ULYSSES MOORE TẬP 3 NGÔI NHÀ GƯƠNG.pdf",
+      "mime": "application/pdf",
+      "size": 976918,
+      "modified": "2026-08-15T14:46:44.000Z",
+      "checksum": "e7f2145f13524c6c20c92008e893c031",
+      "folder": false
+    }
+  ]
+}

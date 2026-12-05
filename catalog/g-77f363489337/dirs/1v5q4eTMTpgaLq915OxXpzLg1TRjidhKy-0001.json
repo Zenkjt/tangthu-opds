@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1v5q4eTMTpgaLq915OxXpzLg1TRjidhKy",
+  "page": 1,
+  "items": [
+    {
+      "id": "1w5k-iCQIDLG2WEWQ5fOwFG05940oQolT",
+      "parent_id": "1v5q4eTMTpgaLq915OxXpzLg1TRjidhKy",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3507,
+      "modified": "2026-08-15T04:41:38.000Z",
+      "checksum": "b3db471d785a2def922eff5467010be8",
+      "folder": false
+    },
+    {
+      "id": "1p8nhlew3toepFrMFcJoN4d1V27cs3Dvg",
+      "parent_id": "1v5q4eTMTpgaLq915OxXpzLg1TRjidhKy",
+      "name": "SỐ ÍT ĐƯỢC LỰA CHỌN.epub",
+      "mime": "application/epub+zip",
+      "size": 2622296,
+      "modified": "2026-08-15T04:41:49.000Z",
+      "checksum": "e7955648c6b780eb72dfa49e5ea9530b",
+      "folder": false
+    },
+    {
+      "id": "1CSJZn2zi7GPU0oq0y9YmTT4GKyv_qeZ4",
+      "parent_id": "1v5q4eTMTpgaLq915OxXpzLg1TRjidhKy",
+      "name": "SỐ ÍT ĐƯỢC LỰA CHỌN.pdf",
+      "mime": "application/pdf",
+      "size": 4477710,
+      "modified": "2026-08-15T04:41:45.000Z",
+      "checksum": "197a83808a78957c434340ccf07669b5",
+      "folder": false
+    }
+  ]
+}

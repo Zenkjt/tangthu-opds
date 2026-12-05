@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1fxZSzBwzYKMKE5vxOSP_j0EQTNJwWLih",
+  "page": 1,
+  "items": [
+    {
+      "id": "1wWlFI7r23JneWXCyHPptcNJ586GSuBjj",
+      "parent_id": "1fxZSzBwzYKMKE5vxOSP_j0EQTNJwWLih",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 6110,
+      "modified": "2026-08-15T04:55:54.000Z",
+      "checksum": "2c6a06f501bb63da44a5e993ce4ed84c",
+      "folder": false
+    },
+    {
+      "id": "1_6YN2-ZPHxYfpghYUmzxjPC-H1XLbi44",
+      "parent_id": "1fxZSzBwzYKMKE5vxOSP_j0EQTNJwWLih",
+      "name": "ĐỜI TÔI.epub",
+      "mime": "application/epub+zip",
+      "size": 5435467,
+      "modified": "2026-08-15T04:56:22.000Z",
+      "checksum": "c1694cbf75382d2e1c91edcc2aff9122",
+      "folder": false
+    },
+    {
+      "id": "1UQYgJMm_1gSooGyiLasQUqQo0dDt7ydr",
+      "parent_id": "1fxZSzBwzYKMKE5vxOSP_j0EQTNJwWLih",
+      "name": "ĐỜI TÔI.pdf",
+      "mime": "application/pdf",
+      "size": 11006722,
+      "modified": "2026-08-15T04:56:18.000Z",
+      "checksum": "daf8148a2d389c69b9db340549602318",
+      "folder": false
+    }
+  ]
+}

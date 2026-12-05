@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1j2evF9d5zyqnR52BEbA1glxl9_Jr306d",
+  "page": 1,
+  "items": [
+    {
+      "id": "1Kxv-3_9SEbugKeRmf84M3LHHTjYNncbK",
+      "parent_id": "1j2evF9d5zyqnR52BEbA1glxl9_Jr306d",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2387,
+      "modified": "2026-08-15T16:22:56.000Z",
+      "checksum": "28c20df5d206b4ce5b435d5051f82164",
+      "folder": false
+    },
+    {
+      "id": "16hEmQ2hylg7MXS57W9H50KoI2QDeLYgG",
+      "parent_id": "1j2evF9d5zyqnR52BEbA1glxl9_Jr306d",
+      "name": "ĐỢI MƯA TẠNH.epub",
+      "mime": "application/epub+zip",
+      "size": 714326,
+      "modified": "2026-08-15T16:23:09.000Z",
+      "checksum": "c28a6586632df6eb4bbb8ee15409e32e",
+      "folder": false
+    },
+    {
+      "id": "1whoAQiwM65sXKiaIoA4PUkLwRmQgtS--",
+      "parent_id": "1j2evF9d5zyqnR52BEbA1glxl9_Jr306d",
+      "name": "ĐỢI MƯA TẠNH.pdf",
+      "mime": "application/pdf",
+      "size": 1837415,
+      "modified": "2026-08-15T16:23:04.000Z",
+      "checksum": "04d1802f8edb62465096e5fe91945352",
+      "folder": false
+    }
+  ]
+}

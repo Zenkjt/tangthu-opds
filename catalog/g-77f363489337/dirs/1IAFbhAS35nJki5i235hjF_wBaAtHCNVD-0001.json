@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1IAFbhAS35nJki5i235hjF_wBaAtHCNVD",
+  "page": 1,
+  "items": [
+    {
+      "id": "1rvheTipBtSodKedPqN5NoFJXLSLMkGrb",
+      "parent_id": "1IAFbhAS35nJki5i235hjF_wBaAtHCNVD",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4343,
+      "modified": "2026-08-15T04:37:04.000Z",
+      "checksum": "ad8d3dbef4d9af0d2e41f4dfcf3f4111",
+      "folder": false
+    },
+    {
+      "id": "1aPnIa0C3yXaFwcevefZQ5QrLQZZKc2FU",
+      "parent_id": "1IAFbhAS35nJki5i235hjF_wBaAtHCNVD",
+      "name": "TỰ VỊ TIẾNG NÓI MIỀN NAM.epub",
+      "mime": "application/epub+zip",
+      "size": 974628,
+      "modified": "2026-08-15T04:37:14.000Z",
+      "checksum": "f674ca601d87ab05d74dd5f2ebd7b7f8",
+      "folder": false
+    },
+    {
+      "id": "11R_NiptJKl1cyPzBbVmBi7-WHPgDDLlI",
+      "parent_id": "1IAFbhAS35nJki5i235hjF_wBaAtHCNVD",
+      "name": "TỰ VỊ TIẾNG NÓI MIỀN NAM.pdf",
+      "mime": "application/pdf",
+      "size": 2634228,
+      "modified": "2026-08-15T04:37:11.000Z",
+      "checksum": "15e22e1ab1b1e7f385bc1e8d0439d5a0",
+      "folder": false
+    }
+  ]
+}

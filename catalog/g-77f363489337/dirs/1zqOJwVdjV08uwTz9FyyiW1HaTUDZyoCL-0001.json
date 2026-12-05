@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1zqOJwVdjV08uwTz9FyyiW1HaTUDZyoCL",
+  "page": 1,
+  "items": [
+    {
+      "id": "1NMCKBvS1U50tt__2jaJvIb1bVAGFTXxU",
+      "parent_id": "1zqOJwVdjV08uwTz9FyyiW1HaTUDZyoCL",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 7340,
+      "modified": "2026-08-15T14:46:03.000Z",
+      "checksum": "62e5d7e038b57b1eb1f41c8747880ad1",
+      "folder": false
+    },
+    {
+      "id": "1RaffP7ZQfzwZDxAZu3nbnM7pkSk0Qwg0",
+      "parent_id": "1zqOJwVdjV08uwTz9FyyiW1HaTUDZyoCL",
+      "name": "NGỌN HẢI ĐĂNG NƠI CUỐI TRỜI.epub",
+      "mime": "application/epub+zip",
+      "size": 880143,
+      "modified": "2026-08-15T14:46:09.000Z",
+      "checksum": "287ee542d2acc3864f607eda52269504",
+      "folder": false
+    },
+    {
+      "id": "10booM1CGM2SWI9p-QJ-Z0uXyxbY5dfNW",
+      "parent_id": "1zqOJwVdjV08uwTz9FyyiW1HaTUDZyoCL",
+      "name": "NGỌN HẢI ĐĂNG NƠI CUỐI TRỜI.pdf",
+      "mime": "application/pdf",
+      "size": 847395,
+      "modified": "2026-08-15T14:46:06.000Z",
+      "checksum": "96ea39be28f6c5cb4a021fed231628ef",
+      "folder": false
+    }
+  ]
+}

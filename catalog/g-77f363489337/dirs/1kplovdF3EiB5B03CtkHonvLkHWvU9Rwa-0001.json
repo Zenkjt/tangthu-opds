@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1kplovdF3EiB5B03CtkHonvLkHWvU9Rwa",
+  "page": 1,
+  "items": [
+    {
+      "id": "1F-MfwY3GJy-GjYB9tq_9RsFuh1EuYqV-",
+      "parent_id": "1kplovdF3EiB5B03CtkHonvLkHWvU9Rwa",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3186,
+      "modified": "2026-08-15T04:42:42.000Z",
+      "checksum": "aa8ed13ca930b9351f82faea7a598d87",
+      "folder": false
+    },
+    {
+      "id": "16cUMhzPqP9ensa95zRUYx85JWkC5UDqj",
+      "parent_id": "1kplovdF3EiB5B03CtkHonvLkHWvU9Rwa",
+      "name": "NHẪN THẠCH.epub",
+      "mime": "application/epub+zip",
+      "size": 309301,
+      "modified": "2026-08-15T04:42:48.000Z",
+      "checksum": "39ddee40729d5d08777f50479182f7b5",
+      "folder": false
+    },
+    {
+      "id": "1b-vFSd7T-K04TOsevEcMYH-s8lQCIbmv",
+      "parent_id": "1kplovdF3EiB5B03CtkHonvLkHWvU9Rwa",
+      "name": "NHẪN THẠCH.pdf",
+      "mime": "application/pdf",
+      "size": 535810,
+      "modified": "2026-08-15T04:42:46.000Z",
+      "checksum": "5497d3042ee6a6c8c3d63933250486d7",
+      "folder": false
+    }
+  ]
+}

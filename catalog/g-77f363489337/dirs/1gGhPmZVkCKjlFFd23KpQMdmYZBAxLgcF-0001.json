@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1gGhPmZVkCKjlFFd23KpQMdmYZBAxLgcF",
+  "page": 1,
+  "items": [
+    {
+      "id": "1d8_S_nNcDgAbtte3UlOSB9eujQ3guPi_",
+      "parent_id": "1gGhPmZVkCKjlFFd23KpQMdmYZBAxLgcF",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3518,
+      "modified": "2026-08-15T16:06:02.000Z",
+      "checksum": "ace8c3c7bf4ea2409a7cdd7ac06fe790",
+      "folder": false
+    },
+    {
+      "id": "1E248pgoNHqvgItrrYtoVsy0iHCvyCK-h",
+      "parent_id": "1gGhPmZVkCKjlFFd23KpQMdmYZBAxLgcF",
+      "name": "ĐỘC NỮ PK THẦY GIÁO LƯU MANH.epub",
+      "mime": "application/epub+zip",
+      "size": 497155,
+      "modified": "2026-08-15T16:06:18.000Z",
+      "checksum": "b42d68eb9bf9ce704dc89bbd54411e8e",
+      "folder": false
+    },
+    {
+      "id": "1Md67oDy64-PNt49ROkQT03-K8z3saRcI",
+      "parent_id": "1gGhPmZVkCKjlFFd23KpQMdmYZBAxLgcF",
+      "name": "ĐỘC NỮ PK THẦY GIÁO LƯU MANH.pdf",
+      "mime": "application/pdf",
+      "size": 11876159,
+      "modified": "2026-08-15T16:06:15.000Z",
+      "checksum": "834731904fbdad142b8569c501a26902",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1vbjOGH32sbK7Z1QM3qDd2dnMEPkXkNgg",
+  "page": 1,
+  "items": [
+    {
+      "id": "1Al9C6IvkUrILrfpqcQgj1H29WZsOH4lm",
+      "parent_id": "1vbjOGH32sbK7Z1QM3qDd2dnMEPkXkNgg",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4027,
+      "modified": "2026-08-15T04:30:29.000Z",
+      "checksum": "e7303ccd37b27a91c2cb99c7762a759d",
+      "folder": false
+    },
+    {
+      "id": "1wlsVXQpcq0lQoQSr9npkeFQvwWy0YP9a",
+      "parent_id": "1vbjOGH32sbK7Z1QM3qDd2dnMEPkXkNgg",
+      "name": "TRONG CHIẾN HÀO THÀNH CỔ.epub",
+      "mime": "application/epub+zip",
+      "size": 294842,
+      "modified": "2026-08-15T04:30:37.000Z",
+      "checksum": "ee1879d41c700b99b46152296472fe9d",
+      "folder": false
+    },
+    {
+      "id": "1CE5Vt9RM2yN4xWcWaFeW94YLXfLg_axE",
+      "parent_id": "1vbjOGH32sbK7Z1QM3qDd2dnMEPkXkNgg",
+      "name": "TRONG CHIẾN HÀO THÀNH CỔ.pdf",
+      "mime": "application/pdf",
+      "size": 651397,
+      "modified": "2026-08-15T04:30:34.000Z",
+      "checksum": "ddbe582305622177089de96bb9d28afe",
+      "folder": false
+    }
+  ]
+}

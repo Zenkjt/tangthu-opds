@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1vu6hFgIrX242sZxpyyMdFGKODvu2HnED",
+  "page": 1,
+  "items": [
+    {
+      "id": "1d9Qe2HOFAwccYV-xqntewOoJoLx7UsNx",
+      "parent_id": "1vu6hFgIrX242sZxpyyMdFGKODvu2HnED",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3343,
+      "modified": "2026-08-15T05:21:35.000Z",
+      "checksum": "0506d6a5dd07085a7a85c56ccedb8286",
+      "folder": false
+    },
+    {
+      "id": "1vDYRkAfUM0rdLB8J6hahUZistuRc2Ivd",
+      "parent_id": "1vu6hFgIrX242sZxpyyMdFGKODvu2HnED",
+      "name": "RƠI TỰ DO.epub",
+      "mime": "application/epub+zip",
+      "size": 690414,
+      "modified": "2026-08-15T05:21:45.000Z",
+      "checksum": "95a9d7d9aad8eb797b0d36fde497913c",
+      "folder": false
+    },
+    {
+      "id": "1iMUu1pKMKnjJgfU3ZQuuo-AdsxiRFm1g",
+      "parent_id": "1vu6hFgIrX242sZxpyyMdFGKODvu2HnED",
+      "name": "RƠI TỰ DO.pdf",
+      "mime": "application/pdf",
+      "size": 2398754,
+      "modified": "2026-08-15T05:21:42.000Z",
+      "checksum": "a21fdf609468864d5ddbd650067dfc53",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1mTk3AiWGgSvZlUaY5MkwSlq2NudMVyJi",
+  "page": 1,
+  "items": [
+    {
+      "id": "1Wr6yiyDN9bd5KL8PFUR5MYuOGO1oEuXY",
+      "parent_id": "1mTk3AiWGgSvZlUaY5MkwSlq2NudMVyJi",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3137,
+      "modified": "2026-08-15T04:40:37.000Z",
+      "checksum": "0f0a9077dc9911327adcb806d0ddd99f",
+      "folder": false
+    },
+    {
+      "id": "1cbTF6D7jPL9QXgWVoyOYsfb-DgcYMZr_",
+      "parent_id": "1mTk3AiWGgSvZlUaY5MkwSlq2NudMVyJi",
+      "name": "THỜI NIÊN THIẾU DANH NHÂN NƯỚC VIỆT.epub",
+      "mime": "application/epub+zip",
+      "size": 643280,
+      "modified": "2026-08-15T04:40:43.000Z",
+      "checksum": "32066baa7969ee94d75da567a0dd1391",
+      "folder": false
+    },
+    {
+      "id": "1QFrFLb8ambPh846L-tVDijie3C05LOj6",
+      "parent_id": "1mTk3AiWGgSvZlUaY5MkwSlq2NudMVyJi",
+      "name": "THỜI NIÊN THIẾU DANH NHÂN NƯỚC VIỆT.pdf",
+      "mime": "application/pdf",
+      "size": 683075,
+      "modified": "2026-08-15T04:40:40.000Z",
+      "checksum": "09f86df8a9db7d934799045a4389cbcf",
+      "folder": false
+    }
+  ]
+}

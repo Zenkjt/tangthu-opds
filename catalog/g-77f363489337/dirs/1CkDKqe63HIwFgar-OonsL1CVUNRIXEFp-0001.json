@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1CkDKqe63HIwFgar-OonsL1CVUNRIXEFp",
+  "page": 1,
+  "items": [
+    {
+      "id": "1WEy5NwWUeUr8UkdiO48N50-BcjlKk9ok",
+      "parent_id": "1CkDKqe63HIwFgar-OonsL1CVUNRIXEFp",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 5434,
+      "modified": "2026-08-15T12:01:57.000Z",
+      "checksum": "e70aee01a941a7c9c546def8334f9d29",
+      "folder": false
+    },
+    {
+      "id": "1TEgDE6ps9JkCVoS6SKtb_tDGjA9O29DK",
+      "parent_id": "1CkDKqe63HIwFgar-OonsL1CVUNRIXEFp",
+      "name": "THAY ĐỔI ĐỂ THÀNH CÔNG.epub",
+      "mime": "application/epub+zip",
+      "size": 401396,
+      "modified": "2026-08-15T12:02:05.000Z",
+      "checksum": "515e2419fe37c50db65a318f4dd59942",
+      "folder": false
+    },
+    {
+      "id": "1PAU5QL5tq4Y3cbdhenV_kOp0jxdetcc9",
+      "parent_id": "1CkDKqe63HIwFgar-OonsL1CVUNRIXEFp",
+      "name": "THAY ĐỔI ĐỂ THÀNH CÔNG.pdf",
+      "mime": "application/pdf",
+      "size": 665842,
+      "modified": "2026-08-15T12:02:02.000Z",
+      "checksum": "23c28e24381c42071a94858f05825418",
+      "folder": false
+    }
+  ]
+}

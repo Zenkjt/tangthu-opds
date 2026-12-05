@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1F-X7NpNGVgNR3NPVSlxOTEmnGTbssSmt",
+  "page": 1,
+  "items": [
+    {
+      "id": "1TiR5XoVHgwXGkTzgOeRMKsqFoi71oXfu",
+      "parent_id": "1F-X7NpNGVgNR3NPVSlxOTEmnGTbssSmt",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3634,
+      "modified": "2026-08-15T05:22:44.000Z",
+      "checksum": "c70dfda81ab80c193e77675c331478be",
+      "folder": false
+    },
+    {
+      "id": "1yiUu4qlGTq7OUr0BclR9ukQlxDZTBMCY",
+      "parent_id": "1F-X7NpNGVgNR3NPVSlxOTEmnGTbssSmt",
+      "name": "LINH HỒN CỦA TIỀN.epub",
+      "mime": "application/epub+zip",
+      "size": 525333,
+      "modified": "2026-08-15T05:22:51.000Z",
+      "checksum": "9d396f5ddcb253dae74f308e553a7a30",
+      "folder": false
+    },
+    {
+      "id": "1ryUGoAWm60XNFJNXA5nO8QLJAkVXiZPo",
+      "parent_id": "1F-X7NpNGVgNR3NPVSlxOTEmnGTbssSmt",
+      "name": "LINH HỒN CỦA TIỀN.pdf",
+      "mime": "application/pdf",
+      "size": 1905018,
+      "modified": "2026-08-15T05:22:49.000Z",
+      "checksum": "fccdc0cc133410a391fd4365f8d9a64a",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1h0yjFAhmU8aGKuam4HC4jUuJEpTkNKeT",
+  "page": 1,
+  "items": [
+    {
+      "id": "1K2e2McNQgVb4CtKaaeDEmHmW-p-uZCkV",
+      "parent_id": "1h0yjFAhmU8aGKuam4HC4jUuJEpTkNKeT",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1517,
+      "modified": "2026-08-15T04:28:27.000Z",
+      "checksum": "d1445254806bb46ec729f808dfdf5ce5",
+      "folder": false
+    },
+    {
+      "id": "1r-MHNr2808MPDtvyFl0Sbs5soYDyQU3m",
+      "parent_id": "1h0yjFAhmU8aGKuam4HC4jUuJEpTkNKeT",
+      "name": "MỘT CHUYỆN CHÉP Ở BỆNH VIỆN.epub",
+      "mime": "application/epub+zip",
+      "size": 349267,
+      "modified": "2026-08-15T04:28:33.000Z",
+      "checksum": "aa4818afdf734fd764c9b6b5404631e1",
+      "folder": false
+    },
+    {
+      "id": "1O7-HdHRWEq4YuOawMaU_Ob_MZ9ASItrF",
+      "parent_id": "1h0yjFAhmU8aGKuam4HC4jUuJEpTkNKeT",
+      "name": "MỘT CHUYỆN CHÉP Ở BỆNH VIỆN.pdf",
+      "mime": "application/pdf",
+      "size": 525227,
+      "modified": "2026-08-15T04:28:30.000Z",
+      "checksum": "3fef6e45aea86aea683efb3f0563180f",
+      "folder": false
+    }
+  ]
+}

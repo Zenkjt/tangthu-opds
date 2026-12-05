@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1LHk4pjyuf931NTSBCtYaGgZVKGUQ6a7g",
+  "page": 1,
+  "items": [
+    {
+      "id": "1OAEH4df8E44dI58Fd_JJLDPuGFX2_2ii",
+      "parent_id": "1LHk4pjyuf931NTSBCtYaGgZVKGUQ6a7g",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2547,
+      "modified": "2026-08-15T04:47:59.000Z",
+      "checksum": "63272049c9cc8afa16694d0a9dd6a355",
+      "folder": false
+    },
+    {
+      "id": "1zxcgQVmC6qhAK-kehzn3_K4YHFurA3wF",
+      "parent_id": "1LHk4pjyuf931NTSBCtYaGgZVKGUQ6a7g",
+      "name": "TRẠNG NGUYÊN VIỆT NAM.epub",
+      "mime": "application/epub+zip",
+      "size": 465137,
+      "modified": "2026-08-15T04:48:08.000Z",
+      "checksum": "8e68f743f630d7ec80fdcfc186bd9453",
+      "folder": false
+    },
+    {
+      "id": "1dJfcYxelJOxw59Z_KycH0AJnF3RBl59p",
+      "parent_id": "1LHk4pjyuf931NTSBCtYaGgZVKGUQ6a7g",
+      "name": "TRẠNG NGUYÊN VIỆT NAM.pdf",
+      "mime": "application/pdf",
+      "size": 1263395,
+      "modified": "2026-08-15T04:48:05.000Z",
+      "checksum": "b773b736c9a8b548d3dff539c7f93012",
+      "folder": false
+    }
+  ]
+}

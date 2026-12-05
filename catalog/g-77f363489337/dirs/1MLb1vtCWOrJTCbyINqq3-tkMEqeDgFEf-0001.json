@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1MLb1vtCWOrJTCbyINqq3-tkMEqeDgFEf",
+  "page": 1,
+  "items": [
+    {
+      "id": "13UZX465XM5ntSMtX_what40RsBEJ_Jy6",
+      "parent_id": "1MLb1vtCWOrJTCbyINqq3-tkMEqeDgFEf",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 9920,
+      "modified": "2026-08-15T04:45:21.000Z",
+      "checksum": "bb9e8fde8d592e8aa2e02cb00693c911",
+      "folder": false
+    },
+    {
+      "id": "1jVROc_xyrUYXc8jQ27DCDzZHGUr1em7l",
+      "parent_id": "1MLb1vtCWOrJTCbyINqq3-tkMEqeDgFEf",
+      "name": "SỰ THỐNG TRỊ CỦA NAM GIỚI.epub",
+      "mime": "application/epub+zip",
+      "size": 515913,
+      "modified": "2026-08-15T04:45:27.000Z",
+      "checksum": "55908956add53f24a178ff4d796eded2",
+      "folder": false
+    },
+    {
+      "id": "1aJxjBeEnT3zWOm5ph4YPcCHCKJyHvZun",
+      "parent_id": "1MLb1vtCWOrJTCbyINqq3-tkMEqeDgFEf",
+      "name": "SỰ THỐNG TRỊ CỦA NAM GIỚI.pdf",
+      "mime": "application/pdf",
+      "size": 1000702,
+      "modified": "2026-08-15T04:45:25.000Z",
+      "checksum": "a787dc657f283c7df3a352c49c730e45",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1JyBDOTwWA2_jo2nza2S7oOV7FmzVLjpj",
+  "page": 1,
+  "items": [
+    {
+      "id": "1DCn6aMvxospz77FDkPR8I8DB07MJCKmt",
+      "parent_id": "1JyBDOTwWA2_jo2nza2S7oOV7FmzVLjpj",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 5911,
+      "modified": "2026-08-15T12:03:31.000Z",
+      "checksum": "5d27251ebbe71fc77f515a71cf682fc3",
+      "folder": false
+    },
+    {
+      "id": "1yirgsVIyhryIrAVTOgyT3tnbrYj-PNMp",
+      "parent_id": "1JyBDOTwWA2_jo2nza2S7oOV7FmzVLjpj",
+      "name": "TUYỂN TẬP HẠT GIỐNG TÂM HỒN.epub",
+      "mime": "application/epub+zip",
+      "size": 1113029,
+      "modified": "2026-08-15T12:03:45.000Z",
+      "checksum": "aa97990e18da2851b0787ab1fd277b3c",
+      "folder": false
+    },
+    {
+      "id": "1gAcva_aV4_Gbp2KqAMsHejZwOZBz4fv-",
+      "parent_id": "1JyBDOTwWA2_jo2nza2S7oOV7FmzVLjpj",
+      "name": "TUYỂN TẬP HẠT GIỐNG TÂM HỒN.pdf",
+      "mime": "application/pdf",
+      "size": 3963838,
+      "modified": "2026-08-15T12:03:42.000Z",
+      "checksum": "838d22953640b56a6d8d1fe25ae7c26a",
+      "folder": false
+    }
+  ]
+}

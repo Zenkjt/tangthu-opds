@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1KH13QyngGP-JrkigPiGBgd75Axi-BtlC",
+  "page": 1,
+  "items": [
+    {
+      "id": "1f2467HAyVuwfD4jFfx-D6A2LTZLxisk8",
+      "parent_id": "1KH13QyngGP-JrkigPiGBgd75Axi-BtlC",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1452,
+      "modified": "2026-08-15T04:34:32.000Z",
+      "checksum": "c3fee2c7a0b7044c6e198ec5ad53cfb0",
+      "folder": false
+    },
+    {
+      "id": "1U-ahgJD_811hr5GdaiyNswpLiPnQ0XW9",
+      "parent_id": "1KH13QyngGP-JrkigPiGBgd75Axi-BtlC",
+      "name": "TUYỆT THẾ CHIÊU HOÀNG.epub",
+      "mime": "application/epub+zip",
+      "size": 1622972,
+      "modified": "2026-08-15T04:34:40.000Z",
+      "checksum": "bca1a8f058ba7f721fbaba755016d9bc",
+      "folder": false
+    },
+    {
+      "id": "1vy-P-6nnVQ64szWdxnGEAxh33o5DLNad",
+      "parent_id": "1KH13QyngGP-JrkigPiGBgd75Axi-BtlC",
+      "name": "TUYỆT THẾ CHIÊU HOÀNG.pdf",
+      "mime": "application/pdf",
+      "size": 1442192,
+      "modified": "2026-08-15T04:34:36.000Z",
+      "checksum": "4ae3e7cf412cd91eee1263cbd6bcf1b8",
+      "folder": false
+    }
+  ]
+}

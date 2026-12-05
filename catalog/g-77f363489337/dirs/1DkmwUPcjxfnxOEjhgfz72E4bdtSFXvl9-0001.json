@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1DkmwUPcjxfnxOEjhgfz72E4bdtSFXvl9",
+  "page": 1,
+  "items": [
+    {
+      "id": "1itq_BtRsLIJwG3uMYu9EkD5kxifvWgOy",
+      "parent_id": "1DkmwUPcjxfnxOEjhgfz72E4bdtSFXvl9",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2391,
+      "modified": "2026-08-15T05:17:22.000Z",
+      "checksum": "b622503db479e2882fcbf6917ebbdfe5",
+      "folder": false
+    },
+    {
+      "id": "1Eqp65bRe4_QFUgeqVX6MostKpwItF37T",
+      "parent_id": "1DkmwUPcjxfnxOEjhgfz72E4bdtSFXvl9",
+      "name": "LÀM GIÀU THEO CÁCH CỦA BẠN.epub",
+      "mime": "application/epub+zip",
+      "size": 522720,
+      "modified": "2026-08-15T05:17:30.000Z",
+      "checksum": "1ba362c847088b92c5ab72dde73ac0b9",
+      "folder": false
+    },
+    {
+      "id": "1hJWFFLwVAnr_mAIsQWP4vDkuCUkC7I3N",
+      "parent_id": "1DkmwUPcjxfnxOEjhgfz72E4bdtSFXvl9",
+      "name": "LÀM GIÀU THEO CÁCH CỦA BẠN.pdf",
+      "mime": "application/pdf",
+      "size": 1374746,
+      "modified": "2026-08-15T05:17:27.000Z",
+      "checksum": "ec0183e8b2615f933ada206f852e90b4",
+      "folder": false
+    }
+  ]
+}

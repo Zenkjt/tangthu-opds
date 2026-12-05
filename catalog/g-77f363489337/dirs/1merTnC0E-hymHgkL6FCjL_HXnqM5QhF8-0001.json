@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1merTnC0E-hymHgkL6FCjL_HXnqM5QhF8",
+  "page": 1,
+  "items": [
+    {
+      "id": "1p0pjHZz2ByEQ6p1bdM6WdnxHiVjbALhc",
+      "parent_id": "1merTnC0E-hymHgkL6FCjL_HXnqM5QhF8",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 5378,
+      "modified": "2026-08-15T11:53:39.000Z",
+      "checksum": "2623e89715ada6f612a026584992a8ce",
+      "folder": false
+    },
+    {
+      "id": "1BXUhdZrwGQebJ_jF5tuWdVKRPVCn7ODt",
+      "parent_id": "1merTnC0E-hymHgkL6FCjL_HXnqM5QhF8",
+      "name": "XUYÊN QUA NỖI SỢ.epub",
+      "mime": "application/epub+zip",
+      "size": 575406,
+      "modified": "2026-08-15T11:53:46.000Z",
+      "checksum": "071175abc19ce77ba5f0ac4d62ea1908",
+      "folder": false
+    },
+    {
+      "id": "1IWH9q0y76Fc2uaxJgdVPBlgK_C33tQCR",
+      "parent_id": "1merTnC0E-hymHgkL6FCjL_HXnqM5QhF8",
+      "name": "XUYÊN QUA NỖI SỢ.pdf",
+      "mime": "application/pdf",
+      "size": 868888,
+      "modified": "2026-08-15T11:53:43.000Z",
+      "checksum": "cd95ea459d0f19068e368ab35f1a045b",
+      "folder": false
+    }
+  ]
+}

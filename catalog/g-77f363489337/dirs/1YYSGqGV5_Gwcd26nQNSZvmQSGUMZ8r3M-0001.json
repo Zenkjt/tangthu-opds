@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1YYSGqGV5_Gwcd26nQNSZvmQSGUMZ8r3M",
+  "page": 1,
+  "items": [
+    {
+      "id": "1NEUX2TU8pUS0ekPLwaeJaXak5RCkYcNv",
+      "parent_id": "1YYSGqGV5_Gwcd26nQNSZvmQSGUMZ8r3M",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4078,
+      "modified": "2026-08-15T04:49:27.000Z",
+      "checksum": "51d88d5fcbedfae135ee451f0a207f05",
+      "folder": false
+    },
+    {
+      "id": "1p0rNIJtyTA1seQFR2YPzKBL1VBRYeykD",
+      "parent_id": "1YYSGqGV5_Gwcd26nQNSZvmQSGUMZ8r3M",
+      "name": "TRẦN THỦ ĐỘ - DANH NHÂN TRUYỆN KÝ.epub",
+      "mime": "application/epub+zip",
+      "size": 340909,
+      "modified": "2026-08-15T04:49:35.000Z",
+      "checksum": "a3792184757e1fa4429650ace1727eb3",
+      "folder": false
+    },
+    {
+      "id": "1MpSy6i8FvCJGXxJKA0-FYMirlGMzuL4w",
+      "parent_id": "1YYSGqGV5_Gwcd26nQNSZvmQSGUMZ8r3M",
+      "name": "TRẦN THỦ ĐỘ - DANH NHÂN TRUYỆN KÝ.pdf",
+      "mime": "application/pdf",
+      "size": 416143,
+      "modified": "2026-08-15T04:49:32.000Z",
+      "checksum": "f0a9436d792ed69c4bb06a547d2f14bd",
+      "folder": false
+    }
+  ]
+}

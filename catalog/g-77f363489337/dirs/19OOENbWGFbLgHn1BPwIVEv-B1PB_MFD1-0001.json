@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "19OOENbWGFbLgHn1BPwIVEv-B1PB_MFD1",
+  "page": 1,
+  "items": [
+    {
+      "id": "1N-0IBMLVP0RKgJ3uOFzYeiVRK9Lb-xuL",
+      "parent_id": "19OOENbWGFbLgHn1BPwIVEv-B1PB_MFD1",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1346,
+      "modified": "2026-08-15T04:40:01.000Z",
+      "checksum": "f2de4708b2e81e61a755bfb5e8bc867c",
+      "folder": false
+    },
+    {
+      "id": "1ZnWlopRN3MQBQ3VUyYkuVVeOCNG6vUxz",
+      "parent_id": "19OOENbWGFbLgHn1BPwIVEv-B1PB_MFD1",
+      "name": "DẪN LUẬN VỀ DO THÁI GIÁO.epub",
+      "mime": "application/epub+zip",
+      "size": 1637570,
+      "modified": "2026-08-15T04:40:11.000Z",
+      "checksum": "c460c2b50a0179da77519470d1fec71e",
+      "folder": false
+    },
+    {
+      "id": "1T4NZ3ClEWuT2uDtssgJIs6Hx_oRlLtCi",
+      "parent_id": "19OOENbWGFbLgHn1BPwIVEv-B1PB_MFD1",
+      "name": "DẪN LUẬN VỀ DO THÁI GIÁO.pdf",
+      "mime": "application/pdf",
+      "size": 2072987,
+      "modified": "2026-08-15T04:40:08.000Z",
+      "checksum": "ece8c3f997f116329022348a6faf45df",
+      "folder": false
+    }
+  ]
+}

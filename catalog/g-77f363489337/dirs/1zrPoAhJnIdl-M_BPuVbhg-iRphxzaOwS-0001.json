@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1zrPoAhJnIdl-M_BPuVbhg-iRphxzaOwS",
+  "page": 1,
+  "items": [
+    {
+      "id": "1dWJl4qQpq_A-kaBCjThFT5VUa5DPc4hX",
+      "parent_id": "1zrPoAhJnIdl-M_BPuVbhg-iRphxzaOwS",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2815,
+      "modified": "2026-08-15T05:11:31.000Z",
+      "checksum": "6c8af98485354472b1f05dbe54a5eab3",
+      "folder": false
+    },
+    {
+      "id": "1AZ4SEOvCW0qcC6tRh5fshWtxcYjq77DL",
+      "parent_id": "1zrPoAhJnIdl-M_BPuVbhg-iRphxzaOwS",
+      "name": "KHÔNG ĐẾN MỘT.epub",
+      "mime": "application/epub+zip",
+      "size": 815933,
+      "modified": "2026-08-15T05:11:37.000Z",
+      "checksum": "879c0c46cf92d2815d702f7b6b2ab610",
+      "folder": false
+    },
+    {
+      "id": "1QQCYEYVIRTRzicFpYbjy9apqndZI_4Rx",
+      "parent_id": "1zrPoAhJnIdl-M_BPuVbhg-iRphxzaOwS",
+      "name": "KHÔNG ĐẾN MỘT.pdf",
+      "mime": "application/pdf",
+      "size": 1528713,
+      "modified": "2026-08-15T05:11:34.000Z",
+      "checksum": "4bdbef47e0ee47aeb881524d1d88a412",
+      "folder": false
+    }
+  ]
+}

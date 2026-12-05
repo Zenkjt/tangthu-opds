@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1IWQU2qmy_m3zeKHzo8Tz8L4q6NwPs91a",
+  "page": 1,
+  "items": [
+    {
+      "id": "1DEGNOWCYYmPTg95JyovcPgEs6y2ofnE4",
+      "parent_id": "1IWQU2qmy_m3zeKHzo8Tz8L4q6NwPs91a",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1361,
+      "modified": "2026-08-15T05:19:59.000Z",
+      "checksum": "a055e392beb93b85f516403d5d5994d7",
+      "folder": false
+    },
+    {
+      "id": "1G0ZWSw8O9OLSsCp3qkxo8oSWFFFP7ft9",
+      "parent_id": "1IWQU2qmy_m3zeKHzo8Tz8L4q6NwPs91a",
+      "name": "PHÙ THỦY SÀN CHỨNG KHOÁN.epub",
+      "mime": "application/epub+zip",
+      "size": 586608,
+      "modified": "2026-08-15T05:20:07.000Z",
+      "checksum": "0ca89679318d195dc9e23726bc3cafab",
+      "folder": false
+    },
+    {
+      "id": "17BpHnPLdlRTD70Rh-1fTf25gRGgonjxi",
+      "parent_id": "1IWQU2qmy_m3zeKHzo8Tz8L4q6NwPs91a",
+      "name": "PHÙ THỦY SÀN CHỨNG KHOÁN.pdf",
+      "mime": "application/pdf",
+      "size": 1626556,
+      "modified": "2026-08-15T05:20:04.000Z",
+      "checksum": "ff90d03d9b8e929e17ed9f87220c6078",
+      "folder": false
+    }
+  ]
+}

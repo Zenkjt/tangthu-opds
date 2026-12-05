@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1pZGRVoNrRRMaUF6m2Xe1xuuDu3ZCzy35",
+  "page": 1,
+  "items": [
+    {
+      "id": "1uNsI7i_bh_Y_0jreg-uWVSqAxa25FpEk",
+      "parent_id": "1pZGRVoNrRRMaUF6m2Xe1xuuDu3ZCzy35",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3460,
+      "modified": "2026-08-15T05:19:57.000Z",
+      "checksum": "1be18878f6172dcedbc995c9c906b9db",
+      "folder": false
+    },
+    {
+      "id": "1YF4r1Ypw0eDFYOBreRLdVBNphNPSrLu0",
+      "parent_id": "1pZGRVoNrRRMaUF6m2Xe1xuuDu3ZCzy35",
+      "name": "KINH DOANH TRỰC TUYẾN.epub",
+      "mime": "application/epub+zip",
+      "size": 1869954,
+      "modified": "2026-08-15T05:20:03.000Z",
+      "checksum": "fb58bc32488d98726efb54b47df39d8f",
+      "folder": false
+    },
+    {
+      "id": "1q6-G7MM703AWRLR-dtJuqaIOQdmXnzXP",
+      "parent_id": "1pZGRVoNrRRMaUF6m2Xe1xuuDu3ZCzy35",
+      "name": "KINH DOANH TRỰC TUYẾN.pdf",
+      "mime": "application/pdf",
+      "size": 2184569,
+      "modified": "2026-08-15T05:20:00.000Z",
+      "checksum": "0e1b9a86b0c70e7907b022bdd9029860",
+      "folder": false
+    }
+  ]
+}

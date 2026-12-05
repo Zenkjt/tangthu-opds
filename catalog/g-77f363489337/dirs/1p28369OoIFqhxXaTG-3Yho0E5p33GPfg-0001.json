@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1p28369OoIFqhxXaTG-3Yho0E5p33GPfg",
+  "page": 1,
+  "items": [
+    {
+      "id": "1Y-BFxfuhTe22o6k9U8rrBPDjYRLCEoab",
+      "parent_id": "1p28369OoIFqhxXaTG-3Yho0E5p33GPfg",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4917,
+      "modified": "2026-08-15T04:39:48.000Z",
+      "checksum": "24de8a989cb130ae22bf6284f7b32806",
+      "folder": false
+    },
+    {
+      "id": "1EJ5WJU-I8B4ULJOBFn4g1vu8JLm4TWXm",
+      "parent_id": "1p28369OoIFqhxXaTG-3Yho0E5p33GPfg",
+      "name": "NỮ TƯỚNG THỜI TRƯNG VƯƠNG.epub",
+      "mime": "application/epub+zip",
+      "size": 230104,
+      "modified": "2026-08-15T04:39:59.000Z",
+      "checksum": "8f6e90f30a3d0ba25df5375a83b9259e",
+      "folder": false
+    },
+    {
+      "id": "1XH-KWz8i41VmhOXhsqN1dLY80WFFkvMw",
+      "parent_id": "1p28369OoIFqhxXaTG-3Yho0E5p33GPfg",
+      "name": "NỮ TƯỚNG THỜI TRƯNG VƯƠNG.pdf",
+      "mime": "application/pdf",
+      "size": 664881,
+      "modified": "2026-08-15T04:39:55.000Z",
+      "checksum": "c1b6a7c117c971b4694cd17d5f1d7d98",
+      "folder": false
+    }
+  ]
+}

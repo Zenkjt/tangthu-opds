@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1zgh-EAhXxFSzhQgnI5o6cLTBc63irdyN",
+  "page": 1,
+  "items": [
+    {
+      "id": "14AMd5FlFq3rYUWpozjUHQMj7CV1HZWgk",
+      "parent_id": "1zgh-EAhXxFSzhQgnI5o6cLTBc63irdyN",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 900,
+      "modified": "2026-08-15T04:53:34.000Z",
+      "checksum": "e3e906cf2ac75b2c1fc29a921d00040f",
+      "folder": false
+    },
+    {
+      "id": "13pIbezKsJaicg8AcNXyGGmPlIEoOKAFn",
+      "parent_id": "1zgh-EAhXxFSzhQgnI5o6cLTBc63irdyN",
+      "name": "NGUYỄN HIẾN LÊ.epub",
+      "mime": "application/epub+zip",
+      "size": 186457,
+      "modified": "2026-08-15T04:53:40.000Z",
+      "checksum": "b12e7783579ba2d7e8df5a53b110a7ad",
+      "folder": false
+    },
+    {
+      "id": "1PRa2yKWeSn2443RNUfOQABcqu7TZ21Rf",
+      "parent_id": "1zgh-EAhXxFSzhQgnI5o6cLTBc63irdyN",
+      "name": "NGUYỄN HIẾN LÊ.pdf",
+      "mime": "application/pdf",
+      "size": 87989,
+      "modified": "2026-08-15T04:53:38.000Z",
+      "checksum": "56507d45d49273071b3b8ecf66d8f5db",
+      "folder": false
+    }
+  ]
+}

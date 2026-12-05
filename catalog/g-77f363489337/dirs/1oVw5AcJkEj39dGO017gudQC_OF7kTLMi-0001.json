@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1oVw5AcJkEj39dGO017gudQC_OF7kTLMi",
+  "page": 1,
+  "items": [
+    {
+      "id": "1RpUA_NZE0ag3h03NVbxhB6EDnSHvrMJE",
+      "parent_id": "1oVw5AcJkEj39dGO017gudQC_OF7kTLMi",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2968,
+      "modified": "2026-08-15T04:31:54.000Z",
+      "checksum": "e6ed0b75d782ca47a80b99e8fb633659",
+      "folder": false
+    },
+    {
+      "id": "1F1r1ulycFTn6W-epGxJEvTVlMlwsr43d",
+      "parent_id": "1oVw5AcJkEj39dGO017gudQC_OF7kTLMi",
+      "name": "TƯỚNG MINH.epub",
+      "mime": "application/epub+zip",
+      "size": 5813863,
+      "modified": "2026-08-15T04:32:09.000Z",
+      "checksum": "f6ac2bd4f691aba337acdb2db4c6e779",
+      "folder": false
+    },
+    {
+      "id": "1NCUIb1sngaGBbLXTxKSm7T_H9EWjZh8d",
+      "parent_id": "1oVw5AcJkEj39dGO017gudQC_OF7kTLMi",
+      "name": "TƯỚNG MINH.pdf",
+      "mime": "application/pdf",
+      "size": 6231754,
+      "modified": "2026-08-15T04:32:05.000Z",
+      "checksum": "c99a586bca52c1ac1c3fb0194a29ff5e",
+      "folder": false
+    }
+  ]
+}

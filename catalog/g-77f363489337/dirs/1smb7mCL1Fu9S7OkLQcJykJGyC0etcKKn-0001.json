@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1smb7mCL1Fu9S7OkLQcJykJGyC0etcKKn",
+  "page": 1,
+  "items": [
+    {
+      "id": "15kYapGJTLreiV3-E6vjQPEHuXL1FS_2B",
+      "parent_id": "1smb7mCL1Fu9S7OkLQcJykJGyC0etcKKn",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3691,
+      "modified": "2026-08-15T05:23:14.000Z",
+      "checksum": "2eaca2fc4d9a2e40b3482af8edcdcd64",
+      "folder": false
+    },
+    {
+      "id": "1tY2hXXKvuQZSTXuCWbGKmRXq2qr8EbKS",
+      "parent_id": "1smb7mCL1Fu9S7OkLQcJykJGyC0etcKKn",
+      "name": "THẾ GIỚI CONG.epub",
+      "mime": "application/epub+zip",
+      "size": 579472,
+      "modified": "2026-08-15T05:23:23.000Z",
+      "checksum": "1209390ad5cfbc33baa2173e3ed505e2",
+      "folder": false
+    },
+    {
+      "id": "1I6vv8hCgdQa3VaFYNzdo6uPjpv2RSy5D",
+      "parent_id": "1smb7mCL1Fu9S7OkLQcJykJGyC0etcKKn",
+      "name": "THẾ GIỚI CONG.pdf",
+      "mime": "application/pdf",
+      "size": 1551281,
+      "modified": "2026-08-15T05:23:21.000Z",
+      "checksum": "719e7f11032bcb4131a88d92d5fa0e65",
+      "folder": false
+    }
+  ]
+}

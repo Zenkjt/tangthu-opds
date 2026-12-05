@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "19oOv3NVAw4n12Sc6G3JzKd6uV7vKeeoH",
+  "page": 1,
+  "items": [
+    {
+      "id": "15yxesVeWUzZRShtotaap62rXa5mtpNP4",
+      "parent_id": "19oOv3NVAw4n12Sc6G3JzKd6uV7vKeeoH",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 20268,
+      "modified": "2026-08-15T04:32:38.000Z",
+      "checksum": "dc25a16416671d4675bf0bfd000fb985",
+      "folder": false
+    },
+    {
+      "id": "1xUqFok6vw0QzSg5m9JrMwuro7ebSU6wc",
+      "parent_id": "19oOv3NVAw4n12Sc6G3JzKd6uV7vKeeoH",
+      "name": "LAN HỮU.epub",
+      "mime": "application/epub+zip",
+      "size": 306713,
+      "modified": "2026-08-15T04:32:46.000Z",
+      "checksum": "677eeb0e35e6114840aead33e5270c45",
+      "folder": false
+    },
+    {
+      "id": "1pS0qon8gd9yR9vJtTQWpiS9Duq7gNmLN",
+      "parent_id": "19oOv3NVAw4n12Sc6G3JzKd6uV7vKeeoH",
+      "name": "LAN HỮU.pdf",
+      "mime": "application/pdf",
+      "size": 637168,
+      "modified": "2026-08-15T04:32:44.000Z",
+      "checksum": "f59cb73b30d3f313ada808f24d079eb9",
+      "folder": false
+    }
+  ]
+}

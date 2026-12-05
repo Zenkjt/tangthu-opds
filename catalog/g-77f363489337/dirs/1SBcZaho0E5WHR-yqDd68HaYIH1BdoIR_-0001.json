@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1SBcZaho0E5WHR-yqDd68HaYIH1BdoIR_",
+  "page": 1,
+  "items": [
+    {
+      "id": "1MFsfLavcc_aa_FQgIoXWAXEI8FsQKrE6",
+      "parent_id": "1SBcZaho0E5WHR-yqDd68HaYIH1BdoIR_",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2615,
+      "modified": "2026-08-15T04:45:01.000Z",
+      "checksum": "a82f00f63911d555b6f478f998bd7f00",
+      "folder": false
+    },
+    {
+      "id": "1RfaegTbJ0zToAD9MfCBj_AUp5gqXeFAu",
+      "parent_id": "1SBcZaho0E5WHR-yqDd68HaYIH1BdoIR_",
+      "name": "SỐNG VÀ CHẾT Ở THƯỢNG HẢI.epub",
+      "mime": "application/epub+zip",
+      "size": 804090,
+      "modified": "2026-08-15T04:45:12.000Z",
+      "checksum": "1aac24e50670c25273ea5af44ed1c448",
+      "folder": false
+    },
+    {
+      "id": "17KaRQIhF5z1gYcyWbbv2MZRJa2EK7HLu",
+      "parent_id": "1SBcZaho0E5WHR-yqDd68HaYIH1BdoIR_",
+      "name": "SỐNG VÀ CHẾT Ở THƯỢNG HẢI.pdf",
+      "mime": "application/pdf",
+      "size": 3558742,
+      "modified": "2026-08-15T04:45:09.000Z",
+      "checksum": "f079e206ce59287606bec833b39637d1",
+      "folder": false
+    }
+  ]
+}

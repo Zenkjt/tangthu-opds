@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1tPIoJ0BAJKp04M7r-4-9F9zSHNbaawkS",
+  "page": 1,
+  "items": [
+    {
+      "id": "1agC32bPjqUYyzMWNBY7TkQ4_sQo3uHdy",
+      "parent_id": "1tPIoJ0BAJKp04M7r-4-9F9zSHNbaawkS",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2890,
+      "modified": "2026-08-15T04:53:30.000Z",
+      "checksum": "ad7faeb1abc9d195094e118af6d87f97",
+      "folder": false
+    },
+    {
+      "id": "1Rrr3bAusM7Vth7c4P1KR8hFOaC7PTVyc",
+      "parent_id": "1tPIoJ0BAJKp04M7r-4-9F9zSHNbaawkS",
+      "name": "SỰ TÍCH KHỔNG PHU TỬ.epub",
+      "mime": "application/epub+zip",
+      "size": 434841,
+      "modified": "2026-08-15T04:53:37.000Z",
+      "checksum": "ef75aaac78d5e8e7bb57a60e46381585",
+      "folder": false
+    },
+    {
+      "id": "1IOISPpH7JA0upFoDPoBMJkNULr_ddwqW",
+      "parent_id": "1tPIoJ0BAJKp04M7r-4-9F9zSHNbaawkS",
+      "name": "SỰ TÍCH KHỔNG PHU TỬ.pdf",
+      "mime": "application/pdf",
+      "size": 257074,
+      "modified": "2026-08-15T04:53:34.000Z",
+      "checksum": "0dbceeead786a37d6021c5ef261c7d9b",
+      "folder": false
+    }
+  ]
+}

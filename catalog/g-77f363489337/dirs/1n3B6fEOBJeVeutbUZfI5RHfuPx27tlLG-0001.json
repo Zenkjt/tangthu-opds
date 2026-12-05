@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1n3B6fEOBJeVeutbUZfI5RHfuPx27tlLG",
+  "page": 1,
+  "items": [
+    {
+      "id": "188BJQzSHCqmOcTTZV02RLU9FPN54rTFn",
+      "parent_id": "1n3B6fEOBJeVeutbUZfI5RHfuPx27tlLG",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3308,
+      "modified": "2026-08-15T04:40:34.000Z",
+      "checksum": "26cabc868056dcf755bf3a4c37e94852",
+      "folder": false
+    },
+    {
+      "id": "1NE1UDPo3QH-O4Rib1eueczxuvVa1m01k",
+      "parent_id": "1n3B6fEOBJeVeutbUZfI5RHfuPx27tlLG",
+      "name": "THỦY ĐẠO VÙNG VEN SÀI GÒN.epub",
+      "mime": "application/epub+zip",
+      "size": 1353153,
+      "modified": "2026-08-15T04:40:41.000Z",
+      "checksum": "3c18d5bc92b3c69119411217b15cdaeb",
+      "folder": false
+    },
+    {
+      "id": "1LG5_N2Q173dLjsUnR02OR_RHgSl6UyT2",
+      "parent_id": "1n3B6fEOBJeVeutbUZfI5RHfuPx27tlLG",
+      "name": "THỦY ĐẠO VÙNG VEN SÀI GÒN.pdf",
+      "mime": "application/pdf",
+      "size": 1725385,
+      "modified": "2026-08-15T04:40:38.000Z",
+      "checksum": "789030da7a50d3c5285eb0203e7907bd",
+      "folder": false
+    }
+  ]
+}

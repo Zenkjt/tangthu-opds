@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1rNPnQw66dB1Xldjp4umbfuGERNAcLaVZ",
+  "page": 1,
+  "items": [
+    {
+      "id": "1fA3GrqeNdDCtqzxF9EFuL36J_0Tw2Ila",
+      "parent_id": "1rNPnQw66dB1Xldjp4umbfuGERNAcLaVZ",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 5479,
+      "modified": "2026-08-15T11:40:10.000Z",
+      "checksum": "d9fbb41dc73bf0036fa192e401021c72",
+      "folder": false
+    },
+    {
+      "id": "1J40AIiU5GtZ666Lh3pOnqp9ZSnDrwgvP",
+      "parent_id": "1rNPnQw66dB1Xldjp4umbfuGERNAcLaVZ",
+      "name": "TOÀN CHÂN TRIẾT LUẬN.epub",
+      "mime": "application/epub+zip",
+      "size": 325872,
+      "modified": "2026-08-15T11:40:17.000Z",
+      "checksum": "4e5e9013cd4d49099134b6cae1c07700",
+      "folder": false
+    },
+    {
+      "id": "1m8D3jmyLXQaFizlAJL1E-lzLyEQ_ZgcH",
+      "parent_id": "1rNPnQw66dB1Xldjp4umbfuGERNAcLaVZ",
+      "name": "TOÀN CHÂN TRIẾT LUẬN.pdf",
+      "mime": "application/pdf",
+      "size": 1095867,
+      "modified": "2026-08-15T11:40:14.000Z",
+      "checksum": "5aed0954c301e75291a6401759835260",
+      "folder": false
+    }
+  ]
+}

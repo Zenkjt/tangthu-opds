@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "19GaY5BRpi8EED2UNuh-qzk0glKTM55gb",
+  "page": 1,
+  "items": [
+    {
+      "id": "1P6svw4zm3zdMwW4xn03yHvRZaqiZbaWa",
+      "parent_id": "19GaY5BRpi8EED2UNuh-qzk0glKTM55gb",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 8367,
+      "modified": "2026-08-15T11:39:31.000Z",
+      "checksum": "9f442e0def53932464f01b94315eba43",
+      "folder": false
+    },
+    {
+      "id": "1tOIORtOrt-otwj2PmHIRG3JWmp7Ic5Zb",
+      "parent_id": "19GaY5BRpi8EED2UNuh-qzk0glKTM55gb",
+      "name": "THÓI QUEN NGUYÊN TỬ.epub",
+      "mime": "application/epub+zip",
+      "size": 1258173,
+      "modified": "2026-08-15T11:39:39.000Z",
+      "checksum": "456c39ee2276b2ac13ca4fcc77496e61",
+      "folder": false
+    },
+    {
+      "id": "1-O4DKfDi6639tb-pcRKQSRRGKT1qy08K",
+      "parent_id": "19GaY5BRpi8EED2UNuh-qzk0glKTM55gb",
+      "name": "THÓI QUEN NGUYÊN TỬ.pdf",
+      "mime": "application/pdf",
+      "size": 2627152,
+      "modified": "2026-08-15T11:39:36.000Z",
+      "checksum": "c2b5233f909558785cd34d1940aa0b57",
+      "folder": false
+    }
+  ]
+}

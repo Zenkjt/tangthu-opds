@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1JNGpxHL1ELciV2KIxArZrZ3ttywoUBYp",
+  "page": 1,
+  "items": [
+    {
+      "id": "1vVDaX1hDb_bJwaM1-wLnvBREges1BR9A",
+      "parent_id": "1JNGpxHL1ELciV2KIxArZrZ3ttywoUBYp",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3680,
+      "modified": "2026-08-15T05:38:51.000Z",
+      "checksum": "860c93a0bed2357bb9a2fc30d1646a7f",
+      "folder": false
+    },
+    {
+      "id": "1NhuMxkC93ibP6TrZDPSNsMv_ln5_51HX",
+      "parent_id": "1JNGpxHL1ELciV2KIxArZrZ3ttywoUBYp",
+      "name": "KOTLER - BÀN VỀ TIẾP THỊ.epub",
+      "mime": "application/epub+zip",
+      "size": 622682,
+      "modified": "2026-08-15T05:38:59.000Z",
+      "checksum": "07a6ae7f1baf02a3632b041ba9128a1b",
+      "folder": false
+    },
+    {
+      "id": "1fInca_dhzdJVWJiZh3kvoq73_Ticin47",
+      "parent_id": "1JNGpxHL1ELciV2KIxArZrZ3ttywoUBYp",
+      "name": "KOTLER - BÀN VỀ TIẾP THỊ.pdf",
+      "mime": "application/pdf",
+      "size": 1518479,
+      "modified": "2026-08-15T05:38:56.000Z",
+      "checksum": "02b9d4106e622afb8be4a60d7fb218ce",
+      "folder": false
+    }
+  ]
+}

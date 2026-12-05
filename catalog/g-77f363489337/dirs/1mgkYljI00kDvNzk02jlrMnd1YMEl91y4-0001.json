@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1mgkYljI00kDvNzk02jlrMnd1YMEl91y4",
+  "page": 1,
+  "items": [
+    {
+      "id": "15qx17Su4OIVDgNyS_miJ92Azro0mOFRB",
+      "parent_id": "1mgkYljI00kDvNzk02jlrMnd1YMEl91y4",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3399,
+      "modified": "2026-08-15T11:35:14.000Z",
+      "checksum": "d6d02b39554cb070b7dd21a4dd51023d",
+      "folder": false
+    },
+    {
+      "id": "1ARlYovn-oVgmExOPMgVcdZVgrxASIlw8",
+      "parent_id": "1mgkYljI00kDvNzk02jlrMnd1YMEl91y4",
+      "name": "NHO SĨ ĐÔ VẬT.epub",
+      "mime": "application/epub+zip",
+      "size": 457505,
+      "modified": "2026-08-15T11:35:20.000Z",
+      "checksum": "a60ac6ee8d5470f69d1fe4996783436b",
+      "folder": false
+    },
+    {
+      "id": "1_faP250Y7ldjEyRbX2dxk6QyfGhQ16eh",
+      "parent_id": "1mgkYljI00kDvNzk02jlrMnd1YMEl91y4",
+      "name": "NHO SĨ ĐÔ VẬT.pdf",
+      "mime": "application/pdf",
+      "size": 653953,
+      "modified": "2026-08-15T11:35:18.000Z",
+      "checksum": "820d2477e85c442c988908f38f193de3",
+      "folder": false
+    }
+  ]
+}

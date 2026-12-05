@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "17fPkqOL9atBCmsp1toPxFl72zB_zpi9W",
+  "page": 1,
+  "items": [
+    {
+      "id": "1Una-RZGQBro2mSK3F07S5CtVNpxj5nRE",
+      "parent_id": "17fPkqOL9atBCmsp1toPxFl72zB_zpi9W",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3323,
+      "modified": "2026-08-15T05:21:51.000Z",
+      "checksum": "181926f8acec1d5199759711db19e698",
+      "folder": false
+    },
+    {
+      "id": "1H2nIsWKKipRd-jrU7bRmXs9CytI5eM1m",
+      "parent_id": "17fPkqOL9atBCmsp1toPxFl72zB_zpi9W",
+      "name": "NỘI SOI GOOGLE.epub",
+      "mime": "application/epub+zip",
+      "size": 653021,
+      "modified": "2026-08-15T05:21:59.000Z",
+      "checksum": "0545d8a87d563feca26ac81f39a50a9a",
+      "folder": false
+    },
+    {
+      "id": "1TelNeZgJOjf2zjVe0dPUibJFhETKl0V1",
+      "parent_id": "17fPkqOL9atBCmsp1toPxFl72zB_zpi9W",
+      "name": "NỘI SOI GOOGLE.pdf",
+      "mime": "application/pdf",
+      "size": 2135858,
+      "modified": "2026-08-15T05:21:56.000Z",
+      "checksum": "f78e3c166430e8896d2868969be40639",
+      "folder": false
+    }
+  ]
+}

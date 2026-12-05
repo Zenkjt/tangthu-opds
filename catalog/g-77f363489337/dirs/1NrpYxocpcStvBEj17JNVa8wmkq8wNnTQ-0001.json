@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1NrpYxocpcStvBEj17JNVa8wmkq8wNnTQ",
+  "page": 1,
+  "items": [
+    {
+      "id": "1hfybkAHZsmMj9v7P4A1ZwK8LGqfZMBXg",
+      "parent_id": "1NrpYxocpcStvBEj17JNVa8wmkq8wNnTQ",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4187,
+      "modified": "2026-08-15T05:14:47.000Z",
+      "checksum": "da2b1e71fc10c3c4c664fdfc8e334183",
+      "folder": false
+    },
+    {
+      "id": "1Ep7agUK_3da-0QI5gUrk04FbkMpcGy-b",
+      "parent_id": "1NrpYxocpcStvBEj17JNVa8wmkq8wNnTQ",
+      "name": "THUẬT ĐÀM PHÁN.epub",
+      "mime": "application/epub+zip",
+      "size": 231674,
+      "modified": "2026-08-15T05:14:52.000Z",
+      "checksum": "b86620d1fc681ae469d145acb422ea15",
+      "folder": false
+    },
+    {
+      "id": "1vXmbDvKvbs3vBtKTa3pTCYsmNpsNZSPK",
+      "parent_id": "1NrpYxocpcStvBEj17JNVa8wmkq8wNnTQ",
+      "name": "THUẬT ĐÀM PHÁN.pdf",
+      "mime": "application/pdf",
+      "size": 675794,
+      "modified": "2026-08-15T05:14:50.000Z",
+      "checksum": "8e4bf19481720fb580bf381bfcd48b09",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1wDcJBGrdMairfgTWIxFSMFICUqJROPlk",
+  "page": 1,
+  "items": [
+    {
+      "id": "1EUwZA_dJYATA_5fxfA1mxBHt5r6LV7jU",
+      "parent_id": "1wDcJBGrdMairfgTWIxFSMFICUqJROPlk",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2257,
+      "modified": "2026-08-15T05:23:03.000Z",
+      "checksum": "1d8ebdbce56dcba4869b6c74fc6e6541",
+      "folder": false
+    },
+    {
+      "id": "177znppFEWBEFZQ8kH8TAZJ2t3CmUOIX0",
+      "parent_id": "1wDcJBGrdMairfgTWIxFSMFICUqJROPlk",
+      "name": "LIỆU IT ĐÃ HẾT THỜI.epub",
+      "mime": "application/epub+zip",
+      "size": 1816240,
+      "modified": "2026-08-15T05:23:10.000Z",
+      "checksum": "65b6a6e6d1d5477f0d48dbfc20a417ad",
+      "folder": false
+    },
+    {
+      "id": "1SnCtfqUzsmdUKcmgbDGRvuNyki9MDrFp",
+      "parent_id": "1wDcJBGrdMairfgTWIxFSMFICUqJROPlk",
+      "name": "LIỆU IT ĐÃ HẾT THỜI.pdf",
+      "mime": "application/pdf",
+      "size": 1127338,
+      "modified": "2026-08-15T05:23:07.000Z",
+      "checksum": "1b668b6de61b180a0d570b49d68cc4a0",
+      "folder": false
+    }
+  ]
+}

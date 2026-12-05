@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "15QrB7KQ2euMtUYn5aDpht86LDb1qndWE",
+  "page": 1,
+  "items": [
+    {
+      "id": "1zjYYpEYrWQQP_CNcJHO3tOf1ggqZ5C7Z",
+      "parent_id": "15QrB7KQ2euMtUYn5aDpht86LDb1qndWE",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3266,
+      "modified": "2026-08-15T04:43:01.000Z",
+      "checksum": "a574926a8417dff995080d3c27bbddb8",
+      "folder": false
+    },
+    {
+      "id": "1DTwLETZA36qakEXXV06eKwr8IMxxJa9P",
+      "parent_id": "15QrB7KQ2euMtUYn5aDpht86LDb1qndWE",
+      "name": "NGƯỢC ĐƯỜNG TRƯỜNG THI.epub",
+      "mime": "application/epub+zip",
+      "size": 375159,
+      "modified": "2026-08-15T04:43:07.000Z",
+      "checksum": "95b994fbcfa1150034b1a4ff7108a132",
+      "folder": false
+    },
+    {
+      "id": "1CFp2BVJv7i0wDrkOTWVAqELn7yxQaoAp",
+      "parent_id": "15QrB7KQ2euMtUYn5aDpht86LDb1qndWE",
+      "name": "NGƯỢC ĐƯỜNG TRƯỜNG THI.pdf",
+      "mime": "application/pdf",
+      "size": 390064,
+      "modified": "2026-08-15T04:43:04.000Z",
+      "checksum": "c7af581703c5b694e10936e5094d8393",
+      "folder": false
+    }
+  ]
+}

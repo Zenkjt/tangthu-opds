@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1hd4kOV_-wTeqBtgEu4I8fsbj9frYa8Mr",
+  "page": 1,
+  "items": [
+    {
+      "id": "1xZrRCqTivuf750EuAs06JVw5BBaf3Z7k",
+      "parent_id": "1hd4kOV_-wTeqBtgEu4I8fsbj9frYa8Mr",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3023,
+      "modified": "2026-08-15T04:40:42.000Z",
+      "checksum": "957bc9a00b4cbb80f11f486c434da095",
+      "folder": false
+    },
+    {
+      "id": "1h3uOEe4oLQ8pboC1d4uMyRS9it-3zuuk",
+      "parent_id": "1hd4kOV_-wTeqBtgEu4I8fsbj9frYa8Mr",
+      "name": "THỊNH ĐƯỜNG QUẬT KHỞI.epub",
+      "mime": "application/epub+zip",
+      "size": 2803876,
+      "modified": "2026-08-15T04:40:51.000Z",
+      "checksum": "aff66b6d7396d6f6b3adc9217791fcab",
+      "folder": false
+    },
+    {
+      "id": "17Ntx-hpu2VS0vw50rU5VbmVdO0VVW895",
+      "parent_id": "1hd4kOV_-wTeqBtgEu4I8fsbj9frYa8Mr",
+      "name": "THỊNH ĐƯỜNG QUẬT KHỞI.pdf",
+      "mime": "application/pdf",
+      "size": 2115894,
+      "modified": "2026-08-15T04:40:47.000Z",
+      "checksum": "ec91e4664dfc0583466f1ae2568bdb64",
+      "folder": false
+    }
+  ]
+}

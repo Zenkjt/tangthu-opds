@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1sL5f3xH1q7PIEbm15so9nII4NTh4oXs4",
+  "page": 1,
+  "items": [
+    {
+      "id": "1DbzA7H3PD2PYd75qLR9CHpy8Hr5dfJSj",
+      "parent_id": "1sL5f3xH1q7PIEbm15so9nII4NTh4oXs4",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 5117,
+      "modified": "2026-08-15T04:31:31.000Z",
+      "checksum": "004cb8137ba8162b084f3a2f72b0afe6",
+      "folder": false
+    },
+    {
+      "id": "1Qrr2ISm02pytWi72tHyzE1eSThd62Sr7",
+      "parent_id": "1sL5f3xH1q7PIEbm15so9nII4NTh4oXs4",
+      "name": "TAM THẬP LỤC KẾ (36 CHƯỚC).epub",
+      "mime": "application/epub+zip",
+      "size": 267945,
+      "modified": "2026-08-15T04:31:39.000Z",
+      "checksum": "c027406f37747f9d0f5935c0d25788a4",
+      "folder": false
+    },
+    {
+      "id": "1NgpxZzkRFj6IQwvwZs1wKV0kdNOqmFit",
+      "parent_id": "1sL5f3xH1q7PIEbm15so9nII4NTh4oXs4",
+      "name": "TAM THẬP LỤC KẾ (36 CHƯỚC).pdf",
+      "mime": "application/pdf",
+      "size": 550136,
+      "modified": "2026-08-15T04:31:36.000Z",
+      "checksum": "167552253ff867afadee59141e877ddb",
+      "folder": false
+    }
+  ]
+}

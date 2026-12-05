@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1kAtxEJ6z1ZJQ8_-H2xDfrfxx188DmPTF",
+  "page": 1,
+  "items": [
+    {
+      "id": "1X857ghl6bjBBTYQ19JoLVWsTt46BngCF",
+      "parent_id": "1kAtxEJ6z1ZJQ8_-H2xDfrfxx188DmPTF",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 435,
+      "modified": "2026-08-15T04:41:55.000Z",
+      "checksum": "ed3fe231f70f0c7e76bcd068681d13f1",
+      "folder": false
+    },
+    {
+      "id": "1WhnpTRaaLwKgY8q5Iu3zPinOSzB1jRJC",
+      "parent_id": "1kAtxEJ6z1ZJQ8_-H2xDfrfxx188DmPTF",
+      "name": "PHÁO ĐÀI CẤM.epub",
+      "mime": "application/epub+zip",
+      "size": 590319,
+      "modified": "2026-08-15T04:42:01.000Z",
+      "checksum": "94add3fbba51f3aedca0656cf2c5a8b4",
+      "folder": false
+    },
+    {
+      "id": "1nrM0JBNtiIxnJhvdoiN_wGSNezP6Anxf",
+      "parent_id": "1kAtxEJ6z1ZJQ8_-H2xDfrfxx188DmPTF",
+      "name": "PHÁO ĐÀI CẤM.pdf",
+      "mime": "application/pdf",
+      "size": 1137107,
+      "modified": "2026-08-15T04:41:59.000Z",
+      "checksum": "945858a68773242390b7cddfa3d6a483",
+      "folder": false
+    }
+  ]
+}

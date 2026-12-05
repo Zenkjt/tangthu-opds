@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1a8YbkC73Su7MBRPirNB-bFUd8zCaKQ8M",
+  "page": 1,
+  "items": [
+    {
+      "id": "1c--TCGymE81N0IXwA9Wzrp5_3yfcdDSg",
+      "parent_id": "1a8YbkC73Su7MBRPirNB-bFUd8zCaKQ8M",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 504,
+      "modified": "2026-08-15T05:20:02.000Z",
+      "checksum": "d9494f60d3a123133211943a25072edd",
+      "folder": false
+    },
+    {
+      "id": "11adivZkS7DQtsMWiZYcV4Jiil2H_dPOh",
+      "parent_id": "1a8YbkC73Su7MBRPirNB-bFUd8zCaKQ8M",
+      "name": "DOANH NGHIỆP TINH GỌN 2.epub",
+      "mime": "application/epub+zip",
+      "size": 538259,
+      "modified": "2026-08-15T05:20:10.000Z",
+      "checksum": "045df306977c3bd933b46b751eceba9f",
+      "folder": false
+    },
+    {
+      "id": "1tO2N-5f877As-YqVutHWP0YoMDrOJXq6",
+      "parent_id": "1a8YbkC73Su7MBRPirNB-bFUd8zCaKQ8M",
+      "name": "DOANH NGHIỆP TINH GỌN 2.pdf",
+      "mime": "application/pdf",
+      "size": 1276946,
+      "modified": "2026-08-15T05:20:07.000Z",
+      "checksum": "720883431deb412a444ea2e309df5a51",
+      "folder": false
+    }
+  ]
+}

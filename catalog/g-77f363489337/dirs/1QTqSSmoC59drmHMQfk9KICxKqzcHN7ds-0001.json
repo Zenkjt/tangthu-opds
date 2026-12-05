@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1QTqSSmoC59drmHMQfk9KICxKqzcHN7ds",
+  "page": 1,
+  "items": [
+    {
+      "id": "1w_26a0Fh97qWTfde_OjSBnG_wG01qlUD",
+      "parent_id": "1QTqSSmoC59drmHMQfk9KICxKqzcHN7ds",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 5069,
+      "modified": "2026-08-15T05:38:30.000Z",
+      "checksum": "813f114826cc90851030989d49c5277e",
+      "folder": false
+    },
+    {
+      "id": "1hoSkls_3c4VBr8o4NCj_gpYJCs7R3gZg",
+      "parent_id": "1QTqSSmoC59drmHMQfk9KICxKqzcHN7ds",
+      "name": "QUẢNG CÁO VÀ TÂM TRÍ NGƯỜI TIÊU DÙNG.epub",
+      "mime": "application/epub+zip",
+      "size": 1745127,
+      "modified": "2026-08-15T05:38:39.000Z",
+      "checksum": "be1cf765da741cc01148c72bcc8b9868",
+      "folder": false
+    },
+    {
+      "id": "14XzhiV2TVtdAB9_zW79ks6Ab2HrR-b6x",
+      "parent_id": "1QTqSSmoC59drmHMQfk9KICxKqzcHN7ds",
+      "name": "QUẢNG CÁO VÀ TÂM TRÍ NGƯỜI TIÊU DÙNG.pdf",
+      "mime": "application/pdf",
+      "size": 2913778,
+      "modified": "2026-08-15T05:38:36.000Z",
+      "checksum": "036f6a83fd986e2289f3999ec0b03f7d",
+      "folder": false
+    }
+  ]
+}

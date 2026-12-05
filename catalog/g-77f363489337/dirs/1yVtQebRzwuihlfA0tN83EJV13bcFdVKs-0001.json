@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1yVtQebRzwuihlfA0tN83EJV13bcFdVKs",
+  "page": 1,
+  "items": [
+    {
+      "id": "1crr_l8uxGZax3DKeWyPZOuJgBvlZst5c",
+      "parent_id": "1yVtQebRzwuihlfA0tN83EJV13bcFdVKs",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2352,
+      "modified": "2026-08-15T04:35:27.000Z",
+      "checksum": "7b58416a4d3c76a7aad910f49773db5a",
+      "folder": false
+    },
+    {
+      "id": "16wD6bpKhg3QSXpUdveehrrJyBHpV_HGw",
+      "parent_id": "1yVtQebRzwuihlfA0tN83EJV13bcFdVKs",
+      "name": "NGÀY HOA LƯ NGƯỢC GIÓ.epub",
+      "mime": "application/epub+zip",
+      "size": 1017287,
+      "modified": "2026-08-15T04:35:35.000Z",
+      "checksum": "e36993e8caf30c5222076a26a1700fe6",
+      "folder": false
+    },
+    {
+      "id": "1WaqkYbN4D_DUaKTXMNgAVNN6EY_sR57Z",
+      "parent_id": "1yVtQebRzwuihlfA0tN83EJV13bcFdVKs",
+      "name": "NGÀY HOA LƯ NGƯỢC GIÓ.pdf",
+      "mime": "application/pdf",
+      "size": 971004,
+      "modified": "2026-08-15T04:35:32.000Z",
+      "checksum": "24985cb1ded2e7c9939914b469742fcd",
+      "folder": false
+    }
+  ]
+}

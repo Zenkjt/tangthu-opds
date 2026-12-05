@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1X2uPbGUioS8wFCAMMSsO-oiDzcRH4l0v",
+  "page": 1,
+  "items": [
+    {
+      "id": "1FU-WQpFmQDXxt7jCvw5Y2oacEn67dze4",
+      "parent_id": "1X2uPbGUioS8wFCAMMSsO-oiDzcRH4l0v",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1698,
+      "modified": "2026-08-15T04:37:16.000Z",
+      "checksum": "14d866bc5674c8ea9803196f2bae39d1",
+      "folder": false
+    },
+    {
+      "id": "1SjArUSQO3UiVqP5CLFY5422e1NjYH-J5",
+      "parent_id": "1X2uPbGUioS8wFCAMMSsO-oiDzcRH4l0v",
+      "name": "ĐẠI THẮNG MÙA XUÂN.epub",
+      "mime": "application/epub+zip",
+      "size": 267691,
+      "modified": "2026-08-15T04:37:24.000Z",
+      "checksum": "6ec57e73659f387a2d9cfddf8b8573a2",
+      "folder": false
+    },
+    {
+      "id": "1u81AgMYesf-qrcIrtagdi9XvOC43duVo",
+      "parent_id": "1X2uPbGUioS8wFCAMMSsO-oiDzcRH4l0v",
+      "name": "ĐẠI THẮNG MÙA XUÂN.pdf",
+      "mime": "application/pdf",
+      "size": 916664,
+      "modified": "2026-08-15T04:37:22.000Z",
+      "checksum": "0117338521c222f40db4758d86e59c42",
+      "folder": false
+    }
+  ]
+}

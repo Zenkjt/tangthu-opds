@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "15_vPDgj5gOUjhTAZYtUuB5yh3_hZ-BEb",
+  "page": 1,
+  "items": [
+    {
+      "id": "15rY3moXFJZpn5Z8V_wIx1DNPORj6yF5D",
+      "parent_id": "15_vPDgj5gOUjhTAZYtUuB5yh3_hZ-BEb",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 449,
+      "modified": "2026-08-15T04:54:36.000Z",
+      "checksum": "0e199657dfa5f4ec60ff8dc8c2771092",
+      "folder": false
+    },
+    {
+      "id": "1Ifefaauhcvvg99dimfchS3yLd-v4m6W3",
+      "parent_id": "15_vPDgj5gOUjhTAZYtUuB5yh3_hZ-BEb",
+      "name": "MƯỜI KHUÔN MẶT VĂN NGHỆ.epub",
+      "mime": "application/epub+zip",
+      "size": 807020,
+      "modified": "2026-08-15T04:54:53.000Z",
+      "checksum": "7764a2638f3ff7f336b5c7fb56513099",
+      "folder": false
+    },
+    {
+      "id": "1_-HxtlobLHx9JgKyUBuyxlQi96gsSfF6",
+      "parent_id": "15_vPDgj5gOUjhTAZYtUuB5yh3_hZ-BEb",
+      "name": "MƯỜI KHUÔN MẶT VĂN NGHỆ.pdf",
+      "mime": "application/pdf",
+      "size": 1298969,
+      "modified": "2026-08-15T04:54:44.000Z",
+      "checksum": "4006a1db36d4431bd26a2d8d9515aa88",
+      "folder": false
+    }
+  ]
+}

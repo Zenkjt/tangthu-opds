@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1WX3CVPjYkmJSFuNJZaBfsRdsiF_sTynE",
+  "page": 1,
+  "items": [
+    {
+      "id": "1IZDGay1taul2weBQ8vNGg0r8jTzjUXME",
+      "parent_id": "1WX3CVPjYkmJSFuNJZaBfsRdsiF_sTynE",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 739,
+      "modified": "2026-08-15T04:43:26.000Z",
+      "checksum": "a7c6073e9c1d238047a1c388b302fe6e",
+      "folder": false
+    },
+    {
+      "id": "1UDq1FIvFUIIBSklH9HG7RX_MLMpfaCak",
+      "parent_id": "1WX3CVPjYkmJSFuNJZaBfsRdsiF_sTynE",
+      "name": "LỊCH SỬ VĂN MINH TRUNG HOA.epub",
+      "mime": "application/epub+zip",
+      "size": 576502,
+      "modified": "2026-08-15T04:43:37.000Z",
+      "checksum": "d2edb6a00fbddc0dc63a94d2d7c1cc6b",
+      "folder": false
+    },
+    {
+      "id": "1OSLhHI4rNmLRcp3fFrnKdUaQ7pS2exMl",
+      "parent_id": "1WX3CVPjYkmJSFuNJZaBfsRdsiF_sTynE",
+      "name": "LỊCH SỬ VĂN MINH TRUNG HOA.pdf",
+      "mime": "application/pdf",
+      "size": 1617065,
+      "modified": "2026-08-15T04:43:33.000Z",
+      "checksum": "1582f51d2847b350aebe6eafd3f78f08",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "10OkkEVv_guBIBbkPn0idnJJOviAo_3_8",
+  "page": 1,
+  "items": [
+    {
+      "id": "1MfNLnhiUw1wrzN4HEjF36sH3BsfzZW_u",
+      "parent_id": "10OkkEVv_guBIBbkPn0idnJJOviAo_3_8",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2750,
+      "modified": "2026-08-15T14:55:15.000Z",
+      "checksum": "8aff705d291fcf34c9cce8146188de38",
+      "folder": false
+    },
+    {
+      "id": "1pUd17OCqHMGcvslZMJKJYIiNdw5hjPTH",
+      "parent_id": "10OkkEVv_guBIBbkPn0idnJJOviAo_3_8",
+      "name": "SI TÂM HỒN.epub",
+      "mime": "application/epub+zip",
+      "size": 309107,
+      "modified": "2026-08-15T14:55:21.000Z",
+      "checksum": "1b1183fc072eb03085d65810996b18d2",
+      "folder": false
+    },
+    {
+      "id": "1rf-fZQ4PzeaVDhPcZAht38cm6HdL80DJ",
+      "parent_id": "10OkkEVv_guBIBbkPn0idnJJOviAo_3_8",
+      "name": "SI TÂM HỒN.pdf",
+      "mime": "application/pdf",
+      "size": 555219,
+      "modified": "2026-08-15T14:55:18.000Z",
+      "checksum": "741ac3d9d87a72e707e82bfadec2c12c",
+      "folder": false
+    }
+  ]
+}

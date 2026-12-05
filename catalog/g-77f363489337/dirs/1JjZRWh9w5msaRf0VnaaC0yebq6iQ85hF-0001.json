@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1JjZRWh9w5msaRf0VnaaC0yebq6iQ85hF",
+  "page": 1,
+  "items": [
+    {
+      "id": "1-e8Fbcv8Myil_bMG-XBo_nTzCtXc6ex-",
+      "parent_id": "1JjZRWh9w5msaRf0VnaaC0yebq6iQ85hF",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3221,
+      "modified": "2026-08-15T14:55:52.000Z",
+      "checksum": "b31e301d3d7a3a1961f8c8a3ed70bcb1",
+      "folder": false
+    },
+    {
+      "id": "1GH5Q6SfOp-ZmVnz1XEK5Hyd2elhhYM9p",
+      "parent_id": "1JjZRWh9w5msaRf0VnaaC0yebq6iQ85hF",
+      "name": "MỰC GIẤY VÀ SAO TRỜI.epub",
+      "mime": "application/epub+zip",
+      "size": 550505,
+      "modified": "2026-08-15T14:55:58.000Z",
+      "checksum": "29df8ae21a9e7815fde891472ae03106",
+      "folder": false
+    },
+    {
+      "id": "1kTm5kqk7TOrsP2C-DwXLcEnE9c3-VQVR",
+      "parent_id": "1JjZRWh9w5msaRf0VnaaC0yebq6iQ85hF",
+      "name": "MỰC GIẤY VÀ SAO TRỜI.pdf",
+      "mime": "application/pdf",
+      "size": 744153,
+      "modified": "2026-08-15T14:55:55.000Z",
+      "checksum": "f2e81ae331e2ea82aa1fb57f29d702a5",
+      "folder": false
+    }
+  ]
+}

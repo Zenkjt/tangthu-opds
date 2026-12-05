@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1zCJbgNEk7qZAGBSLUd1AIQAav6JcXwzk",
+  "page": 1,
+  "items": [
+    {
+      "id": "1g704THvR6VcldZD8zK4jaVhX1RrxUci_",
+      "parent_id": "1zCJbgNEk7qZAGBSLUd1AIQAav6JcXwzk",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2997,
+      "modified": "2026-08-15T05:21:18.000Z",
+      "checksum": "8b8fd4419ebf4706c26757d73fca2f9d",
+      "folder": false
+    },
+    {
+      "id": "1VW4cAXZuaebb9B2HNV-KtKUXIbYwxii7",
+      "parent_id": "1zCJbgNEk7qZAGBSLUd1AIQAav6JcXwzk",
+      "name": "THÁM TỬ KINH TẾ.epub",
+      "mime": "application/epub+zip",
+      "size": 499340,
+      "modified": "2026-08-15T05:21:24.000Z",
+      "checksum": "0a18a5929387e2a1945cf21afc6ce399",
+      "folder": false
+    },
+    {
+      "id": "1Ja6hhYUXMW9OKsuS0r3yJJdYwOStzTA0",
+      "parent_id": "1zCJbgNEk7qZAGBSLUd1AIQAav6JcXwzk",
+      "name": "THÁM TỬ KINH TẾ.pdf",
+      "mime": "application/pdf",
+      "size": 1209558,
+      "modified": "2026-08-15T05:21:22.000Z",
+      "checksum": "caea9349a8675f29e344034a9c9d8d44",
+      "folder": false
+    }
+  ]
+}

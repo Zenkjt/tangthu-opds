@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1yKE-U5Rr4spBdIemDVYNhAQV-aU9pRiv",
+  "page": 1,
+  "items": [
+    {
+      "id": "1zhV9yoLPqbgFWdQZVMo3IJaFQAUsUPra",
+      "parent_id": "1yKE-U5Rr4spBdIemDVYNhAQV-aU9pRiv",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1221,
+      "modified": "2026-08-15T04:46:00.000Z",
+      "checksum": "fa384c2bdf6e265ae2b898358aa44307",
+      "folder": false
+    },
+    {
+      "id": "1QV6e-a1L1hcbH6pyomtlTAHR9VCHZ_EC",
+      "parent_id": "1yKE-U5Rr4spBdIemDVYNhAQV-aU9pRiv",
+      "name": "KHO TÀNG VỀ CÁC ÔNG TRẠNG VIỆT NAM.epub",
+      "mime": "application/epub+zip",
+      "size": 668999,
+      "modified": "2026-08-15T04:46:13.000Z",
+      "checksum": "53c2f054d5015fb6bb55118dfbd46cfd",
+      "folder": false
+    },
+    {
+      "id": "1w7kJcI_l9Szbj8agLeLTdpQQphzXHZxv",
+      "parent_id": "1yKE-U5Rr4spBdIemDVYNhAQV-aU9pRiv",
+      "name": "KHO TÀNG VỀ CÁC ÔNG TRẠNG VIỆT NAM.pdf",
+      "mime": "application/pdf",
+      "size": 1315585,
+      "modified": "2026-08-15T04:46:09.000Z",
+      "checksum": "02e08a4137cf018ec85383da93c54286",
+      "folder": false
+    }
+  ]
+}

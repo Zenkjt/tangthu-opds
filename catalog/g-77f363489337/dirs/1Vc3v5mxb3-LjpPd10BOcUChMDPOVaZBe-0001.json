@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1Vc3v5mxb3-LjpPd10BOcUChMDPOVaZBe",
+  "page": 1,
+  "items": [
+    {
+      "id": "1RtGpvMQPU6pOf6JvBqxD4_4Aiwc1Vb_1",
+      "parent_id": "1Vc3v5mxb3-LjpPd10BOcUChMDPOVaZBe",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3159,
+      "modified": "2026-08-15T04:40:27.000Z",
+      "checksum": "20ed5ad79f224406daba3f4af993852f",
+      "folder": false
+    },
+    {
+      "id": "1az3bHPnMUkBCsDVWNMxhwsz_dp1kQcUs",
+      "parent_id": "1Vc3v5mxb3-LjpPd10BOcUChMDPOVaZBe",
+      "name": "TIỂU ĐOÀN TRỪNG GIỚI.epub",
+      "mime": "application/epub+zip",
+      "size": 548261,
+      "modified": "2026-08-15T04:40:33.000Z",
+      "checksum": "7d3023a88626e10817784fa472919c58",
+      "folder": false
+    },
+    {
+      "id": "1D5OsNpgNxGt_QaLknwXh2KwFSitb71bx",
+      "parent_id": "1Vc3v5mxb3-LjpPd10BOcUChMDPOVaZBe",
+      "name": "TIỂU ĐOÀN TRỪNG GIỚI.pdf",
+      "mime": "application/pdf",
+      "size": 1081237,
+      "modified": "2026-08-15T04:40:31.000Z",
+      "checksum": "d194d5a8c108016380c5c528df3f6262",
+      "folder": false
+    }
+  ]
+}

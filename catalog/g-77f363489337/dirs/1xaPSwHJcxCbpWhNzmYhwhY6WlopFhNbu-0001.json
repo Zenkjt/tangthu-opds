@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1xaPSwHJcxCbpWhNzmYhwhY6WlopFhNbu",
+  "page": 1,
+  "items": [
+    {
+      "id": "13qSlZJEU5AqXT6cXf96V0L63hIQirTld",
+      "parent_id": "1xaPSwHJcxCbpWhNzmYhwhY6WlopFhNbu",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 5621,
+      "modified": "2026-08-15T11:40:30.000Z",
+      "checksum": "295745e5312e0c6723282f9f553d3e25",
+      "folder": false
+    },
+    {
+      "id": "19ROC3888FgI_t_NZnOiuiKRwjOuARwOn",
+      "parent_id": "1xaPSwHJcxCbpWhNzmYhwhY6WlopFhNbu",
+      "name": "SỨC MẠNH CỦA NGÔN TỪ.epub",
+      "mime": "application/epub+zip",
+      "size": 567388,
+      "modified": "2026-08-15T11:40:36.000Z",
+      "checksum": "fcc95954e566ec0804deef8d6a33dcfb",
+      "folder": false
+    },
+    {
+      "id": "11p0t_Jqje3j-FEa41xkpCdEb8xIIAOl-",
+      "parent_id": "1xaPSwHJcxCbpWhNzmYhwhY6WlopFhNbu",
+      "name": "SỨC MẠNH CỦA NGÔN TỪ.pdf",
+      "mime": "application/pdf",
+      "size": 1420373,
+      "modified": "2026-08-15T11:40:33.000Z",
+      "checksum": "e16883d08cc77e4bfd69f603622833dc",
+      "folder": false
+    }
+  ]
+}

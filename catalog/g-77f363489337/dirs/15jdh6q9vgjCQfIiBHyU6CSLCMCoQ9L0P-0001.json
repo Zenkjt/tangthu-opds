@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "15jdh6q9vgjCQfIiBHyU6CSLCMCoQ9L0P",
+  "page": 1,
+  "items": [
+    {
+      "id": "1XC6XKMXQFf0KZ-8FDWwB3DeULaYHX8_q",
+      "parent_id": "15jdh6q9vgjCQfIiBHyU6CSLCMCoQ9L0P",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3844,
+      "modified": "2026-08-15T04:39:20.000Z",
+      "checksum": "f1e5b2bd26326cff19def3ef48ef63b8",
+      "folder": false
+    },
+    {
+      "id": "1Qm2PQPfxfXPvWu7S_nHOzLtdIxcxdK_F",
+      "parent_id": "15jdh6q9vgjCQfIiBHyU6CSLCMCoQ9L0P",
+      "name": "TÔN TỬ TRUYỆN.epub",
+      "mime": "application/epub+zip",
+      "size": 911444,
+      "modified": "2026-08-15T04:39:33.000Z",
+      "checksum": "7f3b08751b204db097efa91d1bf2e924",
+      "folder": false
+    },
+    {
+      "id": "1pD6oKzM7_Pp_579dUp05jYla28pNyjKd",
+      "parent_id": "15jdh6q9vgjCQfIiBHyU6CSLCMCoQ9L0P",
+      "name": "TÔN TỬ TRUYỆN.pdf",
+      "mime": "application/pdf",
+      "size": 2960109,
+      "modified": "2026-08-15T04:39:30.000Z",
+      "checksum": "dc0ed9f3969077b203c938e4d035f7c3",
+      "folder": false
+    }
+  ]
+}

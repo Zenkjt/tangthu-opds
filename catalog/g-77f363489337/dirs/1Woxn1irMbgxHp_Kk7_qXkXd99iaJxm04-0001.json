@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1Woxn1irMbgxHp_Kk7_qXkXd99iaJxm04",
+  "page": 1,
+  "items": [
+    {
+      "id": "1xL8vCm1naBRXt_XzHQsqUmfR7CzsElEU",
+      "parent_id": "1Woxn1irMbgxHp_Kk7_qXkXd99iaJxm04",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 14386,
+      "modified": "2026-08-15T04:34:51.000Z",
+      "checksum": "a10d611345ea13ba8fc19bf044e036c2",
+      "folder": false
+    },
+    {
+      "id": "1HoYgcVUDeC6UYOBj8ZvGI_e0XjfDtLoc",
+      "parent_id": "1Woxn1irMbgxHp_Kk7_qXkXd99iaJxm04",
+      "name": "DÒNG SÔNG MANG LỬA.epub",
+      "mime": "application/epub+zip",
+      "size": 660906,
+      "modified": "2026-08-15T04:35:02.000Z",
+      "checksum": "2e605d5476699365bcd29c720e6495e4",
+      "folder": false
+    },
+    {
+      "id": "1PeZ5UdwD7Xw66MkZHNpaUDEjTM1Pqisy",
+      "parent_id": "1Woxn1irMbgxHp_Kk7_qXkXd99iaJxm04",
+      "name": "DÒNG SÔNG MANG LỬA.pdf",
+      "mime": "application/pdf",
+      "size": 2827003,
+      "modified": "2026-08-15T04:34:59.000Z",
+      "checksum": "b6f924c43eebd931cdc921c8cc0a303f",
+      "folder": false
+    }
+  ]
+}

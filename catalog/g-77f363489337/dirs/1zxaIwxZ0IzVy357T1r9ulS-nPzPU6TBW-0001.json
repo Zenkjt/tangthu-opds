@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1zxaIwxZ0IzVy357T1r9ulS-nPzPU6TBW",
+  "page": 1,
+  "items": [
+    {
+      "id": "1oTpZOP0_m0EOplUoMcy1kphEwc09_IAG",
+      "parent_id": "1zxaIwxZ0IzVy357T1r9ulS-nPzPU6TBW",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4852,
+      "modified": "2026-08-15T04:45:51.000Z",
+      "checksum": "77eed5e6f0bbc4e60228cf054f32192a",
+      "folder": false
+    },
+    {
+      "id": "16jWVLmoVArOMU8IHA_nC8qUtvlKYsPdy",
+      "parent_id": "1zxaIwxZ0IzVy357T1r9ulS-nPzPU6TBW",
+      "name": "ĐƯỜNG TỚI ĐIỆN BIÊN PHỦ.epub",
+      "mime": "application/epub+zip",
+      "size": 382068,
+      "modified": "2026-08-15T04:45:59.000Z",
+      "checksum": "a5c3c5d33b9c2e26c9d32a217c06b6ca",
+      "folder": false
+    },
+    {
+      "id": "197oNdrbiKT9VMo3rCNHermrxGRdQdMbS",
+      "parent_id": "1zxaIwxZ0IzVy357T1r9ulS-nPzPU6TBW",
+      "name": "ĐƯỜNG TỚI ĐIỆN BIÊN PHỦ.pdf",
+      "mime": "application/pdf",
+      "size": 580595,
+      "modified": "2026-08-15T04:45:56.000Z",
+      "checksum": "1014fa9780b3bc8efed202a6b9b70e3b",
+      "folder": false
+    }
+  ]
+}

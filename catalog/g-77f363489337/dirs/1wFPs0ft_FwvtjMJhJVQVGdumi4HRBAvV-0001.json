@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1wFPs0ft_FwvtjMJhJVQVGdumi4HRBAvV",
+  "page": 1,
+  "items": [
+    {
+      "id": "1_6rOMveujRjkXDoz06T5Te5Ebn8myb_S",
+      "parent_id": "1wFPs0ft_FwvtjMJhJVQVGdumi4HRBAvV",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3066,
+      "modified": "2026-08-15T11:44:15.000Z",
+      "checksum": "75c335cb6e19f16176e76811182bf352",
+      "folder": false
+    },
+    {
+      "id": "1kVgEfcQX3rBE2mYaQDkONeG4ilSypW3C",
+      "parent_id": "1wFPs0ft_FwvtjMJhJVQVGdumi4HRBAvV",
+      "name": "PING - VƯỢT KHỎI AO TÙ.epub",
+      "mime": "application/epub+zip",
+      "size": 301723,
+      "modified": "2026-08-15T11:44:20.000Z",
+      "checksum": "1c043c5c33d61c2103bbb683b1753bd3",
+      "folder": false
+    },
+    {
+      "id": "1agYqLZBoPoIA1bX9Ex8uHNQ18JwWoL7H",
+      "parent_id": "1wFPs0ft_FwvtjMJhJVQVGdumi4HRBAvV",
+      "name": "PING - VƯỢT KHỎI AO TÙ.pdf",
+      "mime": "application/pdf",
+      "size": 228632,
+      "modified": "2026-08-15T11:44:18.000Z",
+      "checksum": "b08d5ff8beea2db407f5f948edd6ef0b",
+      "folder": false
+    }
+  ]
+}

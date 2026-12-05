@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1DSVgOHpAG5V06sXHa-y_K7kQn1jEf1Et",
+  "page": 1,
+  "items": [
+    {
+      "id": "1dyOFH_WqjOkWbP1NDLmK4OuDKyXFzEc3",
+      "parent_id": "1DSVgOHpAG5V06sXHa-y_K7kQn1jEf1Et",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 8379,
+      "modified": "2026-08-15T05:15:50.000Z",
+      "checksum": "380087fd207e1974ff755d7bfc58aed0",
+      "folder": false
+    },
+    {
+      "id": "1uBeKsCby6scupslwZjftJ1hxd8Uyh6Ct",
+      "parent_id": "1DSVgOHpAG5V06sXHa-y_K7kQn1jEf1Et",
+      "name": "PHÁT TRIỂN KỸ NĂNG LÃNH ĐẠO.epub",
+      "mime": "application/epub+zip",
+      "size": 340027,
+      "modified": "2026-08-15T05:16:01.000Z",
+      "checksum": "e2263865ada7b082509979182ad95eaa",
+      "folder": false
+    },
+    {
+      "id": "1pM44b7fLW59yMBzT5J8v6aZQAS1JdAN1",
+      "parent_id": "1DSVgOHpAG5V06sXHa-y_K7kQn1jEf1Et",
+      "name": "PHÁT TRIỂN KỸ NĂNG LÃNH ĐẠO.pdf",
+      "mime": "application/pdf",
+      "size": 839574,
+      "modified": "2026-08-15T05:15:55.000Z",
+      "checksum": "2a22c7d4b8ece50a8ac0cc7bac9852b6",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1IDilwhmkXLRpDMnrK1e7Z4y8owaT8q4M",
+  "page": 1,
+  "items": [
+    {
+      "id": "1LvbGyTduSqV9ormrreP1xCpHNVe0gvNG",
+      "parent_id": "1IDilwhmkXLRpDMnrK1e7Z4y8owaT8q4M",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2394,
+      "modified": "2026-08-15T04:45:09.000Z",
+      "checksum": "66f37c59cd33d5062f235c8521d3567a",
+      "folder": false
+    },
+    {
+      "id": "1_bnuk5dHOTiaWaxTvOYAIVeWVPrh9ktw",
+      "parent_id": "1IDilwhmkXLRpDMnrK1e7Z4y8owaT8q4M",
+      "name": "HOMO DEUS - LƯỢC SỬ TƯƠNG LAI.epub",
+      "mime": "application/epub+zip",
+      "size": 2720920,
+      "modified": "2026-08-15T04:45:23.000Z",
+      "checksum": "12bc66b6061ec35112198550292579d5",
+      "folder": false
+    },
+    {
+      "id": "1sPyOJxt5fWt9WL0Sr7kDJa-OaNgkx_Dp",
+      "parent_id": "1IDilwhmkXLRpDMnrK1e7Z4y8owaT8q4M",
+      "name": "HOMO DEUS - LƯỢC SỬ TƯƠNG LAI.pdf",
+      "mime": "application/pdf",
+      "size": 4946764,
+      "modified": "2026-08-15T04:45:20.000Z",
+      "checksum": "318b130a9861828ce4605e15583ab902",
+      "folder": false
+    }
+  ]
+}

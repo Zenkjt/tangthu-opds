@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1vKdkvp2CUaNddvgqFhY-7GHgE0oTcHC7",
+  "page": 1,
+  "items": [
+    {
+      "id": "1KDGZAY83u1Rptmva4B8R0zcjYYvcM8ln",
+      "parent_id": "1vKdkvp2CUaNddvgqFhY-7GHgE0oTcHC7",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 16365,
+      "modified": "2026-08-15T05:12:35.000Z",
+      "checksum": "6d7d119e9f01309f57c6354103104961",
+      "folder": false
+    },
+    {
+      "id": "1ggmahIlVGs0mtkOjC_SOInKzQ6pcNwGL",
+      "parent_id": "1vKdkvp2CUaNddvgqFhY-7GHgE0oTcHC7",
+      "name": "ĐI TÌM NIỀM TIN THỜI INTERNET.epub",
+      "mime": "application/epub+zip",
+      "size": 453651,
+      "modified": "2026-08-15T05:12:42.000Z",
+      "checksum": "113ad2ecc08e7093e09cf085356db085",
+      "folder": false
+    },
+    {
+      "id": "1euF1MQExt4KeJRLpc-SkSh7EiCfHiKkn",
+      "parent_id": "1vKdkvp2CUaNddvgqFhY-7GHgE0oTcHC7",
+      "name": "ĐI TÌM NIỀM TIN THỜI INTERNET.pdf",
+      "mime": "application/pdf",
+      "size": 1426624,
+      "modified": "2026-08-15T05:12:40.000Z",
+      "checksum": "6abd1dc2c4128b851cc7469a1b76efdf",
+      "folder": false
+    }
+  ]
+}

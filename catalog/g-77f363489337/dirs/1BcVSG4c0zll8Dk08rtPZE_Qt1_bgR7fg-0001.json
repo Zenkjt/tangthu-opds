@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1BcVSG4c0zll8Dk08rtPZE_Qt1_bgR7fg",
+  "page": 1,
+  "items": [
+    {
+      "id": "1Y-dJYGQp4beMysWZuhWHfIAsmoUNmeLm",
+      "parent_id": "1BcVSG4c0zll8Dk08rtPZE_Qt1_bgR7fg",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 573,
+      "modified": "2026-08-15T04:43:50.000Z",
+      "checksum": "fdf842a0dfd519f40fc5d4f3c3210045",
+      "folder": false
+    },
+    {
+      "id": "1TY03voL8lutBT9vQi71_IP90YiQZrw6w",
+      "parent_id": "1BcVSG4c0zll8Dk08rtPZE_Qt1_bgR7fg",
+      "name": "HAI TRĂM NĂM CŨ.epub",
+      "mime": "application/epub+zip",
+      "size": 767676,
+      "modified": "2026-08-15T04:43:59.000Z",
+      "checksum": "fc2fa05e093c66b8876d5d41d30ac212",
+      "folder": false
+    },
+    {
+      "id": "1d-tsMk0kehiFALPPGZq6hPkCnx1aY5II",
+      "parent_id": "1BcVSG4c0zll8Dk08rtPZE_Qt1_bgR7fg",
+      "name": "HAI TRĂM NĂM CŨ.pdf",
+      "mime": "application/pdf",
+      "size": 1277725,
+      "modified": "2026-08-15T04:43:57.000Z",
+      "checksum": "df9d9dc0da7bb8bf3854d2e424b2311f",
+      "folder": false
+    }
+  ]
+}

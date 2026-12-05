@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1twlJxaJd4weM1UEJbkmIWVrS5mYKJLL9",
+  "page": 1,
+  "items": [
+    {
+      "id": "1OYY8KiZpTFdG1pKOM99qFrOBJfOOtMa6",
+      "parent_id": "1twlJxaJd4weM1UEJbkmIWVrS5mYKJLL9",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1928,
+      "modified": "2026-08-15T04:29:09.000Z",
+      "checksum": "903b3c45fac52ea68d0939687e11feb2",
+      "folder": false
+    },
+    {
+      "id": "1Rysn85MzJkR9js6R1-lftGq5jD06Ss15",
+      "parent_id": "1twlJxaJd4weM1UEJbkmIWVrS5mYKJLL9",
+      "name": "LỊCH SỬ KHẨN HOANG MIỀN NAM.epub",
+      "mime": "application/epub+zip",
+      "size": 304651,
+      "modified": "2026-08-15T04:29:16.000Z",
+      "checksum": "5cb47eb497af5971d762b3f0ad854a25",
+      "folder": false
+    },
+    {
+      "id": "1sYiiRujDBWmmzrj_OH5FxfvHsoG3EFua",
+      "parent_id": "1twlJxaJd4weM1UEJbkmIWVrS5mYKJLL9",
+      "name": "LỊCH SỬ KHẨN HOANG MIỀN NAM.pdf",
+      "mime": "application/pdf",
+      "size": 921998,
+      "modified": "2026-08-15T04:29:14.000Z",
+      "checksum": "34bc7e27d14c691a7965a9bcf7a7ca89",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1ezRUM4XIQm0aES6xcEfIRCSIAwOI9Zu3",
+  "page": 1,
+  "items": [
+    {
+      "id": "1JgGfdEMJ_--zNhcfymfTchQgUYOfpDx6",
+      "parent_id": "1ezRUM4XIQm0aES6xcEfIRCSIAwOI9Zu3",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2673,
+      "modified": "2026-08-15T12:04:07.000Z",
+      "checksum": "cedceccd2dc199a35d0a98906fbf2da9",
+      "folder": false
+    },
+    {
+      "id": "1Tp7HLyZ5ezMlokSyJjZwhJZZEekMBUxL",
+      "parent_id": "1ezRUM4XIQm0aES6xcEfIRCSIAwOI9Zu3",
+      "name": "EM PHẢI ĐẾN HARVARD HỌC KINH TẾ.epub",
+      "mime": "application/epub+zip",
+      "size": 639983,
+      "modified": "2026-08-15T12:04:19.000Z",
+      "checksum": "a056e8a6d9e0442c539627675fab5a17",
+      "folder": false
+    },
+    {
+      "id": "1ok1bbByBYBdNx9NLyv5dYSTHLG1-ayZY",
+      "parent_id": "1ezRUM4XIQm0aES6xcEfIRCSIAwOI9Zu3",
+      "name": "EM PHẢI ĐẾN HARVARD HỌC KINH TẾ.pdf",
+      "mime": "application/pdf",
+      "size": 1924414,
+      "modified": "2026-08-15T12:04:16.000Z",
+      "checksum": "3ce08e510eedfe4b09e5c118e789b8dc",
+      "folder": false
+    }
+  ]
+}

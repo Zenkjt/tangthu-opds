@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1qZvKJjRwoS2D4Zwv_5x94cKmZfTlhxdr",
+  "page": 1,
+  "items": [
+    {
+      "id": "1qcUc8OonNzgHbfAhtC1y3tbwG_kbtIo5",
+      "parent_id": "1qZvKJjRwoS2D4Zwv_5x94cKmZfTlhxdr",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4396,
+      "modified": "2026-08-15T05:23:12.000Z",
+      "checksum": "1b3b5dad993e6103b11d4b19bd07cdec",
+      "folder": false
+    },
+    {
+      "id": "1GxUASySoRU3ALYyr_NoSOXQncyeThhbF",
+      "parent_id": "1qZvKJjRwoS2D4Zwv_5x94cKmZfTlhxdr",
+      "name": "THẾ GIỚI PHẲNG.epub",
+      "mime": "application/epub+zip",
+      "size": 684076,
+      "modified": "2026-08-15T05:23:21.000Z",
+      "checksum": "3ff515bdc3f5d267bf7384c910055657",
+      "folder": false
+    },
+    {
+      "id": "1XeyXLxS1RtH4SnulfcMjFPe5pX9xJUgM",
+      "parent_id": "1qZvKJjRwoS2D4Zwv_5x94cKmZfTlhxdr",
+      "name": "THẾ GIỚI PHẲNG.pdf",
+      "mime": "application/pdf",
+      "size": 2706217,
+      "modified": "2026-08-15T05:23:18.000Z",
+      "checksum": "fd02e23bd627ddb53740f9fe2f37f9c3",
+      "folder": false
+    }
+  ]
+}

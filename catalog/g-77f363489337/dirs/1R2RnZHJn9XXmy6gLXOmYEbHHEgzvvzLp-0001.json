@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1R2RnZHJn9XXmy6gLXOmYEbHHEgzvvzLp",
+  "page": 1,
+  "items": [
+    {
+      "id": "1HkvAqmuQU2I-L8GuvyIyw8UOoI9RfiON",
+      "parent_id": "1R2RnZHJn9XXmy6gLXOmYEbHHEgzvvzLp",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4891,
+      "modified": "2026-08-15T11:40:22.000Z",
+      "checksum": "f550567a6a9217dc31d11e5fb59045f2",
+      "folder": false
+    },
+    {
+      "id": "10ssHhoD_TB4FruTZV2zg-WeTIO-fd1uH",
+      "parent_id": "1R2RnZHJn9XXmy6gLXOmYEbHHEgzvvzLp",
+      "name": "ĐỌC VỊ BẤT KỲ AI.epub",
+      "mime": "application/epub+zip",
+      "size": 443552,
+      "modified": "2026-08-15T11:40:28.000Z",
+      "checksum": "cd0bc40815ab0be736f8c483d7577ef1",
+      "folder": false
+    },
+    {
+      "id": "1L8TxGddvBf2vP8RTw8GwBbEqYnhdtLgp",
+      "parent_id": "1R2RnZHJn9XXmy6gLXOmYEbHHEgzvvzLp",
+      "name": "ĐỌC VỊ BẤT KỲ AI.pdf",
+      "mime": "application/pdf",
+      "size": 1121155,
+      "modified": "2026-08-15T11:40:26.000Z",
+      "checksum": "8e0c5f3a74bea036036f6787cf8d33ef",
+      "folder": false
+    }
+  ]
+}

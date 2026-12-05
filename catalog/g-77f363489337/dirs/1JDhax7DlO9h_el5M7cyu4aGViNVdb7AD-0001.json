@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1JDhax7DlO9h_el5M7cyu4aGViNVdb7AD",
+  "page": 1,
+  "items": [
+    {
+      "id": "1Vv9uNoCST2lhS9fq7IGCWzFfcoLlPSE8",
+      "parent_id": "1JDhax7DlO9h_el5M7cyu4aGViNVdb7AD",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3630,
+      "modified": "2026-08-15T04:17:44.000Z",
+      "checksum": "60908b7884ea5c8cb82fcc579648fda8",
+      "folder": false
+    },
+    {
+      "id": "1Sar-mKeML_OydAvwSP2Rx4H1qRirD8TJ",
+      "parent_id": "1JDhax7DlO9h_el5M7cyu4aGViNVdb7AD",
+      "name": "PHÚC LÀNH CỦA ĐẤT.epub",
+      "mime": "application/epub+zip",
+      "size": 856341,
+      "modified": "2026-08-15T04:17:54.000Z",
+      "checksum": "c920d356d744dc347e01a173fd21908a",
+      "folder": false
+    },
+    {
+      "id": "1vtkxziFJzUT1uSd01wGPF-Y9RR2OH85D",
+      "parent_id": "1JDhax7DlO9h_el5M7cyu4aGViNVdb7AD",
+      "name": "PHÚC LÀNH CỦA ĐẤT.pdf",
+      "mime": "application/pdf",
+      "size": 3153310,
+      "modified": "2026-08-15T04:17:51.000Z",
+      "checksum": "e66367d34b2bf0fb13b1aa32b0e01683",
+      "folder": false
+    }
+  ]
+}

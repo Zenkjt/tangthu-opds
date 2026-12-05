@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1_rL36KQVkvNKOFBj1ZkXWQOw5EesI3Pw",
+  "page": 1,
+  "items": [
+    {
+      "id": "1k5LnPrzWfGPnUpAcysJVhohp5lyicByi",
+      "parent_id": "1_rL36KQVkvNKOFBj1ZkXWQOw5EesI3Pw",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4456,
+      "modified": "2026-08-15T04:30:26.000Z",
+      "checksum": "0dfd482f09b1747a40b6c7b183a21214",
+      "folder": false
+    },
+    {
+      "id": "1Ip6-p7c1HqDaun3HY45GYsgS0xCz1ilK",
+      "parent_id": "1_rL36KQVkvNKOFBj1ZkXWQOw5EesI3Pw",
+      "name": "TRẬN CHIẾN CUỐI CÙNG.epub",
+      "mime": "application/epub+zip",
+      "size": 907673,
+      "modified": "2026-08-15T04:30:35.000Z",
+      "checksum": "7126a95822f03919b1c2de8b36226c7e",
+      "folder": false
+    },
+    {
+      "id": "1Us8k-z4ztjLrG89yHnGff3jrqVrMOR0r",
+      "parent_id": "1_rL36KQVkvNKOFBj1ZkXWQOw5EesI3Pw",
+      "name": "TRẬN CHIẾN CUỐI CÙNG.pdf",
+      "mime": "application/pdf",
+      "size": 2113782,
+      "modified": "2026-08-15T04:30:32.000Z",
+      "checksum": "6ec5d2f87d8a40a3c1154b9dfff3c904",
+      "folder": false
+    }
+  ]
+}

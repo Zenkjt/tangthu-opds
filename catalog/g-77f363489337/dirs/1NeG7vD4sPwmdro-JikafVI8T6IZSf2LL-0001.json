@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1NeG7vD4sPwmdro-JikafVI8T6IZSf2LL",
+  "page": 1,
+  "items": [
+    {
+      "id": "1wmWq21_aR_CHUhixhQNqjbGQB6Ks28U-",
+      "parent_id": "1NeG7vD4sPwmdro-JikafVI8T6IZSf2LL",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 6319,
+      "modified": "2026-08-15T04:32:09.000Z",
+      "checksum": "978a65696571a9922e3f82cd4bc9186e",
+      "folder": false
+    },
+    {
+      "id": "1VOJbvsjNrmo5iTPjHORK70GL4ldn3i5-",
+      "parent_id": "1NeG7vD4sPwmdro-JikafVI8T6IZSf2LL",
+      "name": "SỬ LIỆU PHÙ NAM.epub",
+      "mime": "application/epub+zip",
+      "size": 2802892,
+      "modified": "2026-08-15T04:32:19.000Z",
+      "checksum": "cd57a64b47367dcc76adb432f674deb6",
+      "folder": false
+    },
+    {
+      "id": "15tOsSv2wAB39peasvnueZl2ADVQEH4TF",
+      "parent_id": "1NeG7vD4sPwmdro-JikafVI8T6IZSf2LL",
+      "name": "SỬ LIỆU PHÙ NAM.pdf",
+      "mime": "application/pdf",
+      "size": 2623512,
+      "modified": "2026-08-15T04:32:15.000Z",
+      "checksum": "a36f8fa386ef4bd89c09dbf98014778f",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1falbCDiiej5jkHeQPFj4iWW8svABXByN",
+  "page": 1,
+  "items": [
+    {
+      "id": "1y5GkM3iNx-thnicV9rbkL8UuEHizvVB9",
+      "parent_id": "1falbCDiiej5jkHeQPFj4iWW8svABXByN",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 6447,
+      "modified": "2026-08-15T05:23:31.000Z",
+      "checksum": "68456ad5e462cdc0ea7d9406f367140a",
+      "folder": false
+    },
+    {
+      "id": "1F85e_Wqa7pCTDq3Gtn9GfTFGHpeiPQvJ",
+      "parent_id": "1falbCDiiej5jkHeQPFj4iWW8svABXByN",
+      "name": "KIM CƯƠNG TRONG MỎ VÀNG.epub",
+      "mime": "application/epub+zip",
+      "size": 415580,
+      "modified": "2026-08-15T05:23:38.000Z",
+      "checksum": "ff58d1185dc57ff1dcf106df9a403a2b",
+      "folder": false
+    },
+    {
+      "id": "11aaxLZRzUXzwri3DiZLWYmjzPkOZY5x8",
+      "parent_id": "1falbCDiiej5jkHeQPFj4iWW8svABXByN",
+      "name": "KIM CƯƠNG TRONG MỎ VÀNG.pdf",
+      "mime": "application/pdf",
+      "size": 1054629,
+      "modified": "2026-08-15T05:23:35.000Z",
+      "checksum": "0e82eda2fec4e317d914f92d792ec198",
+      "folder": false
+    }
+  ]
+}

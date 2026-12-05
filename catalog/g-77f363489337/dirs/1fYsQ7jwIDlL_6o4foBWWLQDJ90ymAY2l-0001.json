@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1fYsQ7jwIDlL_6o4foBWWLQDJ90ymAY2l",
+  "page": 1,
+  "items": [
+    {
+      "id": "1J1ZHDufkUdF4WwsG3rQSVVDXo97_1JT3",
+      "parent_id": "1fYsQ7jwIDlL_6o4foBWWLQDJ90ymAY2l",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 13415,
+      "modified": "2026-08-15T11:49:16.000Z",
+      "checksum": "11bc39ed85abdc8d6e1ff38b9e3e9098",
+      "folder": false
+    },
+    {
+      "id": "1A61Y7oNR0m9MiHhqo07-QanTcfb9sA31",
+      "parent_id": "1fYsQ7jwIDlL_6o4foBWWLQDJ90ymAY2l",
+      "name": "THÔNG MINH CẢM XÚC 2.0.epub",
+      "mime": "application/epub+zip",
+      "size": 1259992,
+      "modified": "2026-08-15T11:49:22.000Z",
+      "checksum": "faa273832f820d5dbe8ed471151d0002",
+      "folder": false
+    },
+    {
+      "id": "1YizNvYhsclciNSt24zWUVkmKl7cIwf39",
+      "parent_id": "1fYsQ7jwIDlL_6o4foBWWLQDJ90ymAY2l",
+      "name": "THÔNG MINH CẢM XÚC 2.0.pdf",
+      "mime": "application/pdf",
+      "size": 1644999,
+      "modified": "2026-08-15T11:49:20.000Z",
+      "checksum": "19ee13b7af2fdff9e6531bc3fdab5478",
+      "folder": false
+    }
+  ]
+}

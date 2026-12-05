@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1NWnUrEEOyvcS89_R1AqjKbPwcDE4ojr4",
+  "page": 1,
+  "items": [
+    {
+      "id": "1cpXvC3ImAEHkMSh2QIuyjS-HZq9aiYSn",
+      "parent_id": "1NWnUrEEOyvcS89_R1AqjKbPwcDE4ojr4",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4176,
+      "modified": "2026-08-15T04:28:06.000Z",
+      "checksum": "2b2a71904390f37b068d68f1c681327d",
+      "folder": false
+    },
+    {
+      "id": "1OKS0U949RWOlv9Sh1905286t0uuD4aYd",
+      "parent_id": "1NWnUrEEOyvcS89_R1AqjKbPwcDE4ojr4",
+      "name": "VƯỢT CÔN ĐẢO.epub",
+      "mime": "application/epub+zip",
+      "size": 355376,
+      "modified": "2026-08-15T04:28:13.000Z",
+      "checksum": "dc8ceb2a4297caf9f91d7f8b39d22b95",
+      "folder": false
+    },
+    {
+      "id": "14i_tKi8rK-f40MbfLsfloowYbl9UJOrc",
+      "parent_id": "1NWnUrEEOyvcS89_R1AqjKbPwcDE4ojr4",
+      "name": "VƯỢT CÔN ĐẢO.pdf",
+      "mime": "application/pdf",
+      "size": 489676,
+      "modified": "2026-08-15T04:28:10.000Z",
+      "checksum": "8aa1278445df649cfa50d53652febd78",
+      "folder": false
+    }
+  ]
+}

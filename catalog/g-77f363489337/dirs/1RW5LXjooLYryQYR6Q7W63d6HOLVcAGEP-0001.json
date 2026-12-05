@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1RW5LXjooLYryQYR6Q7W63d6HOLVcAGEP",
+  "page": 1,
+  "items": [
+    {
+      "id": "1mNNMjyjGbZELCsK1yMUeh1KK35vdYWit",
+      "parent_id": "1RW5LXjooLYryQYR6Q7W63d6HOLVcAGEP",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 607,
+      "modified": "2026-08-15T04:52:33.000Z",
+      "checksum": "9f00faeb0a1802bfee842f3ab2f2decc",
+      "folder": false
+    },
+    {
+      "id": "1EWBobJXZkmekkwPzeFUzFtK6HCCV5YmW",
+      "parent_id": "1RW5LXjooLYryQYR6Q7W63d6HOLVcAGEP",
+      "name": "HUN SEN - NHÂN VẬT XUẤT CHÚNG CỦA CAMPUCHIA.epub",
+      "mime": "application/epub+zip",
+      "size": 526483,
+      "modified": "2026-08-15T04:52:43.000Z",
+      "checksum": "2b5881703019bdab320b9a06677195eb",
+      "folder": false
+    },
+    {
+      "id": "1uCO8qqzsRf5Zc540uVs7VRIWyNCtpk7C",
+      "parent_id": "1RW5LXjooLYryQYR6Q7W63d6HOLVcAGEP",
+      "name": "HUN SEN - NHÂN VẬT XUẤT CHÚNG CỦA CAMPUCHIA.pdf",
+      "mime": "application/pdf",
+      "size": 1385368,
+      "modified": "2026-08-15T04:52:40.000Z",
+      "checksum": "4cdaee8412b8bbf2a054985a76aa74dc",
+      "folder": false
+    }
+  ]
+}

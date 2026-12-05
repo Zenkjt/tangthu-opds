@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1NYnFJMuzbbVrSKQi3NOLbeykGCSwaJtn",
+  "page": 1,
+  "items": [
+    {
+      "id": "1gEgsDZjWA2-l6fPYoeYah-xFpXIRWQ6a",
+      "parent_id": "1NYnFJMuzbbVrSKQi3NOLbeykGCSwaJtn",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 591,
+      "modified": "2026-08-15T12:02:52.000Z",
+      "checksum": "d04f3b11a19d7723bca66ca3cfe24907",
+      "folder": false
+    },
+    {
+      "id": "1hXr2BvRfaXT_mK8RxkVhgHLyVhs3TMmG",
+      "parent_id": "1NYnFJMuzbbVrSKQi3NOLbeykGCSwaJtn",
+      "name": "MỘT QUAN ĐIỂM VỀ SỐNG ĐẸP.epub",
+      "mime": "application/epub+zip",
+      "size": 527266,
+      "modified": "2026-08-15T12:02:59.000Z",
+      "checksum": "c987fbaf431985b56b6096fa531066d2",
+      "folder": false
+    },
+    {
+      "id": "1TO91Nnh3tGw7he7xcTLTxabYRvHr_dc2",
+      "parent_id": "1NYnFJMuzbbVrSKQi3NOLbeykGCSwaJtn",
+      "name": "MỘT QUAN ĐIỂM VỀ SỐNG ĐẸP.pdf",
+      "mime": "application/pdf",
+      "size": 1650983,
+      "modified": "2026-08-15T12:02:57.000Z",
+      "checksum": "b934d269afc978ac5c1415601e5c0d95",
+      "folder": false
+    }
+  ]
+}

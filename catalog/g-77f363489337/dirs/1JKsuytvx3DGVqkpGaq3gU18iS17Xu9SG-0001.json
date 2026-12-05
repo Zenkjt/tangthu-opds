@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1JKsuytvx3DGVqkpGaq3gU18iS17Xu9SG",
+  "page": 1,
+  "items": [
+    {
+      "id": "1ZWfHJP0El7JeoW8exmXVlCoJxvRt7Lim",
+      "parent_id": "1JKsuytvx3DGVqkpGaq3gU18iS17Xu9SG",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3359,
+      "modified": "2026-08-15T04:18:30.000Z",
+      "checksum": "409dea9d39c093c979da7057257138be",
+      "folder": false
+    },
+    {
+      "id": "1r7tiDMAxlOu7Xjpcbgo9iADB2jWsdgd9",
+      "parent_id": "1JKsuytvx3DGVqkpGaq3gU18iS17Xu9SG",
+      "name": "NHỮNG KIỆT TÁC BONSAI THẾ GIỚI.epub",
+      "mime": "application/epub+zip",
+      "size": 5368473,
+      "modified": "2026-08-15T04:18:38.000Z",
+      "checksum": "65b5ac9072dca3b7881ad45f1443c09b",
+      "folder": false
+    },
+    {
+      "id": "1bNxp9WWNKvju1daAnNZ_ip8Cv7rQB3dB",
+      "parent_id": "1JKsuytvx3DGVqkpGaq3gU18iS17Xu9SG",
+      "name": "NHỮNG KIỆT TÁC BONSAI THẾ GIỚI.pdf",
+      "mime": "application/pdf",
+      "size": 5711769,
+      "modified": "2026-08-15T04:18:34.000Z",
+      "checksum": "eee788e7491fa8413eac950997faa303",
+      "folder": false
+    }
+  ]
+}

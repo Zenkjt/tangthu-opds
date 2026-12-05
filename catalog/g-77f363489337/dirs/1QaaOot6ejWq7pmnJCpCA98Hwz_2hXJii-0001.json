@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1QaaOot6ejWq7pmnJCpCA98Hwz_2hXJii",
+  "page": 1,
+  "items": [
+    {
+      "id": "1Er9vt7k3ZRkmEkcrGvXJBXhZWsN8XvFO",
+      "parent_id": "1QaaOot6ejWq7pmnJCpCA98Hwz_2hXJii",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3746,
+      "modified": "2026-08-15T04:47:21.000Z",
+      "checksum": "d6f1040e9e78055e9dc7826c4655400b",
+      "folder": false
+    },
+    {
+      "id": "1sp2s1nXAopYD6gNzzZ_zbNxniMQppsFt",
+      "parent_id": "1QaaOot6ejWq7pmnJCpCA98Hwz_2hXJii",
+      "name": "TRANG TỬ TÂM ĐẮC.epub",
+      "mime": "application/epub+zip",
+      "size": 389233,
+      "modified": "2026-08-15T04:47:29.000Z",
+      "checksum": "2ac10fa1676b076bf45849c497a27c78",
+      "folder": false
+    },
+    {
+      "id": "1Y9z6FbN1YyBh3K3ckoiAtGW86ma1lEyb",
+      "parent_id": "1QaaOot6ejWq7pmnJCpCA98Hwz_2hXJii",
+      "name": "TRANG TỬ TÂM ĐẮC.pdf",
+      "mime": "application/pdf",
+      "size": 636300,
+      "modified": "2026-08-15T04:47:27.000Z",
+      "checksum": "d240b31170d8f21d65f8fbe53ff9e1cd",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1a2IL2plu4GN5GX4zDAVnLVJDsH-IL_-T",
+  "page": 1,
+  "items": [
+    {
+      "id": "1U0cU7andKto_D_J9biC7gRuaCHtXry9O",
+      "parent_id": "1a2IL2plu4GN5GX4zDAVnLVJDsH-IL_-T",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 8673,
+      "modified": "2026-08-15T04:31:59.000Z",
+      "checksum": "9821b8a2792d581ac8ea45b584b87d0c",
+      "folder": false
+    },
+    {
+      "id": "16BjfD0VoVeXBHct4IAVjW5dW0YYGZNsm",
+      "parent_id": "1a2IL2plu4GN5GX4zDAVnLVJDsH-IL_-T",
+      "name": "PHONG TRÀO DUY TÂN.epub",
+      "mime": "application/epub+zip",
+      "size": 744730,
+      "modified": "2026-08-15T04:32:08.000Z",
+      "checksum": "7b0471e6cfd1cbbcdc967a92d074ced1",
+      "folder": false
+    },
+    {
+      "id": "1x6aFfZSahoaHvM2n1xe2dhZAS82qxiWw",
+      "parent_id": "1a2IL2plu4GN5GX4zDAVnLVJDsH-IL_-T",
+      "name": "PHONG TRÀO DUY TÂN.pdf",
+      "mime": "application/pdf",
+      "size": 1572922,
+      "modified": "2026-08-15T04:32:05.000Z",
+      "checksum": "854155087f05005a9b32589b79d044ff",
+      "folder": false
+    }
+  ]
+}

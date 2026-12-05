@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1WTWRCFCd9u_LeGY4QDoGu10s6o45nwgq",
+  "page": 1,
+  "items": [
+    {
+      "id": "1yiUmxaHsoEPYTfXXYcmWUktz3FQQyuMG",
+      "parent_id": "1WTWRCFCd9u_LeGY4QDoGu10s6o45nwgq",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3388,
+      "modified": "2026-08-15T04:35:55.000Z",
+      "checksum": "a8da6b47a410e3097576d4d5e7b4cc21",
+      "folder": false
+    },
+    {
+      "id": "1j9uNBGvzImHpEDfTQPocYdkBHolJ4wOd",
+      "parent_id": "1WTWRCFCd9u_LeGY4QDoGu10s6o45nwgq",
+      "name": "DIÊN HI CÔNG LƯỢC TRUYỆN.epub",
+      "mime": "application/epub+zip",
+      "size": 1247841,
+      "modified": "2026-08-15T04:36:11.000Z",
+      "checksum": "ec649fe35f1e7a356d345e64812b0904",
+      "folder": false
+    },
+    {
+      "id": "1KNeyjNsLSRsbnl1iynAN6BphkFWW6pCw",
+      "parent_id": "1WTWRCFCd9u_LeGY4QDoGu10s6o45nwgq",
+      "name": "DIÊN HI CÔNG LƯỢC TRUYỆN.pdf",
+      "mime": "application/pdf",
+      "size": 4946259,
+      "modified": "2026-08-15T04:36:06.000Z",
+      "checksum": "a88140ad5ee078b86450e39b56f4aef9",
+      "folder": false
+    }
+  ]
+}

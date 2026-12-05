@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1OJbWnmueQ_tRuYzNF0uNEAV8Einz1XSR",
+  "page": 1,
+  "items": [
+    {
+      "id": "1pkUXi_rrnv8ujohOzOKtcV6AqGPBK4rl",
+      "parent_id": "1OJbWnmueQ_tRuYzNF0uNEAV8Einz1XSR",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3623,
+      "modified": "2026-08-15T04:38:03.000Z",
+      "checksum": "d4bdb3a0e7c0fb84d547ebbc0259c963",
+      "folder": false
+    },
+    {
+      "id": "1KwPXQbuSlfdjEMjPlpjPDY1E-bJsGf3I",
+      "parent_id": "1OJbWnmueQ_tRuYzNF0uNEAV8Einz1XSR",
+      "name": "XỨ ĐÀNG TRONG.epub",
+      "mime": "application/epub+zip",
+      "size": 1390912,
+      "modified": "2026-08-15T04:38:10.000Z",
+      "checksum": "14d29791b5410537081e62ae8a15ad5e",
+      "folder": false
+    },
+    {
+      "id": "1S74w_dnreVr-l6rQke_s1BsHyUPff2vI",
+      "parent_id": "1OJbWnmueQ_tRuYzNF0uNEAV8Einz1XSR",
+      "name": "XỨ ĐÀNG TRONG.pdf",
+      "mime": "application/pdf",
+      "size": 1641885,
+      "modified": "2026-08-15T04:38:07.000Z",
+      "checksum": "63655c7e83882f8c601e5ca0cd19e91c",
+      "folder": false
+    }
+  ]
+}

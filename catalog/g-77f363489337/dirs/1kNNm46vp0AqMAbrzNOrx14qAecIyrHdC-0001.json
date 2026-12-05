@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1kNNm46vp0AqMAbrzNOrx14qAecIyrHdC",
+  "page": 1,
+  "items": [
+    {
+      "id": "1eNjWOMZWz7BukzfCPGIjgJ3HZazBEHan",
+      "parent_id": "1kNNm46vp0AqMAbrzNOrx14qAecIyrHdC",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 7500,
+      "modified": "2026-08-15T11:40:37.000Z",
+      "checksum": "2119b791eb1e13fede40997220af2eeb",
+      "folder": false
+    },
+    {
+      "id": "1Us9SicAYyLQB9GO5lf0roBN06EmEoOvD",
+      "parent_id": "1kNNm46vp0AqMAbrzNOrx14qAecIyrHdC",
+      "name": "KHÉO ĂN NÓI SẼ CÓ ĐƯỢC THIÊN HẠ.epub",
+      "mime": "application/epub+zip",
+      "size": 599422,
+      "modified": "2026-08-15T11:40:43.000Z",
+      "checksum": "5098a03741ed574aa771a4dad07d01ef",
+      "folder": false
+    },
+    {
+      "id": "1rJ12xm6OUuJdqhOrdFEqH1HxSqTxVrfp",
+      "parent_id": "1kNNm46vp0AqMAbrzNOrx14qAecIyrHdC",
+      "name": "KHÉO ĂN NÓI SẼ CÓ ĐƯỢC THIÊN HẠ.pdf",
+      "mime": "application/pdf",
+      "size": 1252197,
+      "modified": "2026-08-15T11:40:40.000Z",
+      "checksum": "0a83f0a6fb6a1086b7a9e1b125f97459",
+      "folder": false
+    }
+  ]
+}

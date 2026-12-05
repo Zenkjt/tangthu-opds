@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1sFsG6TFMuvKrkhpfX7xnazlZnewQeMs_",
+  "page": 1,
+  "items": [
+    {
+      "id": "1vCYGwGpm8k57lYNhXZKOLJPTggYMwzg5",
+      "parent_id": "1sFsG6TFMuvKrkhpfX7xnazlZnewQeMs_",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4202,
+      "modified": "2026-08-15T05:15:00.000Z",
+      "checksum": "ab82f536675803c94b1c0047cd709028",
+      "folder": false
+    },
+    {
+      "id": "1qT7sGu_SKhtaIHbXzxURI73wUQP_Y2RE",
+      "parent_id": "1sFsG6TFMuvKrkhpfX7xnazlZnewQeMs_",
+      "name": "MÃ VÂN - TRIẾT LÝ SỐNG CỦA TÔI.epub",
+      "mime": "application/epub+zip",
+      "size": 478130,
+      "modified": "2026-08-15T05:15:06.000Z",
+      "checksum": "fd3c19c913c9148399118685a84dd329",
+      "folder": false
+    },
+    {
+      "id": "1KyrEO6d6ZvasNI-RGIdTwP_V4jyLejRc",
+      "parent_id": "1sFsG6TFMuvKrkhpfX7xnazlZnewQeMs_",
+      "name": "MÃ VÂN - TRIẾT LÝ SỐNG CỦA TÔI.pdf",
+      "mime": "application/pdf",
+      "size": 303688,
+      "modified": "2026-08-15T05:15:03.000Z",
+      "checksum": "0c662b3e93555d490abbcf54e0bf7998",
+      "folder": false
+    }
+  ]
+}

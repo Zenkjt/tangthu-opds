@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1B9SEeELrYzjcrrSCYEFeEkS0-2rMf0G7",
+  "page": 1,
+  "items": [
+    {
+      "id": "1YHf_lUxmOcJ17a2XsqP2G6oJbAcerN09",
+      "parent_id": "1B9SEeELrYzjcrrSCYEFeEkS0-2rMf0G7",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3203,
+      "modified": "2026-08-15T04:31:00.000Z",
+      "checksum": "56ad5e524f3903fa8aa3cf4050cec9a5",
+      "folder": false
+    },
+    {
+      "id": "1oQ7aKmSUgrpflYVnnxhYkQw1Ga5UHT-n",
+      "parent_id": "1B9SEeELrYzjcrrSCYEFeEkS0-2rMf0G7",
+      "name": "ĐÀN HƯƠNG HÌNH.epub",
+      "mime": "application/epub+zip",
+      "size": 682381,
+      "modified": "2026-08-15T04:31:10.000Z",
+      "checksum": "1541de15907ec5a5bad16011ce930fb1",
+      "folder": false
+    },
+    {
+      "id": "1zlCXy-kO-mHwqmH8lJKVxm6wQ3jh3V6H",
+      "parent_id": "1B9SEeELrYzjcrrSCYEFeEkS0-2rMf0G7",
+      "name": "ĐÀN HƯƠNG HÌNH.pdf",
+      "mime": "application/pdf",
+      "size": 1762722,
+      "modified": "2026-08-15T04:31:06.000Z",
+      "checksum": "0b7f65ada1bb619e0ce30c1df4dca2b6",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1fhcuL7iTCP11S6KVKGM36Z82YO9j259X",
+  "page": 1,
+  "items": [
+    {
+      "id": "1B8QcM-gzFd7XbyKCJcOJMpPX6wEl-nP0",
+      "parent_id": "1fhcuL7iTCP11S6KVKGM36Z82YO9j259X",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4928,
+      "modified": "2026-08-15T05:19:29.000Z",
+      "checksum": "f5bf960ab982e1274a4029002e613e1d",
+      "folder": false
+    },
+    {
+      "id": "1jPMddxvoXDdbFbkRkAU9RPcsUAEHOETN",
+      "parent_id": "1fhcuL7iTCP11S6KVKGM36Z82YO9j259X",
+      "name": "MÔ THỨC MỚI CHO THỊ TRƯỜNG.epub",
+      "mime": "application/epub+zip",
+      "size": 841124,
+      "modified": "2026-08-15T05:19:36.000Z",
+      "checksum": "e79a88fd8b545b9b3873a4457ffb1cbe",
+      "folder": false
+    },
+    {
+      "id": "1NWqwnm7UOPy0D8faLFAGeHQwV82Cd0-C",
+      "parent_id": "1fhcuL7iTCP11S6KVKGM36Z82YO9j259X",
+      "name": "MÔ THỨC MỚI CHO THỊ TRƯỜNG.pdf",
+      "mime": "application/pdf",
+      "size": 1246732,
+      "modified": "2026-08-15T05:19:33.000Z",
+      "checksum": "128c4dea420e98da9e24d9434617140a",
+      "folder": false
+    }
+  ]
+}

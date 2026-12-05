@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1RmGY5rl73OTTrTGUsnvXYehaQCQ0C6dI",
+  "page": 1,
+  "items": [
+    {
+      "id": "1irPS1NViohLG_rbweg2pfgs8MWmh79OM",
+      "parent_id": "1RmGY5rl73OTTrTGUsnvXYehaQCQ0C6dI",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 8095,
+      "modified": "2026-08-15T14:47:46.000Z",
+      "checksum": "18624c78e35ccee44dffbb2c1d61363a",
+      "folder": false
+    },
+    {
+      "id": "1UZQKXBgRWh9kpC69jUFGzcaX_tZTmrOY",
+      "parent_id": "1RmGY5rl73OTTrTGUsnvXYehaQCQ0C6dI",
+      "name": "LĂNG MỘ BẠO CHÚA.epub",
+      "mime": "application/epub+zip",
+      "size": 585554,
+      "modified": "2026-08-15T14:50:38.000Z",
+      "checksum": "bccee009b5f0c6e15ae94703bea44783",
+      "folder": false
+    },
+    {
+      "id": "1H5pz_fGajAhwfCZOfVIO5GERVWd_7gRJ",
+      "parent_id": "1RmGY5rl73OTTrTGUsnvXYehaQCQ0C6dI",
+      "name": "LĂNG MỘ BẠO CHÚA.pdf",
+      "mime": "application/pdf",
+      "size": 1265807,
+      "modified": "2026-08-15T14:50:35.000Z",
+      "checksum": "663506003dd64892e65b19458344757e",
+      "folder": false
+    }
+  ]
+}

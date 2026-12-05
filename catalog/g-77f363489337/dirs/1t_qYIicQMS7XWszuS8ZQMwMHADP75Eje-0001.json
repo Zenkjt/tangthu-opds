@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1t_qYIicQMS7XWszuS8ZQMwMHADP75Eje",
+  "page": 1,
+  "items": [
+    {
+      "id": "1UY4LWxR3VKpYZ0FFsL7HoNkp88nrDhe2",
+      "parent_id": "1t_qYIicQMS7XWszuS8ZQMwMHADP75Eje",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 5782,
+      "modified": "2026-08-15T11:58:44.000Z",
+      "checksum": "da764f8b8a4d977a9125a3b3e478931a",
+      "folder": false
+    },
+    {
+      "id": "18avKihfpLoRpywVQs4GXvgA83Ma9VZ-t",
+      "parent_id": "1t_qYIicQMS7XWszuS8ZQMwMHADP75Eje",
+      "name": "MỘT TƯ DUY HOÀN TOÀN MỚI.epub",
+      "mime": "application/epub+zip",
+      "size": 731733,
+      "modified": "2026-08-15T11:58:56.000Z",
+      "checksum": "59f65f3ed2ad7bfea8bc6de384279451",
+      "folder": false
+    },
+    {
+      "id": "1D_PS1Oey9djXaaLUCUqh6UNb_P0DfZRi",
+      "parent_id": "1t_qYIicQMS7XWszuS8ZQMwMHADP75Eje",
+      "name": "MỘT TƯ DUY HOÀN TOÀN MỚI.pdf",
+      "mime": "application/pdf",
+      "size": 1489312,
+      "modified": "2026-08-15T11:58:53.000Z",
+      "checksum": "dd3b3ae7c82a936f30d4b4a4780b30ba",
+      "folder": false
+    }
+  ]
+}

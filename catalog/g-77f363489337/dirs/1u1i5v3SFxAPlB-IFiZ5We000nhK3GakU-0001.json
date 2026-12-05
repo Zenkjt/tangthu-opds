@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1u1i5v3SFxAPlB-IFiZ5We000nhK3GakU",
+  "page": 1,
+  "items": [
+    {
+      "id": "1PDUg05x3G8bbpA0Zbnuq_5suY7snoq-1",
+      "parent_id": "1u1i5v3SFxAPlB-IFiZ5We000nhK3GakU",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 9652,
+      "modified": "2026-08-15T12:03:11.000Z",
+      "checksum": "c577b720f03d337000941d4fcaaa24e9",
+      "folder": false
+    },
+    {
+      "id": "1ReLYhONKZ7BtZOeEgCF6ENSWEsuDG0WV",
+      "parent_id": "1u1i5v3SFxAPlB-IFiZ5We000nhK3GakU",
+      "name": "HẠNH PHÚC Ở TRONG TA.epub",
+      "mime": "application/epub+zip",
+      "size": 383181,
+      "modified": "2026-08-15T12:03:18.000Z",
+      "checksum": "3b418b474e963b1242efccb4de236fec",
+      "folder": false
+    },
+    {
+      "id": "1i4BUZTO7ciVoKIBrEzMqryI005lXNiVN",
+      "parent_id": "1u1i5v3SFxAPlB-IFiZ5We000nhK3GakU",
+      "name": "HẠNH PHÚC Ở TRONG TA.pdf",
+      "mime": "application/pdf",
+      "size": 806841,
+      "modified": "2026-08-15T12:03:15.000Z",
+      "checksum": "a81c1065f9ff53e993b579757bd05c0d",
+      "folder": false
+    }
+  ]
+}

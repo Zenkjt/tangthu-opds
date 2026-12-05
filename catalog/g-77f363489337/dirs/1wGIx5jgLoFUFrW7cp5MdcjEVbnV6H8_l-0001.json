@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1wGIx5jgLoFUFrW7cp5MdcjEVbnV6H8_l",
+  "page": 1,
+  "items": [
+    {
+      "id": "1CP8t42hPIbM3NdAiNr8ahrFrbTw9M-Ib",
+      "parent_id": "1wGIx5jgLoFUFrW7cp5MdcjEVbnV6H8_l",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 485,
+      "modified": "2026-08-15T12:02:37.000Z",
+      "checksum": "f29645d12a1e86411e505c2645219570",
+      "folder": false
+    },
+    {
+      "id": "1gG5X7fcgJ5Gz-HVpI6A59UexGsQAVljj",
+      "parent_id": "1wGIx5jgLoFUFrW7cp5MdcjEVbnV6H8_l",
+      "name": "NHẶT TỪNG CHIẾC LÁ.epub",
+      "mime": "application/epub+zip",
+      "size": 667377,
+      "modified": "2026-08-15T12:02:50.000Z",
+      "checksum": "b950350a1a8ffa46da2374020a242ca0",
+      "folder": false
+    },
+    {
+      "id": "1fy8W-7gCM1-Dnw1hC3aqHV13O5JqN_aW",
+      "parent_id": "1wGIx5jgLoFUFrW7cp5MdcjEVbnV6H8_l",
+      "name": "NHẶT TỪNG CHIẾC LÁ.pdf",
+      "mime": "application/pdf",
+      "size": 352374,
+      "modified": "2026-08-15T12:02:40.000Z",
+      "checksum": "20fc156ed3a112da5dd823b5e15fa53e",
+      "folder": false
+    }
+  ]
+}

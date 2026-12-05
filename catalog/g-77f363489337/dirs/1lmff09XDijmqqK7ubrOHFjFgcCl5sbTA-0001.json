@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1lmff09XDijmqqK7ubrOHFjFgcCl5sbTA",
+  "page": 1,
+  "items": [
+    {
+      "id": "13R-VFSzO7YGWIFeTyNiZiROgD8NyLPxT",
+      "parent_id": "1lmff09XDijmqqK7ubrOHFjFgcCl5sbTA",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3125,
+      "modified": "2026-08-15T04:53:10.000Z",
+      "checksum": "2875621f81af680883efd99121bae450",
+      "folder": false
+    },
+    {
+      "id": "1w1oSMejJ4HylNE-AiVKFsODXuPpXniLS",
+      "parent_id": "1lmff09XDijmqqK7ubrOHFjFgcCl5sbTA",
+      "name": "TÌNH SỬ CLEOPATRA.epub",
+      "mime": "application/epub+zip",
+      "size": 628292,
+      "modified": "2026-08-15T04:53:18.000Z",
+      "checksum": "c51e41495e1880c34ad482ba0c79be1a",
+      "folder": false
+    },
+    {
+      "id": "1iv5pd4iA_3gaCycsPo7Ci-xwNJRG-kS6",
+      "parent_id": "1lmff09XDijmqqK7ubrOHFjFgcCl5sbTA",
+      "name": "TÌNH SỬ CLEOPATRA.pdf",
+      "mime": "application/pdf",
+      "size": 867465,
+      "modified": "2026-08-15T04:53:16.000Z",
+      "checksum": "d37ed8af72b8866de999b79855cb29a8",
+      "folder": false
+    }
+  ]
+}

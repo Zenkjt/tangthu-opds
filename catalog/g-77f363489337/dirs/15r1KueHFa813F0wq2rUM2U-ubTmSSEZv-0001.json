@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "15r1KueHFa813F0wq2rUM2U-ubTmSSEZv",
+  "page": 1,
+  "items": [
+    {
+      "id": "1ZQGI41g3GEEZbkkjpKoTWGSKg5pgbnGH",
+      "parent_id": "15r1KueHFa813F0wq2rUM2U-ubTmSSEZv",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2854,
+      "modified": "2026-08-15T14:55:00.000Z",
+      "checksum": "84c1b01b5f7d9a8ef1a64db16f16039f",
+      "folder": false
+    },
+    {
+      "id": "1WTo0lKfCsyeZ0Jlm1-knKrCvDagMbTIn",
+      "parent_id": "15r1KueHFa813F0wq2rUM2U-ubTmSSEZv",
+      "name": "THẦN VÕ CHIẾN VƯƠNG.epub",
+      "mime": "application/epub+zip",
+      "size": 1701374,
+      "modified": "2026-08-15T14:55:16.000Z",
+      "checksum": "5dbfa1b5932694fd1d3870f5aad112e6",
+      "folder": false
+    },
+    {
+      "id": "1qDbObNualpTzZT1yPhh6XEtPuzEmVcDO",
+      "parent_id": "15r1KueHFa813F0wq2rUM2U-ubTmSSEZv",
+      "name": "THẦN VÕ CHIẾN VƯƠNG.pdf",
+      "mime": "application/pdf",
+      "size": 7053028,
+      "modified": "2026-08-15T14:55:11.000Z",
+      "checksum": "36b9f1207257c0a32b56408dba93668a",
+      "folder": false
+    }
+  ]
+}

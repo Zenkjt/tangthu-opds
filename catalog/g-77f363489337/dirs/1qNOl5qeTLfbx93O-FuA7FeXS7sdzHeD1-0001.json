@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1qNOl5qeTLfbx93O-FuA7FeXS7sdzHeD1",
+  "page": 1,
+  "items": [
+    {
+      "id": "1xSZhC11WCbdeYbmmHpa1W9VOLREdICWl",
+      "parent_id": "1qNOl5qeTLfbx93O-FuA7FeXS7sdzHeD1",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 5455,
+      "modified": "2026-08-15T05:18:27.000Z",
+      "checksum": "726780bc263af922f27b0623b969f700",
+      "folder": false
+    },
+    {
+      "id": "1PZfBhBuYghYY3bFjRmx7EYBPeAnFCEtv",
+      "parent_id": "1qNOl5qeTLfbx93O-FuA7FeXS7sdzHeD1",
+      "name": "KIẾM TIỀN TRÊN MẠNG.epub",
+      "mime": "application/epub+zip",
+      "size": 5619150,
+      "modified": "2026-08-15T05:18:39.000Z",
+      "checksum": "2b71c69e21cdf71e627eb0d3cb77913a",
+      "folder": false
+    },
+    {
+      "id": "1W6TJGLuY6I8W3khz77Dtnq9hrWFyyLTt",
+      "parent_id": "1qNOl5qeTLfbx93O-FuA7FeXS7sdzHeD1",
+      "name": "KIẾM TIỀN TRÊN MẠNG.pdf",
+      "mime": "application/pdf",
+      "size": 2995012,
+      "modified": "2026-08-15T05:18:33.000Z",
+      "checksum": "9d608b4d582c93db1a6c1597972b7370",
+      "folder": false
+    }
+  ]
+}

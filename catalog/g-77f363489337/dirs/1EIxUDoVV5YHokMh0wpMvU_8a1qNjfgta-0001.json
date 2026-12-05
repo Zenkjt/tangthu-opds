@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1EIxUDoVV5YHokMh0wpMvU_8a1qNjfgta",
+  "page": 1,
+  "items": [
+    {
+      "id": "1e2Y-FBLdqnl7TL7xgQJMSVS6jAzuCcyh",
+      "parent_id": "1EIxUDoVV5YHokMh0wpMvU_8a1qNjfgta",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3339,
+      "modified": "2026-08-15T11:43:37.000Z",
+      "checksum": "6695036a31f1cdc765ca6d29eda9fbdc",
+      "folder": false
+    },
+    {
+      "id": "1AnXemRF2EN13S6U8Wp5_asG2BYZxlJCt",
+      "parent_id": "1EIxUDoVV5YHokMh0wpMvU_8a1qNjfgta",
+      "name": "DÁM ƯỚC MƠ.epub",
+      "mime": "application/epub+zip",
+      "size": 478544,
+      "modified": "2026-08-15T11:43:43.000Z",
+      "checksum": "fd4b24e98e1fce463ca985f7fe353a7e",
+      "folder": false
+    },
+    {
+      "id": "1VJ7XX8WwxQkXRDOMqy2dsAwXH1W8U1zQ",
+      "parent_id": "1EIxUDoVV5YHokMh0wpMvU_8a1qNjfgta",
+      "name": "DÁM ƯỚC MƠ.pdf",
+      "mime": "application/pdf",
+      "size": 802985,
+      "modified": "2026-08-15T11:43:41.000Z",
+      "checksum": "b81d6df69cc32d76afd7021f32367bd1",
+      "folder": false
+    }
+  ]
+}

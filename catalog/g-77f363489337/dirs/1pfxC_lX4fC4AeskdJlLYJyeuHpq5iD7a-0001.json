@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1pfxC_lX4fC4AeskdJlLYJyeuHpq5iD7a",
+  "page": 1,
+  "items": [
+    {
+      "id": "1zMtQdeQrF8o2jm-l9z7-tj-Yxz0u-XXg",
+      "parent_id": "1pfxC_lX4fC4AeskdJlLYJyeuHpq5iD7a",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4140,
+      "modified": "2026-08-15T04:34:01.000Z",
+      "checksum": "74227aed58273f4c19a4da6b7c4335d3",
+      "folder": false
+    },
+    {
+      "id": "1kg0BVReP9DtCZLn__KjG3o95lwXuvgE5",
+      "parent_id": "1pfxC_lX4fC4AeskdJlLYJyeuHpq5iD7a",
+      "name": "THANH CUNG MƯỜI BA TRIỀU.epub",
+      "mime": "application/epub+zip",
+      "size": 1567873,
+      "modified": "2026-08-15T04:34:15.000Z",
+      "checksum": "4174171253835e6216431ad56942189e",
+      "folder": false
+    },
+    {
+      "id": "1MvO23Yky4nsJtTMgcwxg2uvun6oM2eYf",
+      "parent_id": "1pfxC_lX4fC4AeskdJlLYJyeuHpq5iD7a",
+      "name": "THANH CUNG MƯỜI BA TRIỀU.pdf",
+      "mime": "application/pdf",
+      "size": 5295046,
+      "modified": "2026-08-15T04:34:11.000Z",
+      "checksum": "c97dbe7fcaa72d025369b8dc4fdc9127",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1Nx7DObW3qn_2T4xsNZqZcz9dxCNTvFO0",
+  "page": 1,
+  "items": [
+    {
+      "id": "1tvF44dzbSATbxAazN35OyRrESqvlxaCl",
+      "parent_id": "1Nx7DObW3qn_2T4xsNZqZcz9dxCNTvFO0",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2585,
+      "modified": "2026-08-15T04:45:35.000Z",
+      "checksum": "b07d0348d098cb11be4c9c08f875785e",
+      "folder": false
+    },
+    {
+      "id": "1Tu4JDVwZf-w90nILjwXx2vPszxbVGwiN",
+      "parent_id": "1Nx7DObW3qn_2T4xsNZqZcz9dxCNTvFO0",
+      "name": "THUYỀN BUỒM ĐÔNG DƯƠNG.epub",
+      "mime": "application/epub+zip",
+      "size": 306046,
+      "modified": "2026-08-15T04:45:42.000Z",
+      "checksum": "f80f1767312df9f6ec9b8f9cc1317c43",
+      "folder": false
+    },
+    {
+      "id": "1uSYB8Dizc9LbpFzY9y8B9UF2B-891z1g",
+      "parent_id": "1Nx7DObW3qn_2T4xsNZqZcz9dxCNTvFO0",
+      "name": "THUYỀN BUỒM ĐÔNG DƯƠNG.pdf",
+      "mime": "application/pdf",
+      "size": 621975,
+      "modified": "2026-08-15T04:45:39.000Z",
+      "checksum": "355ad3c8c239a9f7ebb1895c569d404e",
+      "folder": false
+    }
+  ]
+}

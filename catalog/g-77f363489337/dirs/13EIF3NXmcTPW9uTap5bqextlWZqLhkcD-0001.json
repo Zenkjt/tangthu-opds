@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "13EIF3NXmcTPW9uTap5bqextlWZqLhkcD",
+  "page": 1,
+  "items": [
+    {
+      "id": "1cfKO9e5Km4VZAOyF-nisfgn0FhaBVYVq",
+      "parent_id": "13EIF3NXmcTPW9uTap5bqextlWZqLhkcD",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4456,
+      "modified": "2026-08-15T05:23:31.000Z",
+      "checksum": "023fb3b96f46bd9633a92699a87dd10e",
+      "folder": false
+    },
+    {
+      "id": "1PxQpbC9bm_vW2ziKGkvqS8yNBaya8fxC",
+      "parent_id": "13EIF3NXmcTPW9uTap5bqextlWZqLhkcD",
+      "name": "PHỤNG SỰ ĐỂ DẪN ĐẦU.epub",
+      "mime": "application/epub+zip",
+      "size": 745638,
+      "modified": "2026-08-15T05:23:39.000Z",
+      "checksum": "b99c4eff62c3af20467023acc98a415d",
+      "folder": false
+    },
+    {
+      "id": "1jqxzvyBRMXkL7wzTN0Dg-4TQO43toOCo",
+      "parent_id": "13EIF3NXmcTPW9uTap5bqextlWZqLhkcD",
+      "name": "PHỤNG SỰ ĐỂ DẪN ĐẦU.pdf",
+      "mime": "application/pdf",
+      "size": 2445327,
+      "modified": "2026-08-15T05:23:36.000Z",
+      "checksum": "83551ead93683a47bbc07fb965bdfac0",
+      "folder": false
+    }
+  ]
+}

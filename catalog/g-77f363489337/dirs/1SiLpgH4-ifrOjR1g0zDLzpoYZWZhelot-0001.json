@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1SiLpgH4-ifrOjR1g0zDLzpoYZWZhelot",
+  "page": 1,
+  "items": [
+    {
+      "id": "16aO6r6ExPhe5VE7ZzWrWdTp8djJ91e5l",
+      "parent_id": "1SiLpgH4-ifrOjR1g0zDLzpoYZWZhelot",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 8827,
+      "modified": "2026-08-15T11:43:48.000Z",
+      "checksum": "07a582b3fa30409129500a42ebb9c1f6",
+      "folder": false
+    },
+    {
+      "id": "1GnUs4jGwijJBn15d3myG-zwrT1o083pB",
+      "parent_id": "1SiLpgH4-ifrOjR1g0zDLzpoYZWZhelot",
+      "name": "TÔI, CHA VÀ EM.epub",
+      "mime": "application/epub+zip",
+      "size": 2203182,
+      "modified": "2026-08-15T11:43:57.000Z",
+      "checksum": "3b9fb0b7e48728e52500e2900e536640",
+      "folder": false
+    },
+    {
+      "id": "15snM_coff_lAcB4Kkt-yu7Nv0RVab_V4",
+      "parent_id": "1SiLpgH4-ifrOjR1g0zDLzpoYZWZhelot",
+      "name": "TÔI, CHA VÀ EM.pdf",
+      "mime": "application/pdf",
+      "size": 4392169,
+      "modified": "2026-08-15T11:43:53.000Z",
+      "checksum": "5e2a49e20c012bd4dbf18692127fe37c",
+      "folder": false
+    }
+  ]
+}

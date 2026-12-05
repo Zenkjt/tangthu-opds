@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1P9B0OUj1nqiE_dbAMTUpyyEIJW2K66WD",
+  "page": 1,
+  "items": [
+    {
+      "id": "1PfBMpMxf4c5VPKZvxzd8YIa0nQCpgd60",
+      "parent_id": "1P9B0OUj1nqiE_dbAMTUpyyEIJW2K66WD",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2973,
+      "modified": "2026-08-15T05:17:47.000Z",
+      "checksum": "7f39725c28846b8d486a43987a30f1dd",
+      "folder": false
+    },
+    {
+      "id": "1evSrj_0DD5zK1Xt_rdwy6VR5yNaA9rnx",
+      "parent_id": "1P9B0OUj1nqiE_dbAMTUpyyEIJW2K66WD",
+      "name": "KINH THÁNH VỀ NGHỆ THUẬT LÃNH ĐẠO.epub",
+      "mime": "application/epub+zip",
+      "size": 550222,
+      "modified": "2026-08-15T05:17:55.000Z",
+      "checksum": "f9147cf4f3497effbf40083eb5d22ab2",
+      "folder": false
+    },
+    {
+      "id": "1UifrZURPigLgAPy200hkAl2wz8EWYEOH",
+      "parent_id": "1P9B0OUj1nqiE_dbAMTUpyyEIJW2K66WD",
+      "name": "KINH THÁNH VỀ NGHỆ THUẬT LÃNH ĐẠO.pdf",
+      "mime": "application/pdf",
+      "size": 1870815,
+      "modified": "2026-08-15T05:17:52.000Z",
+      "checksum": "bfa7cf0941c8c1e1852cd8b0f1c36caa",
+      "folder": false
+    }
+  ]
+}

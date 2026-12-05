@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1D6tbKjsSqv4dBwdla0s-FUxYRW-HRMZR",
+  "page": 1,
+  "items": [
+    {
+      "id": "109NQYQUd15JN8gz-5p2ihYROZ5f9NtYi",
+      "parent_id": "1D6tbKjsSqv4dBwdla0s-FUxYRW-HRMZR",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3244,
+      "modified": "2026-08-15T04:42:47.000Z",
+      "checksum": "3354177a50eb6c166d03ff095ee7fe3e",
+      "folder": false
+    },
+    {
+      "id": "1bi692s9VjuLUad8y_5AsVdpDVEZUe9h2",
+      "parent_id": "1D6tbKjsSqv4dBwdla0s-FUxYRW-HRMZR",
+      "name": "NGƯỜI YÊU CỦA BUBE.epub",
+      "mime": "application/epub+zip",
+      "size": 491964,
+      "modified": "2026-08-15T04:42:54.000Z",
+      "checksum": "29f2fdb85e0b4ea88c9559db908c692a",
+      "folder": false
+    },
+    {
+      "id": "1rvLPxMCbpjA-i3YG5-s4ALsXgITANMbh",
+      "parent_id": "1D6tbKjsSqv4dBwdla0s-FUxYRW-HRMZR",
+      "name": "NGƯỜI YÊU CỦA BUBE.pdf",
+      "mime": "application/pdf",
+      "size": 1049565,
+      "modified": "2026-08-15T04:42:52.000Z",
+      "checksum": "de487fa1134518668a035b0bf27a7b3a",
+      "folder": false
+    }
+  ]
+}

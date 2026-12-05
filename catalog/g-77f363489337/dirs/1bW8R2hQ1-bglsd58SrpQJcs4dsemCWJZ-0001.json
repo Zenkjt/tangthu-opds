@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1bW8R2hQ1-bglsd58SrpQJcs4dsemCWJZ",
+  "page": 1,
+  "items": [
+    {
+      "id": "1x3eQMcPs-CQNowsBAb-ROZ81QBvb7cPR",
+      "parent_id": "1bW8R2hQ1-bglsd58SrpQJcs4dsemCWJZ",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3437,
+      "modified": "2026-08-15T04:42:18.000Z",
+      "checksum": "42cad3ecc924e64a0a2b9ea400660932",
+      "folder": false
+    },
+    {
+      "id": "1HRVVlwewkaQ7w8Kva1SVvJop21cbuDM3",
+      "parent_id": "1bW8R2hQ1-bglsd58SrpQJcs4dsemCWJZ",
+      "name": "NHỮNG NGƯỜI THẮNG CUỘC.epub",
+      "mime": "application/epub+zip",
+      "size": 781408,
+      "modified": "2026-08-15T04:42:25.000Z",
+      "checksum": "cf8a563f09e21a9e18491926b4d84afe",
+      "folder": false
+    },
+    {
+      "id": "1Mkv0rC8tXJGG2wQ7aVD9A9l5SGP_PiH8",
+      "parent_id": "1bW8R2hQ1-bglsd58SrpQJcs4dsemCWJZ",
+      "name": "NHỮNG NGƯỜI THẮNG CUỘC.pdf",
+      "mime": "application/pdf",
+      "size": 1767234,
+      "modified": "2026-08-15T04:42:23.000Z",
+      "checksum": "cc012cf37c1ddca4e06e07e428748564",
+      "folder": false
+    }
+  ]
+}

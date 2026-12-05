@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1FbexBnXcFExG-jiR7_vBli_tdWevUq2g",
+  "page": 1,
+  "items": [
+    {
+      "id": "1OkAc3M7L8tXodLHJcUJOIvyctubNWNvp",
+      "parent_id": "1FbexBnXcFExG-jiR7_vBli_tdWevUq2g",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2711,
+      "modified": "2026-08-15T11:57:09.000Z",
+      "checksum": "8afd85db9447b0354105586fc393edc6",
+      "folder": false
+    },
+    {
+      "id": "1nlMujNkShak4TI9b49c1TEZl8J6VIeYb",
+      "parent_id": "1FbexBnXcFExG-jiR7_vBli_tdWevUq2g",
+      "name": "TRÒ CHƠI HỮU HẠN VÀ VÔ HẠN.epub",
+      "mime": "application/epub+zip",
+      "size": 880446,
+      "modified": "2026-08-15T11:57:33.000Z",
+      "checksum": "1eeae14a0ffca32326d2eaf41f61113d",
+      "folder": false
+    },
+    {
+      "id": "1CHvcI6d5skFEZ1JlX9ejGDLQ6mCuhVpk",
+      "parent_id": "1FbexBnXcFExG-jiR7_vBli_tdWevUq2g",
+      "name": "TRÒ CHƠI HỮU HẠN VÀ VÔ HẠN.pdf",
+      "mime": "application/pdf",
+      "size": 1016381,
+      "modified": "2026-08-15T11:57:19.000Z",
+      "checksum": "467db838fcf65fbb3e0bb92e3241e5dc",
+      "folder": false
+    }
+  ]
+}

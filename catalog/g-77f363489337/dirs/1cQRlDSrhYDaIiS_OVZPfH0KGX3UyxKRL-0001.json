@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1cQRlDSrhYDaIiS_OVZPfH0KGX3UyxKRL",
+  "page": 1,
+  "items": [
+    {
+      "id": "1J9nd_6lDQTzSMusEbrY97Ez70XQYeoim",
+      "parent_id": "1cQRlDSrhYDaIiS_OVZPfH0KGX3UyxKRL",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3481,
+      "modified": "2026-08-15T14:54:49.000Z",
+      "checksum": "407de0333dd40aadc40bebcbe8f84b41",
+      "folder": false
+    },
+    {
+      "id": "11j02svw2Q-QRuIBwc2iJ1tld2GdMSjLo",
+      "parent_id": "1cQRlDSrhYDaIiS_OVZPfH0KGX3UyxKRL",
+      "name": "TIA SÉT HOANG.epub",
+      "mime": "application/epub+zip",
+      "size": 563341,
+      "modified": "2026-08-15T14:54:56.000Z",
+      "checksum": "0e5d27d81d8195b2520cc5ee2ab32f07",
+      "folder": false
+    },
+    {
+      "id": "1yKR3616ckvqgVf-qn3mUBSloh_-egtcM",
+      "parent_id": "1cQRlDSrhYDaIiS_OVZPfH0KGX3UyxKRL",
+      "name": "TIA SÉT HOANG.pdf",
+      "mime": "application/pdf",
+      "size": 1339138,
+      "modified": "2026-08-15T14:54:53.000Z",
+      "checksum": "87499a6f1167cd784e73d2ab8a2d6288",
+      "folder": false
+    }
+  ]
+}

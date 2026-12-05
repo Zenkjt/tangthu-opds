@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "14sIQkGhw3DRsfpXm81BF7isjAqMojOUg",
+  "page": 1,
+  "items": [
+    {
+      "id": "1Yt4f7tTS98ddlM0msIVpJ3A50Y1u7m8w",
+      "parent_id": "14sIQkGhw3DRsfpXm81BF7isjAqMojOUg",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3886,
+      "modified": "2026-08-15T05:14:17.000Z",
+      "checksum": "18a75e1944006b3bd71067ec2b61e971",
+      "folder": false
+    },
+    {
+      "id": "1-4X8pQePaesqSxi6eoC5xHmqxYLlKLBr",
+      "parent_id": "14sIQkGhw3DRsfpXm81BF7isjAqMojOUg",
+      "name": "KẾ HOẠCH LÀM GIÀU 365 NGÀY.epub",
+      "mime": "application/epub+zip",
+      "size": 347529,
+      "modified": "2026-08-15T05:14:23.000Z",
+      "checksum": "adddf4a8c4c39114471470ef61679810",
+      "folder": false
+    },
+    {
+      "id": "1btTiFL4K3DMaDx93z-g0MEEU-JhdxUiM",
+      "parent_id": "14sIQkGhw3DRsfpXm81BF7isjAqMojOUg",
+      "name": "KẾ HOẠCH LÀM GIÀU 365 NGÀY.pdf",
+      "mime": "application/pdf",
+      "size": 555365,
+      "modified": "2026-08-15T05:14:20.000Z",
+      "checksum": "1d80118fcfa89e6881355833ac99673e",
+      "folder": false
+    }
+  ]
+}

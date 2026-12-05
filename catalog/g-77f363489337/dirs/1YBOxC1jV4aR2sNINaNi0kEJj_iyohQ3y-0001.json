@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1YBOxC1jV4aR2sNINaNi0kEJj_iyohQ3y",
+  "page": 1,
+  "items": [
+    {
+      "id": "1wR715EGOapCTwVXnTzn6KBMQta_xYcC4",
+      "parent_id": "1YBOxC1jV4aR2sNINaNi0kEJj_iyohQ3y",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3642,
+      "modified": "2026-08-15T05:18:37.000Z",
+      "checksum": "cf8e87c6690a4593efeb859c66013dc4",
+      "folder": false
+    },
+    {
+      "id": "1mblNkrMenVxi1a4cqM3Kk5dp0z69AJ0R",
+      "parent_id": "1YBOxC1jV4aR2sNINaNi0kEJj_iyohQ3y",
+      "name": "ĐÁNH CẮP Ý TƯỞNG.epub",
+      "mime": "application/epub+zip",
+      "size": 849246,
+      "modified": "2026-08-15T05:18:44.000Z",
+      "checksum": "d2a6b7d585a9523249c52364f4712cdf",
+      "folder": false
+    },
+    {
+      "id": "1b8oB80rJiCd9k5ic9obR88P8XiE-wuzA",
+      "parent_id": "1YBOxC1jV4aR2sNINaNi0kEJj_iyohQ3y",
+      "name": "ĐÁNH CẮP Ý TƯỞNG.pdf",
+      "mime": "application/pdf",
+      "size": 1924549,
+      "modified": "2026-08-15T05:18:41.000Z",
+      "checksum": "45a5a7c1f548cc61bfdb6a35094d8036",
+      "folder": false
+    }
+  ]
+}

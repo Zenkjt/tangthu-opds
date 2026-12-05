@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "17APsIzymeKSJ1OVw3LrWchO9UiUTvCwq",
+  "page": 1,
+  "items": [
+    {
+      "id": "12nKuNK0df9AudEOjCie56Y2DJUKeemxJ",
+      "parent_id": "17APsIzymeKSJ1OVw3LrWchO9UiUTvCwq",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4185,
+      "modified": "2026-08-15T11:53:53.000Z",
+      "checksum": "ae4c6914542ef7db396d112e75d2f2ba",
+      "folder": false
+    },
+    {
+      "id": "1akbRcD6tw4vMUxBqrINdz5AhteHQhl47",
+      "parent_id": "17APsIzymeKSJ1OVw3LrWchO9UiUTvCwq",
+      "name": "THIẾT KẾ MỘT CUỘC ĐỜI ĐÁNG SỐNG.epub",
+      "mime": "application/epub+zip",
+      "size": 1330126,
+      "modified": "2026-08-15T11:54:02.000Z",
+      "checksum": "e783380cb088e920c82a496ea7aae2e7",
+      "folder": false
+    },
+    {
+      "id": "1nhi1Xak89_3a5F17KQle6jUILnfb-AkB",
+      "parent_id": "17APsIzymeKSJ1OVw3LrWchO9UiUTvCwq",
+      "name": "THIẾT KẾ MỘT CUỘC ĐỜI ĐÁNG SỐNG.pdf",
+      "mime": "application/pdf",
+      "size": 2078402,
+      "modified": "2026-08-15T11:53:59.000Z",
+      "checksum": "7b93b16c6502cba9acb1c16075341fb1",
+      "folder": false
+    }
+  ]
+}

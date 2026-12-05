@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1Q7wfW_3GATL8KPOYjUBSAFaDgogrK7zR",
+  "page": 1,
+  "items": [
+    {
+      "id": "10DHTUZmSdqJseVowlfk0vMXUXus97_2e",
+      "parent_id": "1Q7wfW_3GATL8KPOYjUBSAFaDgogrK7zR",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 10251,
+      "modified": "2026-08-15T05:35:38.000Z",
+      "checksum": "c00711a67606515f5ae3aa08c7ab9477",
+      "folder": false
+    },
+    {
+      "id": "1sSu_V-F5tILnHtNMA7Gcr_PfwiXBfxE-",
+      "parent_id": "1Q7wfW_3GATL8KPOYjUBSAFaDgogrK7zR",
+      "name": "NGUỒN GỐC NHÃN HIỆU.epub",
+      "mime": "application/epub+zip",
+      "size": 1106939,
+      "modified": "2026-08-15T05:36:35.000Z",
+      "checksum": "1b7c9992dc55bb4f0bb282f1d2e77773",
+      "folder": false
+    },
+    {
+      "id": "1FHgj6BV2ZqOGH8Fa5fWmV_SduPN11JQc",
+      "parent_id": "1Q7wfW_3GATL8KPOYjUBSAFaDgogrK7zR",
+      "name": "NGUỒN GỐC NHÃN HIỆU.pdf",
+      "mime": "application/pdf",
+      "size": 2425641,
+      "modified": "2026-08-15T05:36:09.000Z",
+      "checksum": "46fbd3ca184b28508d87018afa850f74",
+      "folder": false
+    }
+  ]
+}

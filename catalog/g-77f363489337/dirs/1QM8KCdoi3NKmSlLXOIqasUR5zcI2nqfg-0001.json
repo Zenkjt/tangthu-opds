@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1QM8KCdoi3NKmSlLXOIqasUR5zcI2nqfg",
+  "page": 1,
+  "items": [
+    {
+      "id": "1pIHYCoh1p_T6x3TiPVg7vNuMTxyB8Pkc",
+      "parent_id": "1QM8KCdoi3NKmSlLXOIqasUR5zcI2nqfg",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 6285,
+      "modified": "2026-08-15T05:15:42.000Z",
+      "checksum": "9dd7ceb162dfb25037a38617923988fe",
+      "folder": false
+    },
+    {
+      "id": "13rBvlWlswvZaMZne98bAbVZVYaQZc7KI",
+      "parent_id": "1QM8KCdoi3NKmSlLXOIqasUR5zcI2nqfg",
+      "name": "LỢI THẾ CẠNH TRANH QUỐC GIA.epub",
+      "mime": "application/epub+zip",
+      "size": 1296483,
+      "modified": "2026-08-15T05:16:32.000Z",
+      "checksum": "5549d912cdef7594ac4923123e00b9fa",
+      "folder": false
+    },
+    {
+      "id": "1auSlgodCncuDI0_V4w2OvAMfRH3o_AHe",
+      "parent_id": "1QM8KCdoi3NKmSlLXOIqasUR5zcI2nqfg",
+      "name": "LỢI THẾ CẠNH TRANH QUỐC GIA.pdf",
+      "mime": "application/pdf",
+      "size": 5848260,
+      "modified": "2026-08-15T05:16:20.000Z",
+      "checksum": "65e6cae855ccadc798acb998618b9a05",
+      "folder": false
+    }
+  ]
+}

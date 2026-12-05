@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1_S3Crptoot5aFJtyjEszpAkuWLdMWdqL",
+  "page": 1,
+  "items": [
+    {
+      "id": "1QPkRgWDfSMb3ZcU6YEzDWrm-b3wzrFBK",
+      "parent_id": "1_S3Crptoot5aFJtyjEszpAkuWLdMWdqL",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1412,
+      "modified": "2026-08-15T04:48:46.000Z",
+      "checksum": "56cc50fa6535eb404dca9165986fe20f",
+      "folder": false
+    },
+    {
+      "id": "1fRnGZ2FuJs76cniaATg3JDQT8nibWBrK",
+      "parent_id": "1_S3Crptoot5aFJtyjEszpAkuWLdMWdqL",
+      "name": "GƯƠNG HY SINH.epub",
+      "mime": "application/epub+zip",
+      "size": 566092,
+      "modified": "2026-08-15T04:48:55.000Z",
+      "checksum": "8e53e7ab9b55b99b516aaac3487f61f5",
+      "folder": false
+    },
+    {
+      "id": "1GN41S4Dy0M_WIIkV2Nwx-B0uyI_4b1O_",
+      "parent_id": "1_S3Crptoot5aFJtyjEszpAkuWLdMWdqL",
+      "name": "GƯƠNG HY SINH.pdf",
+      "mime": "application/pdf",
+      "size": 819591,
+      "modified": "2026-08-15T04:48:52.000Z",
+      "checksum": "95c4f8cc05029c270425cf1c748a5707",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1YGYibRf6verhsCjw5UePuW7J9Wuv_BRG",
+  "page": 1,
+  "items": [
+    {
+      "id": "1zZ5U-J7AaQsnKVfhN8WhD9MD67pvfCUB",
+      "parent_id": "1YGYibRf6verhsCjw5UePuW7J9Wuv_BRG",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3367,
+      "modified": "2026-08-15T14:55:24.000Z",
+      "checksum": "ea5195bd05dcd48deebebd01e3f8baf2",
+      "folder": false
+    },
+    {
+      "id": "1Dc8CUMIJGOxW7DFhd8Lc82k_nvc2nYTb",
+      "parent_id": "1YGYibRf6verhsCjw5UePuW7J9Wuv_BRG",
+      "name": "PHI KIẾM VẤN ĐẠO.epub",
+      "mime": "application/epub+zip",
+      "size": 1496645,
+      "modified": "2026-08-15T14:55:41.000Z",
+      "checksum": "6a1ac4248007bb65b2c06c7a4a607341",
+      "folder": false
+    },
+    {
+      "id": "1X8QE2ZykUppc3BA_0q9LOVjk-2MAp7ai",
+      "parent_id": "1YGYibRf6verhsCjw5UePuW7J9Wuv_BRG",
+      "name": "PHI KIẾM VẤN ĐẠO.pdf",
+      "mime": "application/pdf",
+      "size": 5992242,
+      "modified": "2026-08-15T14:55:37.000Z",
+      "checksum": "6b11a7e9a98e49b1c3e530739e716cc0",
+      "folder": false
+    }
+  ]
+}

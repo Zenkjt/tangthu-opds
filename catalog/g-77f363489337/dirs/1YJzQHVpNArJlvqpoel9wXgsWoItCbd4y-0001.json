@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1YJzQHVpNArJlvqpoel9wXgsWoItCbd4y",
+  "page": 1,
+  "items": [
+    {
+      "id": "1osaZTL_tgOi3e3WTWbvLLp-jW-izFqta",
+      "parent_id": "1YJzQHVpNArJlvqpoel9wXgsWoItCbd4y",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 394,
+      "modified": "2026-08-15T04:54:09.000Z",
+      "checksum": "616a26ee63668ece54527bddb0bcf7f5",
+      "folder": false
+    },
+    {
+      "id": "1iBSnPJrVg520DvR5umjPu2n74RhlOViT",
+      "parent_id": "1YJzQHVpNArJlvqpoel9wXgsWoItCbd4y",
+      "name": "NHÀ VĂN NỮ - TRẦN THÙY MAI.epub",
+      "mime": "application/epub+zip",
+      "size": 219236,
+      "modified": "2026-08-15T04:54:18.000Z",
+      "checksum": "0ecc1fa789f459473f4e4863a2b23dc3",
+      "folder": false
+    },
+    {
+      "id": "1Rm0FuFhCMZQkdUbXY9GFRDSO9GMxv0LA",
+      "parent_id": "1YJzQHVpNArJlvqpoel9wXgsWoItCbd4y",
+      "name": "NHÀ VĂN NỮ - TRẦN THÙY MAI.pdf",
+      "mime": "application/pdf",
+      "size": 86436,
+      "modified": "2026-08-15T04:54:14.000Z",
+      "checksum": "1e762e046ed83fb82a1cb1150eae919c",
+      "folder": false
+    }
+  ]
+}

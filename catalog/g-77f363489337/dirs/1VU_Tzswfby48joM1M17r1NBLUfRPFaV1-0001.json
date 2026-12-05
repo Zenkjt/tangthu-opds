@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1VU_Tzswfby48joM1M17r1NBLUfRPFaV1",
+  "page": 1,
+  "items": [
+    {
+      "id": "1MdSvowOMwhfIeBl4fk8rc5sokY8BDEYl",
+      "parent_id": "1VU_Tzswfby48joM1M17r1NBLUfRPFaV1",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2792,
+      "modified": "2026-08-15T11:52:40.000Z",
+      "checksum": "e7ffebba455c0a23e6605dcaa6ef73a3",
+      "folder": false
+    },
+    {
+      "id": "1DtxA4M7goQiEVPv6r0OKNgU_hvuITXr0",
+      "parent_id": "1VU_Tzswfby48joM1M17r1NBLUfRPFaV1",
+      "name": "TỬ TẾ ĐÁNG GIÁ BAO NHIÊU.epub",
+      "mime": "application/epub+zip",
+      "size": 603673,
+      "modified": "2026-08-15T11:53:23.000Z",
+      "checksum": "5c8025732829efeeb108934879af29a9",
+      "folder": false
+    },
+    {
+      "id": "1LXBHEAtGCg_kcsufJRsuFeeLfoF8SpY1",
+      "parent_id": "1VU_Tzswfby48joM1M17r1NBLUfRPFaV1",
+      "name": "TỬ TẾ ĐÁNG GIÁ BAO NHIÊU.pdf",
+      "mime": "application/pdf",
+      "size": 747582,
+      "modified": "2026-08-15T11:53:12.000Z",
+      "checksum": "a1a83d2b667e320e2273b6ebddcbb95b",
+      "folder": false
+    }
+  ]
+}

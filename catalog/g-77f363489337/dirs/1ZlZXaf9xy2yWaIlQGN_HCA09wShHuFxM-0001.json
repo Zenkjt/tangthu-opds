@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1ZlZXaf9xy2yWaIlQGN_HCA09wShHuFxM",
+  "page": 1,
+  "items": [
+    {
+      "id": "1biH6Hoi2UTCNShb871Ey65Bs9sdLr1iT",
+      "parent_id": "1ZlZXaf9xy2yWaIlQGN_HCA09wShHuFxM",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 11396,
+      "modified": "2026-08-15T04:31:51.000Z",
+      "checksum": "89278773d66da806ecb798bf2349f9bd",
+      "folder": false
+    },
+    {
+      "id": "1ABpeiLy0y1YOT7q3qUzdWlm7t6ey8I3a",
+      "parent_id": "1ZlZXaf9xy2yWaIlQGN_HCA09wShHuFxM",
+      "name": "LỊCH SỬ TÔN GIÁO NHẬT BẢN.epub",
+      "mime": "application/epub+zip",
+      "size": 646904,
+      "modified": "2026-08-15T04:31:59.000Z",
+      "checksum": "2c2759e482d1c78202ae8f3c9abb6f6e",
+      "folder": false
+    },
+    {
+      "id": "1nd4FcLLp2YVza6iouDhDkX8TS-E78dJr",
+      "parent_id": "1ZlZXaf9xy2yWaIlQGN_HCA09wShHuFxM",
+      "name": "LỊCH SỬ TÔN GIÁO NHẬT BẢN.pdf",
+      "mime": "application/pdf",
+      "size": 1421664,
+      "modified": "2026-08-15T04:31:56.000Z",
+      "checksum": "5814b3b96a9682bcdaa47a0d05a76ff5",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1n6E2SYn8PlqBu2hyajieHM1xDAxG2Wmz",
+  "page": 1,
+  "items": [
+    {
+      "id": "1Gd8EXl48wnWGtst4eJdANqOuaINnBbyc",
+      "parent_id": "1n6E2SYn8PlqBu2hyajieHM1xDAxG2Wmz",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 10452,
+      "modified": "2026-08-15T05:20:58.000Z",
+      "checksum": "e94f6a715ff481f0af286995ffe222ba",
+      "folder": false
+    },
+    {
+      "id": "1VKmtSYqtRcgcyEoMf64uFXIWnV8ij3so",
+      "parent_id": "1n6E2SYn8PlqBu2hyajieHM1xDAxG2Wmz",
+      "name": "GIẤC MƠ HÓA RỒNG.epub",
+      "mime": "application/epub+zip",
+      "size": 638469,
+      "modified": "2026-08-15T05:21:06.000Z",
+      "checksum": "e25ecf3f876cde798b888c8be1c06836",
+      "folder": false
+    },
+    {
+      "id": "1yat05hPawHTU4Eef5LzAoa6sjfR0vSM3",
+      "parent_id": "1n6E2SYn8PlqBu2hyajieHM1xDAxG2Wmz",
+      "name": "GIẤC MƠ HÓA RỒNG.pdf",
+      "mime": "application/pdf",
+      "size": 1855166,
+      "modified": "2026-08-15T05:21:03.000Z",
+      "checksum": "6c53e2c7945c32a1409b879b93873a3e",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1ILmeDDcp8HyLf4LIVRfqCcoO4s8hOY5L",
+  "page": 1,
+  "items": [
+    {
+      "id": "1LJvF9udJcxSYdCFwh5EjUlOUX2aLmT2Y",
+      "parent_id": "1ILmeDDcp8HyLf4LIVRfqCcoO4s8hOY5L",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2454,
+      "modified": "2026-08-15T05:19:58.000Z",
+      "checksum": "ea5e9ad1f6962c569748ef12f9912f01",
+      "folder": false
+    },
+    {
+      "id": "1yqCaVf9tGOrjE4yqxjlaDJyab8HzSA-S",
+      "parent_id": "1ILmeDDcp8HyLf4LIVRfqCcoO4s8hOY5L",
+      "name": "KINH DOANH NHƯ MỘT CUỘC CHƠI.epub",
+      "mime": "application/epub+zip",
+      "size": 466566,
+      "modified": "2026-08-15T05:20:05.000Z",
+      "checksum": "30f9d7e969332d01025331eea29d0a72",
+      "folder": false
+    },
+    {
+      "id": "1TtrP91Sifaef5D12r8GWlgER8EjO3QgU",
+      "parent_id": "1ILmeDDcp8HyLf4LIVRfqCcoO4s8hOY5L",
+      "name": "KINH DOANH NHƯ MỘT CUỘC CHƠI.pdf",
+      "mime": "application/pdf",
+      "size": 1392683,
+      "modified": "2026-08-15T05:20:03.000Z",
+      "checksum": "1395f09150f6ff6a9abc6891ce73dd7d",
+      "folder": false
+    }
+  ]
+}

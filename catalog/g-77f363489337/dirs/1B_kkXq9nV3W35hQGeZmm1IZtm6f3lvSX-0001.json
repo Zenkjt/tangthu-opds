@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1B_kkXq9nV3W35hQGeZmm1IZtm6f3lvSX",
+  "page": 1,
+  "items": [
+    {
+      "id": "1PoOkmU6Qxjfwfa8tojQ7LFqqnGKWl2vN",
+      "parent_id": "1B_kkXq9nV3W35hQGeZmm1IZtm6f3lvSX",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 10756,
+      "modified": "2026-08-15T12:07:43.000Z",
+      "checksum": "0bdfb358de7b3fda266a096d5ac3455b",
+      "folder": false
+    },
+    {
+      "id": "1ME1myZnI4OgCNz1YUndWambL4ka6j1e_",
+      "parent_id": "1B_kkXq9nV3W35hQGeZmm1IZtm6f3lvSX",
+      "name": "TỨ ĐẠI PHÁP KINH.epub",
+      "mime": "application/epub+zip",
+      "size": 341903,
+      "modified": "2026-08-15T12:07:49.000Z",
+      "checksum": "c42f1f64845f4eb7244e91fd26007213",
+      "folder": false
+    },
+    {
+      "id": "1qz3WFqVW9kBwiKnDsTSGHkA6afdSGgP1",
+      "parent_id": "1B_kkXq9nV3W35hQGeZmm1IZtm6f3lvSX",
+      "name": "TỨ ĐẠI PHÁP KINH.pdf",
+      "mime": "application/pdf",
+      "size": 556718,
+      "modified": "2026-08-15T12:07:46.000Z",
+      "checksum": "97ee24f178b70e38c1bba2d63014819c",
+      "folder": false
+    }
+  ]
+}

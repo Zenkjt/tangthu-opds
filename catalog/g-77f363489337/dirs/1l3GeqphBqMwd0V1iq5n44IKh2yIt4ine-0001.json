@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1l3GeqphBqMwd0V1iq5n44IKh2yIt4ine",
+  "page": 1,
+  "items": [
+    {
+      "id": "1ix3PbljWStE_hzmIxtj_IEFC45vGjMTh",
+      "parent_id": "1l3GeqphBqMwd0V1iq5n44IKh2yIt4ine",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2352,
+      "modified": "2026-08-15T11:51:16.000Z",
+      "checksum": "3e705776e49e0fa2afc6b3bdfc14ca99",
+      "folder": false
+    },
+    {
+      "id": "1e5NE0HDcwQah8V22dBs8VJWOs6Drnoe8",
+      "parent_id": "1l3GeqphBqMwd0V1iq5n44IKh2yIt4ine",
+      "name": "NÂNG CAO SỨC MẠNH TINH THẦN.epub",
+      "mime": "application/epub+zip",
+      "size": 887987,
+      "modified": "2026-08-15T11:51:23.000Z",
+      "checksum": "80ffa814ca13bb4b108b37f36df39c86",
+      "folder": false
+    },
+    {
+      "id": "1SGF5__YFW6PbzLVeVGAKEVTv83vn3S7-",
+      "parent_id": "1l3GeqphBqMwd0V1iq5n44IKh2yIt4ine",
+      "name": "NÂNG CAO SỨC MẠNH TINH THẦN.pdf",
+      "mime": "application/pdf",
+      "size": 1126027,
+      "modified": "2026-08-15T11:51:20.000Z",
+      "checksum": "f71287b5bfedc99938c5c4a5418856e4",
+      "folder": false
+    }
+  ]
+}

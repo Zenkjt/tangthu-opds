@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1mzQ2ILLVkBo5TV0_jnHzdaVUTAfajrzl",
+  "page": 1,
+  "items": [
+    {
+      "id": "1j_qWKR2ufO7L7fCqY2Oj1nQOCgVBsZi0",
+      "parent_id": "1mzQ2ILLVkBo5TV0_jnHzdaVUTAfajrzl",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1003,
+      "modified": "2026-08-15T04:48:42.000Z",
+      "checksum": "617ea291943559603fe01bf37654badf",
+      "folder": false
+    },
+    {
+      "id": "1exNF549v8gK6qUq8Pq67Y5g6M03L-uWR",
+      "parent_id": "1mzQ2ILLVkBo5TV0_jnHzdaVUTAfajrzl",
+      "name": "LƯỢC SỬ ĐỜI TÔI.epub",
+      "mime": "application/epub+zip",
+      "size": 1745896,
+      "modified": "2026-08-15T04:48:51.000Z",
+      "checksum": "e86af723a01af5c082143bd73ec9199a",
+      "folder": false
+    },
+    {
+      "id": "1_HRNzMoHJsd7l1_UU-V_40EMv3RUXZgk",
+      "parent_id": "1mzQ2ILLVkBo5TV0_jnHzdaVUTAfajrzl",
+      "name": "LƯỢC SỬ ĐỜI TÔI.pdf",
+      "mime": "application/pdf",
+      "size": 2030398,
+      "modified": "2026-08-15T04:48:48.000Z",
+      "checksum": "4a6211aaec66ae7af36c0f6594bf09f3",
+      "folder": false
+    }
+  ]
+}

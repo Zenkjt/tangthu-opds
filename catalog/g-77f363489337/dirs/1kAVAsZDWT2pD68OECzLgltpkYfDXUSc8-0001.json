@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1kAVAsZDWT2pD68OECzLgltpkYfDXUSc8",
+  "page": 1,
+  "items": [
+    {
+      "id": "1YnE3BHf8Ero5unqUVtcxXmdQNDn6XUX8",
+      "parent_id": "1kAVAsZDWT2pD68OECzLgltpkYfDXUSc8",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4108,
+      "modified": "2026-08-15T11:42:08.000Z",
+      "checksum": "21aeaa9508adb8a0bf844d658c0a67ad",
+      "folder": false
+    },
+    {
+      "id": "1vrk8o48vXmQZrr3cd40P9cH5aeQ8CZNI",
+      "parent_id": "1kAVAsZDWT2pD68OECzLgltpkYfDXUSc8",
+      "name": "MINH TRIẾT TRONG ĐỜI SỐNG.epub",
+      "mime": "application/epub+zip",
+      "size": 473823,
+      "modified": "2026-08-15T11:42:26.000Z",
+      "checksum": "6f1b16ba19050df2f70ce11ceb6240e1",
+      "folder": false
+    },
+    {
+      "id": "1SYXVpiC0P8aLaHyLHbTQ1P1QHS_w3WCa",
+      "parent_id": "1kAVAsZDWT2pD68OECzLgltpkYfDXUSc8",
+      "name": "MINH TRIẾT TRONG ĐỜI SỐNG.pdf",
+      "mime": "application/pdf",
+      "size": 1231573,
+      "modified": "2026-08-15T11:42:20.000Z",
+      "checksum": "e6f5ab2f0c8857d0b23db9f454558822",
+      "folder": false
+    }
+  ]
+}

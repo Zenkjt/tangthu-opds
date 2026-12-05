@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1ewL5CV3-fTVexJMyGr6VXTDcJmjCi98a",
+  "page": 1,
+  "items": [
+    {
+      "id": "1GJB1w4J7v2f5PcRSt29Mo98w6q6TekEe",
+      "parent_id": "1ewL5CV3-fTVexJMyGr6VXTDcJmjCi98a",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4111,
+      "modified": "2026-08-15T05:36:47.000Z",
+      "checksum": "a2d2748154d9dbb3685f751e348a241b",
+      "folder": false
+    },
+    {
+      "id": "1Iz1F_ggPepxK5YMo_e8D0eY-ZKzOrwAk",
+      "parent_id": "1ewL5CV3-fTVexJMyGr6VXTDcJmjCi98a",
+      "name": "NGHỆ THUẬT CHINH PHỤC KHÁCH HÀNG.epub",
+      "mime": "application/epub+zip",
+      "size": 475790,
+      "modified": "2026-08-15T05:37:07.000Z",
+      "checksum": "829da628747232086e741055080a70c9",
+      "folder": false
+    },
+    {
+      "id": "1X0IQiwj-BU3EPqv24tyRf5eZ_xktq7Lh",
+      "parent_id": "1ewL5CV3-fTVexJMyGr6VXTDcJmjCi98a",
+      "name": "NGHỆ THUẬT CHINH PHỤC KHÁCH HÀNG.pdf",
+      "mime": "application/pdf",
+      "size": 1872931,
+      "modified": "2026-08-15T05:37:05.000Z",
+      "checksum": "aa653929925fcc27fd7561cbbbea0d5d",
+      "folder": false
+    }
+  ]
+}

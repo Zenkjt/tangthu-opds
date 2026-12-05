@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1kyyNnCJ2FB1oHJRILa0Cz6KRW10-gMIK",
+  "page": 1,
+  "items": [
+    {
+      "id": "1cXa62anGuySVMK1xs6g17eyGUU5Z7hTs",
+      "parent_id": "1kyyNnCJ2FB1oHJRILa0Cz6KRW10-gMIK",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4849,
+      "modified": "2026-08-15T11:57:48.000Z",
+      "checksum": "292ed553942097fd8cb168040bd47907",
+      "folder": false
+    },
+    {
+      "id": "1xy-GsWfIVQSe9UaSu5QPPStJwSaR9p-Z",
+      "parent_id": "1kyyNnCJ2FB1oHJRILa0Cz6KRW10-gMIK",
+      "name": "TỰ CHỮA LÀNH.epub",
+      "mime": "application/epub+zip",
+      "size": 1339675,
+      "modified": "2026-08-15T11:57:54.000Z",
+      "checksum": "b716aedcf124a11f124aab6b39431f16",
+      "folder": false
+    },
+    {
+      "id": "14ge5BTrb3RhvtskJSYdPAOc-2QcF0q3M",
+      "parent_id": "1kyyNnCJ2FB1oHJRILa0Cz6KRW10-gMIK",
+      "name": "TỰ CHỮA LÀNH.pdf",
+      "mime": "application/pdf",
+      "size": 1582870,
+      "modified": "2026-08-15T11:57:52.000Z",
+      "checksum": "a4da4bbeb0cdd38b21d942fe68be7408",
+      "folder": false
+    }
+  ]
+}

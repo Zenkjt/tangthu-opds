@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1W3fkvTOw48FrFDzWsAQxjUgLLpxv5gbk",
+  "page": 1,
+  "items": [
+    {
+      "id": "1vB3nl6ceiAbZdOSn1nN8itMznli4f3iC",
+      "parent_id": "1W3fkvTOw48FrFDzWsAQxjUgLLpxv5gbk",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2155,
+      "modified": "2026-08-15T12:05:40.000Z",
+      "checksum": "4bcd7900386805f00ae010b8f68c4024",
+      "folder": false
+    },
+    {
+      "id": "14GiydwFbgS6jy_msRExJwgNB6kYYRSV5",
+      "parent_id": "1W3fkvTOw48FrFDzWsAQxjUgLLpxv5gbk",
+      "name": "NHỊN ĂN HỢP LÝ.epub",
+      "mime": "application/epub+zip",
+      "size": 870825,
+      "modified": "2026-08-15T12:06:32.000Z",
+      "checksum": "cdff5110fe5e6d0fb89070576a418a91",
+      "folder": false
+    },
+    {
+      "id": "1o2VAAWePm30K_nmMG8FsxwscGK0dkkpb",
+      "parent_id": "1W3fkvTOw48FrFDzWsAQxjUgLLpxv5gbk",
+      "name": "NHỊN ĂN HỢP LÝ.pdf",
+      "mime": "application/pdf",
+      "size": 967251,
+      "modified": "2026-08-15T12:05:54.000Z",
+      "checksum": "4fc90b16a112cddd0b7fbc81dd4f3e75",
+      "folder": false
+    }
+  ]
+}

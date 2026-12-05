@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1znucJ9LVzggo8u2QBMvwhV37KbSFHlzN",
+  "page": 1,
+  "items": [
+    {
+      "id": "1yDk1w6IrchXqtpnJR6dsA3mDqSUArrnN",
+      "parent_id": "1znucJ9LVzggo8u2QBMvwhV37KbSFHlzN",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3786,
+      "modified": "2026-08-15T05:19:31.000Z",
+      "checksum": "c2946798039d2f96d22d899e23a83da1",
+      "folder": false
+    },
+    {
+      "id": "1UncXoGyKzFfg2bG018lPzYBa4K28llS-",
+      "parent_id": "1znucJ9LVzggo8u2QBMvwhV37KbSFHlzN",
+      "name": "MÃ VÂN GIÀY VẢI.epub",
+      "mime": "application/epub+zip",
+      "size": 758752,
+      "modified": "2026-08-15T05:19:38.000Z",
+      "checksum": "bc7e4c4275060972d349dd0e6c8fc5d6",
+      "folder": false
+    },
+    {
+      "id": "1VM5MJXIup3PPQraorV3y5Zir1qlrH8hm",
+      "parent_id": "1znucJ9LVzggo8u2QBMvwhV37KbSFHlzN",
+      "name": "MÃ VÂN GIÀY VẢI.pdf",
+      "mime": "application/pdf",
+      "size": 1985441,
+      "modified": "2026-08-15T05:19:35.000Z",
+      "checksum": "6c6beabb3d6c1c6e8b35680ef956b4dd",
+      "folder": false
+    }
+  ]
+}

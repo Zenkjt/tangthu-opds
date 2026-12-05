@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1MSJGp9KyxI9rXrMwi8VeM08oJPx8EBO-",
+  "page": 1,
+  "items": [
+    {
+      "id": "1uY5Czh4p_99v3CMaNb97H1hcmqofXuAK",
+      "parent_id": "1MSJGp9KyxI9rXrMwi8VeM08oJPx8EBO-",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 955,
+      "modified": "2026-08-15T12:00:51.000Z",
+      "checksum": "e264581a4d4e86ba2f7cb4a980fa3e0d",
+      "folder": false
+    },
+    {
+      "id": "1EaALCIiVfmannrPQS9A2RbRshpcsWUhW",
+      "parent_id": "1MSJGp9KyxI9rXrMwi8VeM08oJPx8EBO-",
+      "name": "TÔI GIẢI MÃ TÔI.epub",
+      "mime": "application/epub+zip",
+      "size": 296836,
+      "modified": "2026-08-15T12:00:58.000Z",
+      "checksum": "34d4f8f2d1b30c885549031e5fdbf80c",
+      "folder": false
+    },
+    {
+      "id": "1_JV14N2LTxAtz8omiLcU7mZ0o1XDIRDv",
+      "parent_id": "1MSJGp9KyxI9rXrMwi8VeM08oJPx8EBO-",
+      "name": "TÔI GIẢI MÃ TÔI.pdf",
+      "mime": "application/pdf",
+      "size": 445517,
+      "modified": "2026-08-15T12:00:55.000Z",
+      "checksum": "0f03ce77e3a775c2af010f704645daad",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1-boMVtPynLq06hKVevnUfRooIDbmq4-c",
+  "page": 1,
+  "items": [
+    {
+      "id": "1qCz5Jqg_u_PnPCxgF9dG1pXXJ7u0Zr76",
+      "parent_id": "1-boMVtPynLq06hKVevnUfRooIDbmq4-c",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4170,
+      "modified": "2026-08-15T11:34:58.000Z",
+      "checksum": "6a61202d63875e97c48d0fd4f380badd",
+      "folder": false
+    },
+    {
+      "id": "1mL5gfXIwH7oFJHx4XLMzLpICQ6tycFmt",
+      "parent_id": "1-boMVtPynLq06hKVevnUfRooIDbmq4-c",
+      "name": "THIỀN THỰC HÀNH.epub",
+      "mime": "application/epub+zip",
+      "size": 1878055,
+      "modified": "2026-08-15T11:35:05.000Z",
+      "checksum": "411703c57b10551ae5099842c44247ab",
+      "folder": false
+    },
+    {
+      "id": "1TlRbnqdqDymdNdL-qQD7qKZKhYdlFRSW",
+      "parent_id": "1-boMVtPynLq06hKVevnUfRooIDbmq4-c",
+      "name": "THIỀN THỰC HÀNH.pdf",
+      "mime": "application/pdf",
+      "size": 1382113,
+      "modified": "2026-08-15T11:35:02.000Z",
+      "checksum": "1d44559cf7810096e16b9112317730ff",
+      "folder": false
+    }
+  ]
+}

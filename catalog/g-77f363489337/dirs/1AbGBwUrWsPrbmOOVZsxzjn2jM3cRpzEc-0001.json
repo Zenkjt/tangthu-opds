@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1AbGBwUrWsPrbmOOVZsxzjn2jM3cRpzEc",
+  "page": 1,
+  "items": [
+    {
+      "id": "1jPrS1iL6h5l_W1ES8XDybJKLsg1Bcfos",
+      "parent_id": "1AbGBwUrWsPrbmOOVZsxzjn2jM3cRpzEc",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1092,
+      "modified": "2026-08-15T05:12:43.000Z",
+      "checksum": "119acdeb2778e0d4a8a43e97f9803961",
+      "folder": false
+    },
+    {
+      "id": "15NoTzNKwTuDJi-W5Qjd5QgpgLHiSrf9W",
+      "parent_id": "1AbGBwUrWsPrbmOOVZsxzjn2jM3cRpzEc",
+      "name": "TỈNH THỨC TRONG CÔNG VIỆC.epub",
+      "mime": "application/epub+zip",
+      "size": 6737812,
+      "modified": "2026-08-15T05:12:52.000Z",
+      "checksum": "0daac786ec5bf3798f35dca846ee41d9",
+      "folder": false
+    },
+    {
+      "id": "1Do5l960mmZb_5cO0Wnmgtr_1Z8Cr0dlu",
+      "parent_id": "1AbGBwUrWsPrbmOOVZsxzjn2jM3cRpzEc",
+      "name": "TỈNH THỨC TRONG CÔNG VIỆC.pdf",
+      "mime": "application/pdf",
+      "size": 1657120,
+      "modified": "2026-08-15T05:12:47.000Z",
+      "checksum": "6e4c4806a255ce3860ca3006a72ff759",
+      "folder": false
+    }
+  ]
+}

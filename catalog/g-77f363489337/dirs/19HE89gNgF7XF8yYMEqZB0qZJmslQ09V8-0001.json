@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "19HE89gNgF7XF8yYMEqZB0qZJmslQ09V8",
+  "page": 1,
+  "items": [
+    {
+      "id": "1h8A0ekOYCiZgc4ezBGtZrkr2nh1GZEoJ",
+      "parent_id": "19HE89gNgF7XF8yYMEqZB0qZJmslQ09V8",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 20012,
+      "modified": "2026-08-15T04:50:58.000Z",
+      "checksum": "1db528efd05cf57207090b986558cb40",
+      "folder": false
+    },
+    {
+      "id": "1SsWWA2BnBbN2nQYV2gHN6q6OudNhOClY",
+      "parent_id": "19HE89gNgF7XF8yYMEqZB0qZJmslQ09V8",
+      "name": "ĐỜI TƯ MAO TRẠCH ĐÔNG.epub",
+      "mime": "application/epub+zip",
+      "size": 810102,
+      "modified": "2026-08-15T04:51:08.000Z",
+      "checksum": "453bfaf945b6ee73b933f22463c443e3",
+      "folder": false
+    },
+    {
+      "id": "1oqldt4KG_Co9a6r_1Apj0RUcbvMWQdaC",
+      "parent_id": "19HE89gNgF7XF8yYMEqZB0qZJmslQ09V8",
+      "name": "ĐỜI TƯ MAO TRẠCH ĐÔNG.pdf",
+      "mime": "application/pdf",
+      "size": 2890729,
+      "modified": "2026-08-15T04:51:06.000Z",
+      "checksum": "eae504e32743c82ddc2ba4cfda44f3bf",
+      "folder": false
+    }
+  ]
+}

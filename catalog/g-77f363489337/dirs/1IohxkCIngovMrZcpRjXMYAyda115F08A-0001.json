@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1IohxkCIngovMrZcpRjXMYAyda115F08A",
+  "page": 1,
+  "items": [
+    {
+      "id": "1qIMX2euF4FtMRc8olh90wmOaMpnB8G2o",
+      "parent_id": "1IohxkCIngovMrZcpRjXMYAyda115F08A",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3167,
+      "modified": "2026-08-15T14:55:36.000Z",
+      "checksum": "3939ec9e9014cce8f7e4355f1e83392f",
+      "folder": false
+    },
+    {
+      "id": "1qB1npkcjfALEtpMouHuTS3Dz-IGO6xb3",
+      "parent_id": "1IohxkCIngovMrZcpRjXMYAyda115F08A",
+      "name": "NGỘ ĐỘC SÁCH.epub",
+      "mime": "application/epub+zip",
+      "size": 486281,
+      "modified": "2026-08-15T14:55:42.000Z",
+      "checksum": "4aaa561330945fedf48a955e05f6740f",
+      "folder": false
+    },
+    {
+      "id": "1pwdn_XC73RckESoJ1LZI50SqzNh8mZqT",
+      "parent_id": "1IohxkCIngovMrZcpRjXMYAyda115F08A",
+      "name": "NGỘ ĐỘC SÁCH.pdf",
+      "mime": "application/pdf",
+      "size": 375761,
+      "modified": "2026-08-15T14:55:40.000Z",
+      "checksum": "e56849d71647ecd0b2d43e4ed7a472d2",
+      "folder": false
+    }
+  ]
+}

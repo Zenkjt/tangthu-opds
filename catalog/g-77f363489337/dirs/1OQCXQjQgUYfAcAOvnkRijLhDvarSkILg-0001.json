@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1OQCXQjQgUYfAcAOvnkRijLhDvarSkILg",
+  "page": 1,
+  "items": [
+    {
+      "id": "1XBXIsfLnSKUr-pbhEMElmglYHjW3Ddtr",
+      "parent_id": "1OQCXQjQgUYfAcAOvnkRijLhDvarSkILg",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2939,
+      "modified": "2026-08-15T04:41:17.000Z",
+      "checksum": "e3d595a2864e71515fb6b81a5b330483",
+      "folder": false
+    },
+    {
+      "id": "1SC3jBvMxCVHWp3W_dThB-zsF1SXAR1YR",
+      "parent_id": "1OQCXQjQgUYfAcAOvnkRijLhDvarSkILg",
+      "name": "TÀO THÁO.epub",
+      "mime": "application/epub+zip",
+      "size": 864352,
+      "modified": "2026-08-15T04:41:26.000Z",
+      "checksum": "1849abc2fadad539b32d5ca58acd9bfb",
+      "folder": false
+    },
+    {
+      "id": "1b4VLn3yVU2VuElhWS4Fx16q7OhdNAkZA",
+      "parent_id": "1OQCXQjQgUYfAcAOvnkRijLhDvarSkILg",
+      "name": "TÀO THÁO.pdf",
+      "mime": "application/pdf",
+      "size": 1349892,
+      "modified": "2026-08-15T04:41:24.000Z",
+      "checksum": "78b16a91d80d73e5e82ee679f849f052",
+      "folder": false
+    }
+  ]
+}

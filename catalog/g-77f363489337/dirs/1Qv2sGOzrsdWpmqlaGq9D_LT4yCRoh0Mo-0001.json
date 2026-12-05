@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1Qv2sGOzrsdWpmqlaGq9D_LT4yCRoh0Mo",
+  "page": 1,
+  "items": [
+    {
+      "id": "1NMwkaisU79vRsgoZiXAiY52HjBwzSKTP",
+      "parent_id": "1Qv2sGOzrsdWpmqlaGq9D_LT4yCRoh0Mo",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3537,
+      "modified": "2026-08-15T11:50:43.000Z",
+      "checksum": "a81427ace54ac8222f260b048d461ed9",
+      "folder": false
+    },
+    {
+      "id": "11bttq4rI_SZQduBkz0Pkuy_tpl76xDDL",
+      "parent_id": "1Qv2sGOzrsdWpmqlaGq9D_LT4yCRoh0Mo",
+      "name": "TUỔI TRẺ KHÔNG BAO GIỜ QUAY LẠI.epub",
+      "mime": "application/epub+zip",
+      "size": 440237,
+      "modified": "2026-08-15T11:50:50.000Z",
+      "checksum": "9408e7f3cc7af45725c4fe65eb281695",
+      "folder": false
+    },
+    {
+      "id": "1oLcoVGs93IE1I8pmrNoASM8TWt8TAq6F",
+      "parent_id": "1Qv2sGOzrsdWpmqlaGq9D_LT4yCRoh0Mo",
+      "name": "TUỔI TRẺ KHÔNG BAO GIỜ QUAY LẠI.pdf",
+      "mime": "application/pdf",
+      "size": 2904528,
+      "modified": "2026-08-15T11:50:47.000Z",
+      "checksum": "dc750da639db7e6ab487de82453915fa",
+      "folder": false
+    }
+  ]
+}

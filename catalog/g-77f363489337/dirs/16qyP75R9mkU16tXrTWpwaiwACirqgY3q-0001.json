@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "16qyP75R9mkU16tXrTWpwaiwACirqgY3q",
+  "page": 1,
+  "items": [
+    {
+      "id": "1RS0RauxzFbQ2-6gBBLMFQv1-aAaKj9eT",
+      "parent_id": "16qyP75R9mkU16tXrTWpwaiwACirqgY3q",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2064,
+      "modified": "2026-08-15T04:52:51.000Z",
+      "checksum": "d8c451c130c088db3f96f03e3479e32e",
+      "folder": false
+    },
+    {
+      "id": "1LABhXd7eQSqBQqBqEmxXnJBQdReSFPuL",
+      "parent_id": "16qyP75R9mkU16tXrTWpwaiwACirqgY3q",
+      "name": "NGUYỄN TRÃI.epub",
+      "mime": "application/epub+zip",
+      "size": 86029,
+      "modified": "2026-08-15T04:52:58.000Z",
+      "checksum": "5794333abd0d94fb651900cda5de2f60",
+      "folder": false
+    },
+    {
+      "id": "1k801T1GPboa3hv2fABT8uuR0CRDohzyi",
+      "parent_id": "16qyP75R9mkU16tXrTWpwaiwACirqgY3q",
+      "name": "NGUYỄN TRÃI.pdf",
+      "mime": "application/pdf",
+      "size": 127418,
+      "modified": "2026-08-15T04:52:55.000Z",
+      "checksum": "484ccd3e79049747c5d0275f13514004",
+      "folder": false
+    }
+  ]
+}

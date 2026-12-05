@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1l-XS_YaETtyT3LRXJeH9sqgwUlOHAcHF",
+  "page": 1,
+  "items": [
+    {
+      "id": "1lD8djpPF5n8dLKEfq3SWsmo1NnU2O-bU",
+      "parent_id": "1l-XS_YaETtyT3LRXJeH9sqgwUlOHAcHF",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1395,
+      "modified": "2026-08-15T04:26:20.000Z",
+      "checksum": "5a407b753fe8bad1243186ffc27d53aa",
+      "folder": false
+    },
+    {
+      "id": "1V2inl6VBjptwyTXr-rDLQWtzOHRbjeUK",
+      "parent_id": "1l-XS_YaETtyT3LRXJeH9sqgwUlOHAcHF",
+      "name": "ĐÔNG CHU LIỆT QUỐC.epub",
+      "mime": "application/epub+zip",
+      "size": 1377417,
+      "modified": "2026-08-15T04:26:32.000Z",
+      "checksum": "dbb7615dd282c590c97a450c5945f2f3",
+      "folder": false
+    },
+    {
+      "id": "1AoX8mXJhi91P0RbKag1lAmg0hXmwIaBy",
+      "parent_id": "1l-XS_YaETtyT3LRXJeH9sqgwUlOHAcHF",
+      "name": "ĐÔNG CHU LIỆT QUỐC.pdf",
+      "mime": "application/pdf",
+      "size": 5495000,
+      "modified": "2026-08-15T04:26:28.000Z",
+      "checksum": "8d5d977dcc6485bdc06efc8940dc6c39",
+      "folder": false
+    }
+  ]
+}

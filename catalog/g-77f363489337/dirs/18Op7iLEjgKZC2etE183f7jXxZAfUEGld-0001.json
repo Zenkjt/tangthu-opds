@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "18Op7iLEjgKZC2etE183f7jXxZAfUEGld",
+  "page": 1,
+  "items": [
+    {
+      "id": "1r7wWrypJ0-DQ1Vxs4fOTAFmrIhHDVVrI",
+      "parent_id": "18Op7iLEjgKZC2etE183f7jXxZAfUEGld",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 914,
+      "modified": "2026-08-15T12:02:56.000Z",
+      "checksum": "f884a1eb3a3888e4d7748bc465fe78c9",
+      "folder": false
+    },
+    {
+      "id": "1CItucF2nnTwiLm0rk10DauVbZdMcjwNj",
+      "parent_id": "18Op7iLEjgKZC2etE183f7jXxZAfUEGld",
+      "name": "ĐIỀU BÍ MẬT.epub",
+      "mime": "application/epub+zip",
+      "size": 405171,
+      "modified": "2026-08-15T12:03:02.000Z",
+      "checksum": "210386c75acbd86d216750de9ac11eb5",
+      "folder": false
+    },
+    {
+      "id": "1pGvE4cqV_4uKYLznXxRIozLC4TwkzQ2G",
+      "parent_id": "18Op7iLEjgKZC2etE183f7jXxZAfUEGld",
+      "name": "ĐIỀU BÍ MẬT.pdf",
+      "mime": "application/pdf",
+      "size": 171061,
+      "modified": "2026-08-15T12:02:59.000Z",
+      "checksum": "7ae6c8d5fc772954d6ee101afa037a9a",
+      "folder": false
+    }
+  ]
+}

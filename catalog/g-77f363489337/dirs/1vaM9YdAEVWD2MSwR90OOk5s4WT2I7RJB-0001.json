@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1vaM9YdAEVWD2MSwR90OOk5s4WT2I7RJB",
+  "page": 1,
+  "items": [
+    {
+      "id": "1b5YGD7hZH2ujVyCZM2Q10hRt3TwRX0G3",
+      "parent_id": "1vaM9YdAEVWD2MSwR90OOk5s4WT2I7RJB",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3191,
+      "modified": "2026-08-15T04:47:33.000Z",
+      "checksum": "7f8c409504f374be8761885ab3485c7e",
+      "folder": false
+    },
+    {
+      "id": "1uI-02-EE3pJ5kQZr83LiDmDls1rbilAq",
+      "parent_id": "1vaM9YdAEVWD2MSwR90OOk5s4WT2I7RJB",
+      "name": "HỒI KÝ NGUYỄN HIẾN LÊ.epub",
+      "mime": "application/epub+zip",
+      "size": 904259,
+      "modified": "2026-08-15T04:47:47.000Z",
+      "checksum": "548c077ba723e1ed9757c3308410151c",
+      "folder": false
+    },
+    {
+      "id": "1_g5KfSGEyYLoRl54V9p8vW6gXCBOsb9V",
+      "parent_id": "1vaM9YdAEVWD2MSwR90OOk5s4WT2I7RJB",
+      "name": "HỒI KÝ NGUYỄN HIẾN LÊ.pdf",
+      "mime": "application/pdf",
+      "size": 4762034,
+      "modified": "2026-08-15T04:47:44.000Z",
+      "checksum": "4982364c6dd29436c9455f9ca58db894",
+      "folder": false
+    }
+  ]
+}

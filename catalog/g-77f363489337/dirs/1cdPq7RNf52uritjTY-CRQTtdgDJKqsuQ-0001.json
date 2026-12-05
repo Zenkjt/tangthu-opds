@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1cdPq7RNf52uritjTY-CRQTtdgDJKqsuQ",
+  "page": 1,
+  "items": [
+    {
+      "id": "1B5ycoglTUV7n6phds9okgOB-3OwCmo3N",
+      "parent_id": "1cdPq7RNf52uritjTY-CRQTtdgDJKqsuQ",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 6198,
+      "modified": "2026-08-15T11:49:46.000Z",
+      "checksum": "eef02d99d2d3aa48a34801d6c1be200e",
+      "folder": false
+    },
+    {
+      "id": "1gBvgekpV8uVgV170olhtLfQ4-pp5HuK_",
+      "parent_id": "1cdPq7RNf52uritjTY-CRQTtdgDJKqsuQ",
+      "name": "MỘT ĐỜI NHƯ KẺ TÌM ĐƯỜNG.epub",
+      "mime": "application/epub+zip",
+      "size": 629062,
+      "modified": "2026-08-15T11:49:54.000Z",
+      "checksum": "42d554b01b73a1c06042711cc9523648",
+      "folder": false
+    },
+    {
+      "id": "1LmlDjPCLAGgFtm8x5cnyXbYia9n6ymGv",
+      "parent_id": "1cdPq7RNf52uritjTY-CRQTtdgDJKqsuQ",
+      "name": "MỘT ĐỜI NHƯ KẺ TÌM ĐƯỜNG.pdf",
+      "mime": "application/pdf",
+      "size": 1725230,
+      "modified": "2026-08-15T11:49:51.000Z",
+      "checksum": "402d67b57bf85955b628ff5345621056",
+      "folder": false
+    }
+  ]
+}

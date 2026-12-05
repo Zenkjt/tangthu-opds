@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1kjXiDB7HnNSJcFpB6xgcHAtgYG4XtYJ-",
+  "page": 1,
+  "items": [
+    {
+      "id": "1agE6KiZTrb_hhdxHTSAOCC6EWNK1LKD5",
+      "parent_id": "1kjXiDB7HnNSJcFpB6xgcHAtgYG4XtYJ-",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 7987,
+      "modified": "2026-08-15T11:40:04.000Z",
+      "checksum": "d2ad62833b1bf0a3aaf4281e63b01816",
+      "folder": false
+    },
+    {
+      "id": "1rdjonC4mVVIYix6sSsWKWoFilx1QPeC6",
+      "parent_id": "1kjXiDB7HnNSJcFpB6xgcHAtgYG4XtYJ-",
+      "name": "GIẬN.epub",
+      "mime": "application/epub+zip",
+      "size": 349203,
+      "modified": "2026-08-15T11:40:09.000Z",
+      "checksum": "6c79351753d3d56be7339848276a1d1b",
+      "folder": false
+    },
+    {
+      "id": "19lFpXxzbY18U4W7gOy7kkzANQz5Oa3lw",
+      "parent_id": "1kjXiDB7HnNSJcFpB6xgcHAtgYG4XtYJ-",
+      "name": "GIẬN.pdf",
+      "mime": "application/pdf",
+      "size": 743535,
+      "modified": "2026-08-15T11:40:07.000Z",
+      "checksum": "0011460d29b33aa0cb64604f8733a7ba",
+      "folder": false
+    }
+  ]
+}

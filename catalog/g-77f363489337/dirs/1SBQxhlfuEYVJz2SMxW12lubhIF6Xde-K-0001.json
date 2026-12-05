@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1SBQxhlfuEYVJz2SMxW12lubhIF6Xde-K",
+  "page": 1,
+  "items": [
+    {
+      "id": "1DeebG3VCgbdQrWeEtMxhu3857Venl4wv",
+      "parent_id": "1SBQxhlfuEYVJz2SMxW12lubhIF6Xde-K",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2827,
+      "modified": "2026-08-15T12:07:55.000Z",
+      "checksum": "a64172301c020442a4a60a90b2cc80de",
+      "folder": false
+    },
+    {
+      "id": "16fRMK3ir5ykPVILhl04R30AyvgxJ8TFG",
+      "parent_id": "1SBQxhlfuEYVJz2SMxW12lubhIF6Xde-K",
+      "name": "GIÀ QUÁ SỚM, KHÔN QUÁ MUỘN.epub",
+      "mime": "application/epub+zip",
+      "size": 359268,
+      "modified": "2026-08-15T12:08:01.000Z",
+      "checksum": "7782750584e97521992cb20bb0bdcb12",
+      "folder": false
+    },
+    {
+      "id": "18ksMEJNtQ9IWheuoorjDRioxin9i58if",
+      "parent_id": "1SBQxhlfuEYVJz2SMxW12lubhIF6Xde-K",
+      "name": "GIÀ QUÁ SỚM, KHÔN QUÁ MUỘN.pdf",
+      "mime": "application/pdf",
+      "size": 519818,
+      "modified": "2026-08-15T12:07:59.000Z",
+      "checksum": "3a47e986bdf80c581752de0b751fb15a",
+      "folder": false
+    }
+  ]
+}

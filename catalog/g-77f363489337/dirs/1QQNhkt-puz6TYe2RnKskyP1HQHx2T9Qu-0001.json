@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1QQNhkt-puz6TYe2RnKskyP1HQHx2T9Qu",
+  "page": 1,
+  "items": [
+    {
+      "id": "12C98-3C0hjykQOCOD4fX_Hgm7EF1916j",
+      "parent_id": "1QQNhkt-puz6TYe2RnKskyP1HQHx2T9Qu",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 9181,
+      "modified": "2026-08-15T04:32:39.000Z",
+      "checksum": "c43c30f6077692396b5ecdcd505cd52b",
+      "folder": false
+    },
+    {
+      "id": "1MYMWmNHQ-u-qYuPgCjaKEVe2VWpL8jBx",
+      "parent_id": "1QQNhkt-puz6TYe2RnKskyP1HQHx2T9Qu",
+      "name": "HÁN MẠT TRIỆU HỔ.epub",
+      "mime": "application/epub+zip",
+      "size": 213063,
+      "modified": "2026-08-15T04:32:46.000Z",
+      "checksum": "aff4aa269f1b993361671392da7543ad",
+      "folder": false
+    },
+    {
+      "id": "1KuZhBzsjhcM3eLGqFwQbc8XmS8rUGsSq",
+      "parent_id": "1QQNhkt-puz6TYe2RnKskyP1HQHx2T9Qu",
+      "name": "HÁN MẠT TRIỆU HỔ.pdf",
+      "mime": "application/pdf",
+      "size": 129160,
+      "modified": "2026-08-15T04:32:43.000Z",
+      "checksum": "2aa99021abea2650c686074de3cae0d4",
+      "folder": false
+    }
+  ]
+}

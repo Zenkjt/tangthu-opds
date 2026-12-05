@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1eqB9zayuOsHOGE-svlpD2fs0BOPkQDZy",
+  "page": 1,
+  "items": [
+    {
+      "id": "1yLtD0BxDVItEjaQbZdQr0PDYvbkXpt15",
+      "parent_id": "1eqB9zayuOsHOGE-svlpD2fs0BOPkQDZy",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4971,
+      "modified": "2026-08-15T05:14:24.000Z",
+      "checksum": "b4e6102e003132ee36228fef003c1938",
+      "folder": false
+    },
+    {
+      "id": "14-CaNlbEy8WD9wvuBoHzpMFNNnqtQ6kN",
+      "parent_id": "1eqB9zayuOsHOGE-svlpD2fs0BOPkQDZy",
+      "name": "WALL STREET MỘT LAS VEGAS KHÁC.epub",
+      "mime": "application/epub+zip",
+      "size": 672539,
+      "modified": "2026-08-15T05:14:31.000Z",
+      "checksum": "d0813041dac1a632383e6eaacf5f35e6",
+      "folder": false
+    },
+    {
+      "id": "1hTFlHYKr4Fbmy9oObPngUBQoftjGycaz",
+      "parent_id": "1eqB9zayuOsHOGE-svlpD2fs0BOPkQDZy",
+      "name": "WALL STREET MỘT LAS VEGAS KHÁC.pdf",
+      "mime": "application/pdf",
+      "size": 1149820,
+      "modified": "2026-08-15T05:14:28.000Z",
+      "checksum": "50983ef2cf247a2ce0ad8fc7e0b36015",
+      "folder": false
+    }
+  ]
+}

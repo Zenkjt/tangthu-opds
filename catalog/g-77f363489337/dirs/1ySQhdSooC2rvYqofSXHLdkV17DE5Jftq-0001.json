@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1ySQhdSooC2rvYqofSXHLdkV17DE5Jftq",
+  "page": 1,
+  "items": [
+    {
+      "id": "1e8RHyvHtCvoS5cmA3whOofa3XcVJNSo0",
+      "parent_id": "1ySQhdSooC2rvYqofSXHLdkV17DE5Jftq",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 530,
+      "modified": "2026-08-15T12:05:27.000Z",
+      "checksum": "bc105cb2d19035fefebc118cb31d263e",
+      "folder": false
+    },
+    {
+      "id": "1VdkxC4NDbhnzmeTHI88O0aWbLa0IxFuz",
+      "parent_id": "1ySQhdSooC2rvYqofSXHLdkV17DE5Jftq",
+      "name": "VƯƠN ĐẾN SỰ HOÀN THIỆN.epub",
+      "mime": "application/epub+zip",
+      "size": 333896,
+      "modified": "2026-08-15T12:05:38.000Z",
+      "checksum": "1f3da98a1b497cc719f402d4ef6b48d7",
+      "folder": false
+    },
+    {
+      "id": "1i72-qKn3dfJe0naUCcLsj8u8XQoAEB5b",
+      "parent_id": "1ySQhdSooC2rvYqofSXHLdkV17DE5Jftq",
+      "name": "VƯƠN ĐẾN SỰ HOÀN THIỆN.pdf",
+      "mime": "application/pdf",
+      "size": 594813,
+      "modified": "2026-08-15T12:05:33.000Z",
+      "checksum": "5ea2576c0719e6d3e2f26d971a44b59c",
+      "folder": false
+    }
+  ]
+}

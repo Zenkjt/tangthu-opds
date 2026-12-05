@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1xN0EFDMP05WozwR2-pbGqNo73KFR9NnB",
+  "page": 1,
+  "items": [
+    {
+      "id": "1g6dLakMKxJXhVSxdFThasJI9P_M4EUiD",
+      "parent_id": "1xN0EFDMP05WozwR2-pbGqNo73KFR9NnB",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 857,
+      "modified": "2026-08-15T04:43:17.000Z",
+      "checksum": "6acc0603fc665e00b47880a122e35328",
+      "folder": false
+    },
+    {
+      "id": "11m3YWL_ZupmhEL_ibh5VdUu8XDZx4W0n",
+      "parent_id": "1xN0EFDMP05WozwR2-pbGqNo73KFR9NnB",
+      "name": "MÙA GẶT.epub",
+      "mime": "application/epub+zip",
+      "size": 695133,
+      "modified": "2026-08-15T04:43:24.000Z",
+      "checksum": "7c60abe77a4d720405d85974030bf1f8",
+      "folder": false
+    },
+    {
+      "id": "1ltko3rM4W5jIlvlx5kIvm3Wjsiq3Zv9o",
+      "parent_id": "1xN0EFDMP05WozwR2-pbGqNo73KFR9NnB",
+      "name": "MÙA GẶT.pdf",
+      "mime": "application/pdf",
+      "size": 1496072,
+      "modified": "2026-08-15T04:43:21.000Z",
+      "checksum": "fb5923b57daa720093bbf038160b9417",
+      "folder": false
+    }
+  ]
+}

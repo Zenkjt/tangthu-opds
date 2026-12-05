@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1B6dHIMjlZHcaIU3IfRfa1ivBuHgPxZ9M",
+  "page": 1,
+  "items": [
+    {
+      "id": "1WHcU0S5wnyA_ht8D6Y2YLLIZRNMgkTej",
+      "parent_id": "1B6dHIMjlZHcaIU3IfRfa1ivBuHgPxZ9M",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3217,
+      "modified": "2026-08-15T04:40:55.000Z",
+      "checksum": "ac315025e39bbdc10b577296175601bb",
+      "folder": false
+    },
+    {
+      "id": "1JYCD8HnL7oLc5XXN0LotPLsybEY1N9e3",
+      "parent_id": "1B6dHIMjlZHcaIU3IfRfa1ivBuHgPxZ9M",
+      "name": "TÂY SỞ BÁ VƯƠNG HẠNG VÕ.epub",
+      "mime": "application/epub+zip",
+      "size": 694776,
+      "modified": "2026-08-15T04:41:02.000Z",
+      "checksum": "641338dafd4b123168cea758fb6da16f",
+      "folder": false
+    },
+    {
+      "id": "1rxSkA3mvjrSY8M55QCywoTA2OvC7KUZm",
+      "parent_id": "1B6dHIMjlZHcaIU3IfRfa1ivBuHgPxZ9M",
+      "name": "TÂY SỞ BÁ VƯƠNG HẠNG VÕ.pdf",
+      "mime": "application/pdf",
+      "size": 2011846,
+      "modified": "2026-08-15T04:41:00.000Z",
+      "checksum": "49e23a2eec76057d61c084840ca1d961",
+      "folder": false
+    }
+  ]
+}

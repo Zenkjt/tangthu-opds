@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1mnozBK_ogWAM4vybmapvOIvmAtArP7iu",
+  "page": 1,
+  "items": [
+    {
+      "id": "1BsqSb5GNmMFEoWd8ySqJYJ8LWj5OMtHm",
+      "parent_id": "1mnozBK_ogWAM4vybmapvOIvmAtArP7iu",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3298,
+      "modified": "2026-08-15T04:43:11.000Z",
+      "checksum": "46893200c344484c953de896215938b2",
+      "folder": false
+    },
+    {
+      "id": "143lH2RWkHlw1-HtV6v4Yn16glot2htuE",
+      "parent_id": "1mnozBK_ogWAM4vybmapvOIvmAtArP7iu",
+      "name": "MƯỜI CHÍN SINH VIÊN VIỆT NAM BỊ TRỤC XUẤT.epub",
+      "mime": "application/epub+zip",
+      "size": 358413,
+      "modified": "2026-08-15T04:43:17.000Z",
+      "checksum": "031347037646418a9b43b5696ccc21c5",
+      "folder": false
+    },
+    {
+      "id": "1m7Lo8yCdQPx5KV-6c7re118nWuBNqvH2",
+      "parent_id": "1mnozBK_ogWAM4vybmapvOIvmAtArP7iu",
+      "name": "MƯỜI CHÍN SINH VIÊN VIỆT NAM BỊ TRỤC XUẤT.pdf",
+      "mime": "application/pdf",
+      "size": 310108,
+      "modified": "2026-08-15T04:43:14.000Z",
+      "checksum": "3e48c8e80230221a99d6647cb09c8358",
+      "folder": false
+    }
+  ]
+}

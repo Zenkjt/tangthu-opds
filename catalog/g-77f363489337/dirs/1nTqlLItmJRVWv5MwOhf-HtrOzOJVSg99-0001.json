@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1nTqlLItmJRVWv5MwOhf-HtrOzOJVSg99",
+  "page": 1,
+  "items": [
+    {
+      "id": "1CNm0ElyodS_Aqbh3ky7REa_HyYGomH4U",
+      "parent_id": "1nTqlLItmJRVWv5MwOhf-HtrOzOJVSg99",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 9327,
+      "modified": "2026-08-15T05:15:03.000Z",
+      "checksum": "0d8f576a1b3e2ab497760702644e1d18",
+      "folder": false
+    },
+    {
+      "id": "1jqHZZWjjJ9W24kslsC3TN6k5QwTJZFl2",
+      "parent_id": "1nTqlLItmJRVWv5MwOhf-HtrOzOJVSg99",
+      "name": "ĐIỂM MÙ.epub",
+      "mime": "application/epub+zip",
+      "size": 556277,
+      "modified": "2026-08-15T05:15:10.000Z",
+      "checksum": "0bd680d46b4cbdf3fd261ff2274ac5de",
+      "folder": false
+    },
+    {
+      "id": "1u2yDMdyzAoDzHgc6tudRJqAsDwpb59n_",
+      "parent_id": "1nTqlLItmJRVWv5MwOhf-HtrOzOJVSg99",
+      "name": "ĐIỂM MÙ.pdf",
+      "mime": "application/pdf",
+      "size": 1330312,
+      "modified": "2026-08-15T05:15:08.000Z",
+      "checksum": "33d1e1bd8abd12713f3054e33555873f",
+      "folder": false
+    }
+  ]
+}

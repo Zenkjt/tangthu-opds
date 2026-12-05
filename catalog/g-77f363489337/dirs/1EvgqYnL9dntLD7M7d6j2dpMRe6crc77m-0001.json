@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1EvgqYnL9dntLD7M7d6j2dpMRe6crc77m",
+  "page": 1,
+  "items": [
+    {
+      "id": "1lAaRH7Xx-F5zm2QwZ0yM4xUS6N4Y0zxh",
+      "parent_id": "1EvgqYnL9dntLD7M7d6j2dpMRe6crc77m",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 9597,
+      "modified": "2026-08-15T04:34:18.000Z",
+      "checksum": "b47fe49b9e41c35dbab64938affca8ad",
+      "folder": false
+    },
+    {
+      "id": "1cqn7FRDioA0mpQDOIFbgaPIxetDyvwOE",
+      "parent_id": "1EvgqYnL9dntLD7M7d6j2dpMRe6crc77m",
+      "name": "LỊCH SỬ NAM TIẾN CỦA DÂN TỘC VIỆT.epub",
+      "mime": "application/epub+zip",
+      "size": 370616,
+      "modified": "2026-08-15T04:34:24.000Z",
+      "checksum": "c0ca16ae5923bb8040d6db8cf2e6f7ff",
+      "folder": false
+    },
+    {
+      "id": "1O5tRnbxUr4i7bN14UtkE2VtAe6ROwbIS",
+      "parent_id": "1EvgqYnL9dntLD7M7d6j2dpMRe6crc77m",
+      "name": "LỊCH SỬ NAM TIẾN CỦA DÂN TỘC VIỆT.pdf",
+      "mime": "application/pdf",
+      "size": 258750,
+      "modified": "2026-08-15T04:34:21.000Z",
+      "checksum": "b6ed1c519e8421acd5027a8164fe5e5e",
+      "folder": false
+    }
+  ]
+}

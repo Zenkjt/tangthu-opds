@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1P7hr_IJG7UuwgA-NSGm6Bz6WZBfGLwyv",
+  "page": 1,
+  "items": [
+    {
+      "id": "1Vkr8mp1uqeQ6WiTC_Df9eHz0vVIFMFUa",
+      "parent_id": "1P7hr_IJG7UuwgA-NSGm6Bz6WZBfGLwyv",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2624,
+      "modified": "2026-08-15T05:19:50.000Z",
+      "checksum": "d0c28cb3eca0a78926ecc04770d99c0f",
+      "folder": false
+    },
+    {
+      "id": "1HmNVkU3h4V2e6l0ALnnwndJGQBpCjbn0",
+      "parent_id": "1P7hr_IJG7UuwgA-NSGm6Bz6WZBfGLwyv",
+      "name": "KINH TẾ HỌC DÀNH CHO ĐẠI CHÚNG.epub",
+      "mime": "application/epub+zip",
+      "size": 1380759,
+      "modified": "2026-08-15T05:19:57.000Z",
+      "checksum": "5a6ea37cb549a0925ca0770b99750d13",
+      "folder": false
+    },
+    {
+      "id": "15uzSjIrzBtHhWGoH8gl7gcAkwcA0o0a2",
+      "parent_id": "1P7hr_IJG7UuwgA-NSGm6Bz6WZBfGLwyv",
+      "name": "KINH TẾ HỌC DÀNH CHO ĐẠI CHÚNG.pdf",
+      "mime": "application/pdf",
+      "size": 1337849,
+      "modified": "2026-08-15T05:19:55.000Z",
+      "checksum": "1aab4da0fa6f80c0c40c87feb05d4b1e",
+      "folder": false
+    }
+  ]
+}

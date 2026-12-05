@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1FzijHa-lZ611QAIsYfTBffoxJxGksv__",
+  "page": 1,
+  "items": [
+    {
+      "id": "1az0yfzS62Qw9UxkepSONLcVkzKaEgAyv",
+      "parent_id": "1FzijHa-lZ611QAIsYfTBffoxJxGksv__",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1674,
+      "modified": "2026-08-15T04:28:34.000Z",
+      "checksum": "e7c0e9f75ebe36ce69b13afae870f0f5",
+      "folder": false
+    },
+    {
+      "id": "10prCBJ7B4htoWVnewdkVyfQW6orN9pKJ",
+      "parent_id": "1FzijHa-lZ611QAIsYfTBffoxJxGksv__",
+      "name": "HOÀNG LÊ NHẤT THỐNG CHÍ.epub",
+      "mime": "application/epub+zip",
+      "size": 1981093,
+      "modified": "2026-08-15T04:28:43.000Z",
+      "checksum": "75785f7e6b93d4103a7b9e866c71dc68",
+      "folder": false
+    },
+    {
+      "id": "14vzzKZSeZk292C4hEeFhPWKSd-VL8wjY",
+      "parent_id": "1FzijHa-lZ611QAIsYfTBffoxJxGksv__",
+      "name": "HOÀNG LÊ NHẤT THỐNG CHÍ.pdf",
+      "mime": "application/pdf",
+      "size": 4916328,
+      "modified": "2026-08-15T04:28:40.000Z",
+      "checksum": "0ea512bd69f64e654fd79982e458f34a",
+      "folder": false
+    }
+  ]
+}

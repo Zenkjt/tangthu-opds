@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1I93cxjipefXRAau3WTKcGLjb0UPk-OeG",
+  "page": 1,
+  "items": [
+    {
+      "id": "1v8KCXmGSrIDNjE51O9plbbrIZJ-k31Vl",
+      "parent_id": "1I93cxjipefXRAau3WTKcGLjb0UPk-OeG",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2716,
+      "modified": "2026-08-15T05:19:13.000Z",
+      "checksum": "13d8805b901890078a0269ea3a6f68d2",
+      "folder": false
+    },
+    {
+      "id": "1Lnh_Vi7mjtHTux3AiXTglj7P0V62HSk1",
+      "parent_id": "1I93cxjipefXRAau3WTKcGLjb0UPk-OeG",
+      "name": "ĐẦU TƯ VÀO VÀNG.epub",
+      "mime": "application/epub+zip",
+      "size": 596042,
+      "modified": "2026-08-15T05:19:19.000Z",
+      "checksum": "1a54736eb71af14656841a027a30960d",
+      "folder": false
+    },
+    {
+      "id": "18DSOu1Iohzpqsmelnl9EGsd_XvGcPmCR",
+      "parent_id": "1I93cxjipefXRAau3WTKcGLjb0UPk-OeG",
+      "name": "ĐẦU TƯ VÀO VÀNG.pdf",
+      "mime": "application/pdf",
+      "size": 1073711,
+      "modified": "2026-08-15T05:19:17.000Z",
+      "checksum": "ff848bc79c8cbe7d3dfcad0e7ed4b533",
+      "folder": false
+    }
+  ]
+}

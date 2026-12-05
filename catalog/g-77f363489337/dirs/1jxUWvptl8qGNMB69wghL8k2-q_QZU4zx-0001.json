@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1jxUWvptl8qGNMB69wghL8k2-q_QZU4zx",
+  "page": 1,
+  "items": [
+    {
+      "id": "1Qz22ncGfJbUge5KXHM4pwKcs_7QM2yvk",
+      "parent_id": "1jxUWvptl8qGNMB69wghL8k2-q_QZU4zx",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 12344,
+      "modified": "2026-08-15T05:15:12.000Z",
+      "checksum": "b7709017e69119ad7f45840da1b02979",
+      "folder": false
+    },
+    {
+      "id": "1Zy8oZRhd-bumU_SFerH6s6AunfcNr6ub",
+      "parent_id": "1jxUWvptl8qGNMB69wghL8k2-q_QZU4zx",
+      "name": "NHÌN VỀ TOÀN CẦU HÓA.epub",
+      "mime": "application/epub+zip",
+      "size": 504536,
+      "modified": "2026-08-15T05:15:19.000Z",
+      "checksum": "81f75f793566b3a953d79e8cb30a4250",
+      "folder": false
+    },
+    {
+      "id": "1tFlBCgGDaNhE4BPKDKu_zwyySPTvKxsy",
+      "parent_id": "1jxUWvptl8qGNMB69wghL8k2-q_QZU4zx",
+      "name": "NHÌN VỀ TOÀN CẦU HÓA.pdf",
+      "mime": "application/pdf",
+      "size": 799825,
+      "modified": "2026-08-15T05:15:16.000Z",
+      "checksum": "c96c80b9c0e2fb405a8c79e58ec96d09",
+      "folder": false
+    }
+  ]
+}

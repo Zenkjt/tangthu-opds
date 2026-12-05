@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1JSHeeeTTQtvwl24D_ysmcMEncrirPpal",
+  "page": 1,
+  "items": [
+    {
+      "id": "1wUBJzgzlbG_g6P0KJEa_MI07xI8d6MT3",
+      "parent_id": "1JSHeeeTTQtvwl24D_ysmcMEncrirPpal",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 11883,
+      "modified": "2026-08-15T11:49:44.000Z",
+      "checksum": "a00d320255e00903a56bae7553fcf87a",
+      "folder": false
+    },
+    {
+      "id": "1XxhAyZZ8VL4ROcA5VHATBVZhO-x1iYyk",
+      "parent_id": "1JSHeeeTTQtvwl24D_ysmcMEncrirPpal",
+      "name": "ÓC SÁNG SUỐT.epub",
+      "mime": "application/epub+zip",
+      "size": 411425,
+      "modified": "2026-08-15T11:49:51.000Z",
+      "checksum": "0af0963891f862a505d8e3fe33ee78ee",
+      "folder": false
+    },
+    {
+      "id": "1TLmAD-J_bCzlrI6d4xhNreI0FXAiqyoW",
+      "parent_id": "1JSHeeeTTQtvwl24D_ysmcMEncrirPpal",
+      "name": "ÓC SÁNG SUỐT.pdf",
+      "mime": "application/pdf",
+      "size": 1077380,
+      "modified": "2026-08-15T11:49:48.000Z",
+      "checksum": "1ed72d3f97192f1fc0789bba2c7f9804",
+      "folder": false
+    }
+  ]
+}

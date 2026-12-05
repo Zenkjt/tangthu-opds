@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1QgJ6EAVa31JCTe2MlrV6pUh32gLUwIdo",
+  "page": 1,
+  "items": [
+    {
+      "id": "12TOgxDeuX29a5lr0lj4tEAYHOqc8DIVj",
+      "parent_id": "1QgJ6EAVa31JCTe2MlrV6pUh32gLUwIdo",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1080,
+      "modified": "2026-08-15T05:39:14.000Z",
+      "checksum": "058e533c2963f11765e6bf039d27285c",
+      "folder": false
+    },
+    {
+      "id": "1CK7yKlkzUocwIdl1u6tctaE8Jeeo4smP",
+      "parent_id": "1QgJ6EAVa31JCTe2MlrV6pUh32gLUwIdo",
+      "name": "NGUYÊN LÝ 80-20.epub",
+      "mime": "application/epub+zip",
+      "size": 1239420,
+      "modified": "2026-08-15T05:39:24.000Z",
+      "checksum": "c94f7b35644a6ac69bef924f6010e3e4",
+      "folder": false
+    },
+    {
+      "id": "1cWNNnvUUNW3M5QHobNmFI9x9DHPf3gd6",
+      "parent_id": "1QgJ6EAVa31JCTe2MlrV6pUh32gLUwIdo",
+      "name": "NGUYÊN LÝ 80-20.pdf",
+      "mime": "application/pdf",
+      "size": 2129002,
+      "modified": "2026-08-15T05:39:20.000Z",
+      "checksum": "2d30e3034dee3f7e95efdb160e5faf35",
+      "folder": false
+    }
+  ]
+}

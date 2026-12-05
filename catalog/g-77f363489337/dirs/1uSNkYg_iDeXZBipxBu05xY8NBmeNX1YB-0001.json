@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1uSNkYg_iDeXZBipxBu05xY8NBmeNX1YB",
+  "page": 1,
+  "items": [
+    {
+      "id": "1u9YrslaFGvhBJbfIZgm73z_FmuHLyBYN",
+      "parent_id": "1uSNkYg_iDeXZBipxBu05xY8NBmeNX1YB",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3477,
+      "modified": "2026-08-15T04:53:55.000Z",
+      "checksum": "91754c00648566dd2baf14147861ac72",
+      "folder": false
+    },
+    {
+      "id": "1uGzlKFNvBf2syaL_7mjI4Q4f6iyZUQ9A",
+      "parent_id": "1uSNkYg_iDeXZBipxBu05xY8NBmeNX1YB",
+      "name": "NHỮNG ANH HÙNG HY LẠP CỔ ĐẠI.epub",
+      "mime": "application/epub+zip",
+      "size": 522034,
+      "modified": "2026-08-15T04:54:03.000Z",
+      "checksum": "b9fcc2ac65850a5d08a2af5e1b7ae865",
+      "folder": false
+    },
+    {
+      "id": "14kdI_aBQ3rYWrq-NsIyZuUbgNxx-qWLv",
+      "parent_id": "1uSNkYg_iDeXZBipxBu05xY8NBmeNX1YB",
+      "name": "NHỮNG ANH HÙNG HY LẠP CỔ ĐẠI.pdf",
+      "mime": "application/pdf",
+      "size": 1598491,
+      "modified": "2026-08-15T04:54:00.000Z",
+      "checksum": "9eac683ed9ec079d2d1a9bca170744c7",
+      "folder": false
+    }
+  ]
+}

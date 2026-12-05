@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1uSmZYi36x9dHIA2vVBsFevGtib79hnXV",
+  "page": 1,
+  "items": [
+    {
+      "id": "1bRKVTcDT9w6LVBAMQe7bWVXyS3h12O1l",
+      "parent_id": "1uSmZYi36x9dHIA2vVBsFevGtib79hnXV",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 477,
+      "modified": "2026-08-15T11:58:42.000Z",
+      "checksum": "292363195507b5296463079649737cb9",
+      "folder": false
+    },
+    {
+      "id": "1aqApF1xZrLjtLl9jicnFWFnECYW9o52_",
+      "parent_id": "1uSmZYi36x9dHIA2vVBsFevGtib79hnXV",
+      "name": "HỌC LÀM NGƯỜI.epub",
+      "mime": "application/epub+zip",
+      "size": 236151,
+      "modified": "2026-08-15T11:58:47.000Z",
+      "checksum": "b2128a854137b3db97e4b177172684b9",
+      "folder": false
+    },
+    {
+      "id": "1G0BwOola6f_C9KWLUcAOJMK6eEv6Sc-k",
+      "parent_id": "1uSmZYi36x9dHIA2vVBsFevGtib79hnXV",
+      "name": "HỌC LÀM NGƯỜI.pdf",
+      "mime": "application/pdf",
+      "size": 182629,
+      "modified": "2026-08-15T11:58:45.000Z",
+      "checksum": "066d4c74e3259328cdb74d16bd546ca3",
+      "folder": false
+    }
+  ]
+}

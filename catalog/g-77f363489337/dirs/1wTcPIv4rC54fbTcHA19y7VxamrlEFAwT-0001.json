@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1wTcPIv4rC54fbTcHA19y7VxamrlEFAwT",
+  "page": 1,
+  "items": [
+    {
+      "id": "1MqvFZtwn8GzcVRv2aHBncxx2jp3c65Sv",
+      "parent_id": "1wTcPIv4rC54fbTcHA19y7VxamrlEFAwT",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2141,
+      "modified": "2026-08-15T05:14:14.000Z",
+      "checksum": "114117649b99248408676227959d2934",
+      "folder": false
+    },
+    {
+      "id": "1YUcm8oFST9Zk1oB2cpMHu8CILy6S8y6l",
+      "parent_id": "1wTcPIv4rC54fbTcHA19y7VxamrlEFAwT",
+      "name": "KỸ NĂNG ĐI TRƯỚC ĐAM MÊ.epub",
+      "mime": "application/epub+zip",
+      "size": 392230,
+      "modified": "2026-08-15T05:14:20.000Z",
+      "checksum": "6159a03f9b1429db9f33b8cc30e49236",
+      "folder": false
+    },
+    {
+      "id": "1hyk47QyoYXf_Qnacvglh1swG2X5bVNJm",
+      "parent_id": "1wTcPIv4rC54fbTcHA19y7VxamrlEFAwT",
+      "name": "KỸ NĂNG ĐI TRƯỚC ĐAM MÊ.pdf",
+      "mime": "application/pdf",
+      "size": 880794,
+      "modified": "2026-08-15T05:14:18.000Z",
+      "checksum": "629f20b67b1d911c83ed90e538890dac",
+      "folder": false
+    }
+  ]
+}

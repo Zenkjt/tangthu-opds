@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1KVaIN7AhmIoWGeM3xhXRvo-vpamD3ZuS",
+  "page": 1,
+  "items": [
+    {
+      "id": "1YJtYycztORy2clSn1bi87lirV5gD7y9L",
+      "parent_id": "1KVaIN7AhmIoWGeM3xhXRvo-vpamD3ZuS",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2948,
+      "modified": "2026-08-15T12:02:16.000Z",
+      "checksum": "08012de9b340892eb2b1cea8b9f781c5",
+      "folder": false
+    },
+    {
+      "id": "1y3vPCg5T7-FWOfSuQif2VQEq9k9bMCwX",
+      "parent_id": "1KVaIN7AhmIoWGeM3xhXRvo-vpamD3ZuS",
+      "name": "SỐNG ĐẲNG CẤP.epub",
+      "mime": "application/epub+zip",
+      "size": 546040,
+      "modified": "2026-08-15T12:02:25.000Z",
+      "checksum": "cf96f6dd12672d2584be43e66dbb271b",
+      "folder": false
+    },
+    {
+      "id": "1xl7JWVPL52vf6_iNzIClzHIEIaYxYskG",
+      "parent_id": "1KVaIN7AhmIoWGeM3xhXRvo-vpamD3ZuS",
+      "name": "SỐNG ĐẲNG CẤP.pdf",
+      "mime": "application/pdf",
+      "size": 1334540,
+      "modified": "2026-08-15T12:02:21.000Z",
+      "checksum": "2971ff887d832dd757d2e7013e71e014",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1TWNXwVEmyajEyZ10w0c5TQ9OoDMLYtTc",
+  "page": 1,
+  "items": [
+    {
+      "id": "1YDUxV6er_g1h5Ivk0c8akYOUHGc0NpGe",
+      "parent_id": "1TWNXwVEmyajEyZ10w0c5TQ9OoDMLYtTc",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 24098,
+      "modified": "2026-08-15T04:33:05.000Z",
+      "checksum": "c29bbbd1a94858d0cb014c3e5143f5c4",
+      "folder": false
+    },
+    {
+      "id": "1xaaTv7zLeuTqBYLwkbewrfDt1auw6YPP",
+      "parent_id": "1TWNXwVEmyajEyZ10w0c5TQ9OoDMLYtTc",
+      "name": "STALINGRAD - TRẬN CHIẾN ĐỊNH MỆNH.epub",
+      "mime": "application/epub+zip",
+      "size": 1852776,
+      "modified": "2026-08-15T04:33:14.000Z",
+      "checksum": "834d5a9594935f1f831abe0b7e473a98",
+      "folder": false
+    },
+    {
+      "id": "148kU28icRdQHpSQk2kArh8HWGuF1j3KG",
+      "parent_id": "1TWNXwVEmyajEyZ10w0c5TQ9OoDMLYtTc",
+      "name": "STALINGRAD - TRẬN CHIẾN ĐỊNH MỆNH.pdf",
+      "mime": "application/pdf",
+      "size": 3070373,
+      "modified": "2026-08-15T04:33:12.000Z",
+      "checksum": "c49cc9c7b3845e20a0a028e6652fef85",
+      "folder": false
+    }
+  ]
+}

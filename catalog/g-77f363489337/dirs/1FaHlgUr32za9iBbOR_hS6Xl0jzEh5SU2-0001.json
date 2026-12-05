@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1FaHlgUr32za9iBbOR_hS6Xl0jzEh5SU2",
+  "page": 1,
+  "items": [
+    {
+      "id": "1OArO1mKt8PexMtZs951fT-CFM3ejwTGF",
+      "parent_id": "1FaHlgUr32za9iBbOR_hS6Xl0jzEh5SU2",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2489,
+      "modified": "2026-08-15T16:13:14.000Z",
+      "checksum": "8d8ce357a0bcb47ff9dc8caa6cb96e76",
+      "folder": false
+    },
+    {
+      "id": "1Jc2V-gDmVS9C0QiKJADOOVP_7Doym5V1",
+      "parent_id": "1FaHlgUr32za9iBbOR_hS6Xl0jzEh5SU2",
+      "name": "ĐỨC PHẬT VÀ NÀNG.epub",
+      "mime": "application/epub+zip",
+      "size": 996046,
+      "modified": "2026-08-15T16:13:27.000Z",
+      "checksum": "e66e3a599eb794fa24f6f6156deb96ce",
+      "folder": false
+    },
+    {
+      "id": "11liJUjik9wopVBrTq2hQbRY4cxanIZ70",
+      "parent_id": "1FaHlgUr32za9iBbOR_hS6Xl0jzEh5SU2",
+      "name": "ĐỨC PHẬT VÀ NÀNG.pdf",
+      "mime": "application/pdf",
+      "size": 3629351,
+      "modified": "2026-08-15T16:13:23.000Z",
+      "checksum": "edeabd345802ece9ad82ccef2a96f53c",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1yhXywE3ZoiKcDZsasdaLVmXKlW-a3R37",
+  "page": 1,
+  "items": [
+    {
+      "id": "1mwZ5i-2WRLa2NDqoahobDzD51NYkVDjO",
+      "parent_id": "1yhXywE3ZoiKcDZsasdaLVmXKlW-a3R37",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4771,
+      "modified": "2026-08-15T04:48:10.000Z",
+      "checksum": "a5356c184527847ff9b5a95a98513313",
+      "folder": false
+    },
+    {
+      "id": "1p13v6DW15TAIg0ax-H6Ioe6FQWk0FyAT",
+      "parent_id": "1yhXywE3ZoiKcDZsasdaLVmXKlW-a3R37",
+      "name": "NHẬT KÝ TRONG TÙ.epub",
+      "mime": "application/epub+zip",
+      "size": 487953,
+      "modified": "2026-08-15T04:48:18.000Z",
+      "checksum": "2bf1c7cc92777346b2096a5335ee9c50",
+      "folder": false
+    },
+    {
+      "id": "1r1lIJIux_D3HjZfhERB7WenS5XU2kLBP",
+      "parent_id": "1yhXywE3ZoiKcDZsasdaLVmXKlW-a3R37",
+      "name": "NHẬT KÝ TRONG TÙ.pdf",
+      "mime": "application/pdf",
+      "size": 608698,
+      "modified": "2026-08-15T04:48:15.000Z",
+      "checksum": "79ad8a2178672d2579dd5c7d0dc51745",
+      "folder": false
+    }
+  ]
+}

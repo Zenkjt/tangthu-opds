@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1wIjNwAiY8HMwB8COdpc6CLdnuxBbGaBS",
+  "page": 1,
+  "items": [
+    {
+      "id": "11sIGylmivXd7Rrl96bmlekg-kWub9Jf7",
+      "parent_id": "1wIjNwAiY8HMwB8COdpc6CLdnuxBbGaBS",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1395,
+      "modified": "2026-08-15T04:52:53.000Z",
+      "checksum": "50d25a51583d2b1be32f33a8d3145575",
+      "folder": false
+    },
+    {
+      "id": "1RepERzUYvSalPVt1oTlOLiOw6Zs1Un2k",
+      "parent_id": "1wIjNwAiY8HMwB8COdpc6CLdnuxBbGaBS",
+      "name": "THÀNH CÁT TƯ HÃN.epub",
+      "mime": "application/epub+zip",
+      "size": 430787,
+      "modified": "2026-08-15T04:53:02.000Z",
+      "checksum": "867cf06040aea7a7934b0cc32717a022",
+      "folder": false
+    },
+    {
+      "id": "1bsYrE_nExO6UjVZ1ooS-B9HRd6qJIzUK",
+      "parent_id": "1wIjNwAiY8HMwB8COdpc6CLdnuxBbGaBS",
+      "name": "THÀNH CÁT TƯ HÃN.pdf",
+      "mime": "application/pdf",
+      "size": 932763,
+      "modified": "2026-08-15T04:52:59.000Z",
+      "checksum": "364c4a26ab17d68098d80ef54a16d776",
+      "folder": false
+    }
+  ]
+}

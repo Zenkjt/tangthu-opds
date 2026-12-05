@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1V4rBoUOpcxeo5zpTV0dhtaXWVyFXHlF5",
+  "page": 1,
+  "items": [
+    {
+      "id": "1N9r5x1BVqwZPLCeKIFzrSq3muFpRkCvy",
+      "parent_id": "1V4rBoUOpcxeo5zpTV0dhtaXWVyFXHlF5",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3785,
+      "modified": "2026-08-15T05:17:40.000Z",
+      "checksum": "7561d1ec530492a92e438312f0c01117",
+      "folder": false
+    },
+    {
+      "id": "165fLXbkQor-5ukWtGHPBaq4SEXP8M3HE",
+      "parent_id": "1V4rBoUOpcxeo5zpTV0dhtaXWVyFXHlF5",
+      "name": "ÁNH CHỚP TƯ DUY.epub",
+      "mime": "application/epub+zip",
+      "size": 332603,
+      "modified": "2026-08-15T05:17:45.000Z",
+      "checksum": "63af45dab156284e6d154b967d1f9453",
+      "folder": false
+    },
+    {
+      "id": "15ZbF6ijsn7nZ7fYbS8avqxmdU8GTmlsA",
+      "parent_id": "1V4rBoUOpcxeo5zpTV0dhtaXWVyFXHlF5",
+      "name": "ÁNH CHỚP TƯ DUY.pdf",
+      "mime": "application/pdf",
+      "size": 456440,
+      "modified": "2026-08-15T05:17:43.000Z",
+      "checksum": "b68dd4bf7dcedcfc2a4531204ae41059",
+      "folder": false
+    }
+  ]
+}

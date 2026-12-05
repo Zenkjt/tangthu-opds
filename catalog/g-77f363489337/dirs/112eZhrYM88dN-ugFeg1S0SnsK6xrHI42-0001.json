@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "112eZhrYM88dN-ugFeg1S0SnsK6xrHI42",
+  "page": 1,
+  "items": [
+    {
+      "id": "1liSprUAbinmcxpMkVoHImu-Dd7qSF62c",
+      "parent_id": "112eZhrYM88dN-ugFeg1S0SnsK6xrHI42",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2796,
+      "modified": "2026-08-15T11:35:14.000Z",
+      "checksum": "2aa7a0fc93f590953eac41d2712b46a2",
+      "folder": false
+    },
+    {
+      "id": "1L5bBThjAEgqdUFpcBJyMyyVoyvL0aWk7",
+      "parent_id": "112eZhrYM88dN-ugFeg1S0SnsK6xrHI42",
+      "name": "PHÒNG THUẬT.epub",
+      "mime": "application/epub+zip",
+      "size": 605617,
+      "modified": "2026-08-15T11:35:19.000Z",
+      "checksum": "6b24c65b5321bfae12c58f72866ed54b",
+      "folder": false
+    },
+    {
+      "id": "1Ocku0epPv2c1in_-noYiw2uH24Lg-TbL",
+      "parent_id": "112eZhrYM88dN-ugFeg1S0SnsK6xrHI42",
+      "name": "PHÒNG THUẬT.pdf",
+      "mime": "application/pdf",
+      "size": 550795,
+      "modified": "2026-08-15T11:35:17.000Z",
+      "checksum": "05d917cba02e981aad8cb20ac6acce91",
+      "folder": false
+    }
+  ]
+}

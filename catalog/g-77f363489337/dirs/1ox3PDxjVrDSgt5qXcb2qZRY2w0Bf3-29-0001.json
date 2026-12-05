@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1ox3PDxjVrDSgt5qXcb2qZRY2w0Bf3-29",
+  "page": 1,
+  "items": [
+    {
+      "id": "1gKKlWaofiMh0OgGfE-yWZV8zb5nKr-ro",
+      "parent_id": "1ox3PDxjVrDSgt5qXcb2qZRY2w0Bf3-29",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 6828,
+      "modified": "2026-08-15T11:34:57.000Z",
+      "checksum": "38d64d61355ef3e1d4d532cf2db094b5",
+      "folder": false
+    },
+    {
+      "id": "1vfUUcP19ma1ZMg38wJ7YjmjomJfcbCxN",
+      "parent_id": "1ox3PDxjVrDSgt5qXcb2qZRY2w0Bf3-29",
+      "name": "VÀO THIỀN.epub",
+      "mime": "application/epub+zip",
+      "size": 469544,
+      "modified": "2026-08-15T11:35:03.000Z",
+      "checksum": "8e1775cf01b0f5806b530b714e857a66",
+      "folder": false
+    },
+    {
+      "id": "1h3ot3-utQvku8zlfEK5okhJed9offwIY",
+      "parent_id": "1ox3PDxjVrDSgt5qXcb2qZRY2w0Bf3-29",
+      "name": "VÀO THIỀN.pdf",
+      "mime": "application/pdf",
+      "size": 1081532,
+      "modified": "2026-08-15T11:35:00.000Z",
+      "checksum": "bb5e52d3caf61e32accbf7fbc4ad81ec",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1x0SbJUVA7In7mQPfaSOjY0D_My7WjHlz",
+  "page": 1,
+  "items": [
+    {
+      "id": "1xRH8sK3kdvWtjchHRd-DyuVv-ijwCbac",
+      "parent_id": "1x0SbJUVA7In7mQPfaSOjY0D_My7WjHlz",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3113,
+      "modified": "2026-08-15T05:19:03.000Z",
+      "checksum": "cd6caf401980b27ee91879b6334a4c59",
+      "folder": false
+    },
+    {
+      "id": "1afwbZ4pnkXCbpqIFCmuS0vH9wq6lo_EZ",
+      "parent_id": "1x0SbJUVA7In7mQPfaSOjY0D_My7WjHlz",
+      "name": "THÀNH CÔNG TỘT ĐỈNH.epub",
+      "mime": "application/epub+zip",
+      "size": 481822,
+      "modified": "2026-08-15T05:19:11.000Z",
+      "checksum": "1d13cb94645b3650d3b7f8e17df2d0f5",
+      "folder": false
+    },
+    {
+      "id": "1C5QhHPNIvx-6V_5eHZt_YWxxXImcp7D7",
+      "parent_id": "1x0SbJUVA7In7mQPfaSOjY0D_My7WjHlz",
+      "name": "THÀNH CÔNG TỘT ĐỈNH.pdf",
+      "mime": "application/pdf",
+      "size": 1049414,
+      "modified": "2026-08-15T05:19:09.000Z",
+      "checksum": "8f4444f50bd00b6f1b26aeb2fbedfd86",
+      "folder": false
+    }
+  ]
+}

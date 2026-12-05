@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1yP4FKTS8atv8S3OAnu5ufKeKbaZznEjB",
+  "page": 1,
+  "items": [
+    {
+      "id": "14nBxeyxXVEDtmHqMH-5r7l6sbs2flCta",
+      "parent_id": "1yP4FKTS8atv8S3OAnu5ufKeKbaZznEjB",
+      "name": "description.txt",
+      "mime": "audio/mp4a-latm",
+      "size": 2931,
+      "modified": "2026-08-15T05:21:30.000Z",
+      "checksum": "c3df8c77129708b813d625cc8d55a129",
+      "folder": false
+    },
+    {
+      "id": "1NdA0eUSxQ8iHyWgIfdEsP1OE17FfLc6O",
+      "parent_id": "1yP4FKTS8atv8S3OAnu5ufKeKbaZznEjB",
+      "name": "SIÊU VIỆT TÀI CHÍNH.epub",
+      "mime": "application/epub+zip",
+      "size": 2460695,
+      "modified": "2026-08-15T05:21:52.000Z",
+      "checksum": "f4878ac6e439e2daaa7435954e53685c",
+      "folder": false
+    },
+    {
+      "id": "1oRyHC0uWd3gVoF8-THaeIsfVuFd83I9U",
+      "parent_id": "1yP4FKTS8atv8S3OAnu5ufKeKbaZznEjB",
+      "name": "SIÊU VIỆT TÀI CHÍNH.pdf",
+      "mime": "application/pdf",
+      "size": 10084824,
+      "modified": "2026-08-15T05:21:48.000Z",
+      "checksum": "7c24273d7e7ab4bee6692314c20c4ea0",
+      "folder": false
+    }
+  ]
+}

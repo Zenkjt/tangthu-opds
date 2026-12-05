@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1GWr1i4NAqtIZqQSAhMal_Nb7xHTuC0HP",
+  "page": 1,
+  "items": [
+    {
+      "id": "1slLP9BW4zjK6CAr1sAF5ifZIEcFbIAKl",
+      "parent_id": "1GWr1i4NAqtIZqQSAhMal_Nb7xHTuC0HP",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2752,
+      "modified": "2026-08-15T05:18:54.000Z",
+      "checksum": "330ccc74ba8a89cda361f4afa12319bb",
+      "folder": false
+    },
+    {
+      "id": "1HxeC2QIjGGyQVIeg_d4aCUUzzTnbDoTS",
+      "parent_id": "1GWr1i4NAqtIZqQSAhMal_Nb7xHTuC0HP",
+      "name": "TẠM BIỆT CÀ RỐT VÀ CÂY GẬY.epub",
+      "mime": "application/epub+zip",
+      "size": 842879,
+      "modified": "2026-08-15T05:19:01.000Z",
+      "checksum": "aa8817401ef2fc959f796f49fcda19ce",
+      "folder": false
+    },
+    {
+      "id": "1lQJNIdpD9DQJk3Z-DtbB6W_VTcZNWjAa",
+      "parent_id": "1GWr1i4NAqtIZqQSAhMal_Nb7xHTuC0HP",
+      "name": "TẠM BIỆT CÀ RỐT VÀ CÂY GẬY.pdf",
+      "mime": "application/pdf",
+      "size": 1131638,
+      "modified": "2026-08-15T05:18:58.000Z",
+      "checksum": "4668eadf52a0d0bd0a1ffcbaf976e0eb",
+      "folder": false
+    }
+  ]
+}

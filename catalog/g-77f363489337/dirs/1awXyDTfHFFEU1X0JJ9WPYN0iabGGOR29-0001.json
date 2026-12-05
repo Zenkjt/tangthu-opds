@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1awXyDTfHFFEU1X0JJ9WPYN0iabGGOR29",
+  "page": 1,
+  "items": [
+    {
+      "id": "1s-QRdR4slLXPgiKZsDW_seyq3NgoJzl1",
+      "parent_id": "1awXyDTfHFFEU1X0JJ9WPYN0iabGGOR29",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3240,
+      "modified": "2026-08-15T05:21:48.000Z",
+      "checksum": "7a15f43bd080412778b153954930b2ef",
+      "folder": false
+    },
+    {
+      "id": "173baXcliWQDtzf7CrsUw5KANzzqYS52h",
+      "parent_id": "1awXyDTfHFFEU1X0JJ9WPYN0iabGGOR29",
+      "name": "PR CHUYÊN NGHIỆP.epub",
+      "mime": "application/epub+zip",
+      "size": 1431219,
+      "modified": "2026-08-15T05:21:55.000Z",
+      "checksum": "702bfb334e9e9cc2ca52fe3c3414dd06",
+      "folder": false
+    },
+    {
+      "id": "1hAlDuIn3PQspvm_M_gRqretzRGwtNHHx",
+      "parent_id": "1awXyDTfHFFEU1X0JJ9WPYN0iabGGOR29",
+      "name": "PR CHUYÊN NGHIỆP.pdf",
+      "mime": "application/pdf",
+      "size": 2142644,
+      "modified": "2026-08-15T05:21:51.000Z",
+      "checksum": "ee108a2aaad1c4f7b5cb73c9ef30f41b",
+      "folder": false
+    }
+  ]
+}

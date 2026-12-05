@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1aNyF1kT72bTkPiJr5NttAxMAyME-jOJE",
+  "page": 1,
+  "items": [
+    {
+      "id": "1minvoUyhMdw9z-G-y39m0KxVPLNBzJGO",
+      "parent_id": "1aNyF1kT72bTkPiJr5NttAxMAyME-jOJE",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2320,
+      "modified": "2026-08-15T04:35:36.000Z",
+      "checksum": "770f025ce9a8f9bfe383a3493ad98ce3",
+      "folder": false
+    },
+    {
+      "id": "1k-u2oKc3n-U4uPqBoaNe-b7bCl9urfem",
+      "parent_id": "1aNyF1kT72bTkPiJr5NttAxMAyME-jOJE",
+      "name": "DẠ THIÊN TỬ.epub",
+      "mime": "application/epub+zip",
+      "size": 1174127,
+      "modified": "2026-08-15T04:35:53.000Z",
+      "checksum": "cb5a806b8e867e4bebaf373520a54c9b",
+      "folder": false
+    },
+    {
+      "id": "1BqG5S9XVtinQ-yuaSkQME49eLE3kp3-4",
+      "parent_id": "1aNyF1kT72bTkPiJr5NttAxMAyME-jOJE",
+      "name": "DẠ THIÊN TỬ.pdf",
+      "mime": "application/pdf",
+      "size": 3562176,
+      "modified": "2026-08-15T04:35:48.000Z",
+      "checksum": "f267ec42391c81b2d08ba2709f115de4",
+      "folder": false
+    }
+  ]
+}

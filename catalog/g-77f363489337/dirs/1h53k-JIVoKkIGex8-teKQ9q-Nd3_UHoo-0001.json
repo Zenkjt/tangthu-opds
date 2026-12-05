@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1h53k-JIVoKkIGex8-teKQ9q-Nd3_UHoo",
+  "page": 1,
+  "items": [
+    {
+      "id": "1VU8-OuQn4d82aXmSglyJnfAUUmU2Xwug",
+      "parent_id": "1h53k-JIVoKkIGex8-teKQ9q-Nd3_UHoo",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3358,
+      "modified": "2026-08-15T05:23:22.000Z",
+      "checksum": "e1f0110a00f8c50974bf0f53e22f0f84",
+      "folder": false
+    },
+    {
+      "id": "1QtIsak9nZZPkPTUq3LYBX9o6MzPWdXDO",
+      "parent_id": "1h53k-JIVoKkIGex8-teKQ9q-Nd3_UHoo",
+      "name": "NHỮNG KẺ XUẤT CHÚNG.epub",
+      "mime": "application/epub+zip",
+      "size": 722437,
+      "modified": "2026-08-15T05:23:29.000Z",
+      "checksum": "5781a2afa2334fb54492177228633fa8",
+      "folder": false
+    },
+    {
+      "id": "1CZ8uVrpMD7O4JGOpyX58LAWnRIVxRuZY",
+      "parent_id": "1h53k-JIVoKkIGex8-teKQ9q-Nd3_UHoo",
+      "name": "NHỮNG KẺ XUẤT CHÚNG.pdf",
+      "mime": "application/pdf",
+      "size": 1439613,
+      "modified": "2026-08-15T05:23:27.000Z",
+      "checksum": "2942b074760d2a04c7812831272e346a",
+      "folder": false
+    }
+  ]
+}

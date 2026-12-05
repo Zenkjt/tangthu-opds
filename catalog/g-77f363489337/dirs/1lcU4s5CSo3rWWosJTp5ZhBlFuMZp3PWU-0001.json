@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1lcU4s5CSo3rWWosJTp5ZhBlFuMZp3PWU",
+  "page": 1,
+  "items": [
+    {
+      "id": "1RVC5a0dRRNmUnrq0gA8R8nVT58XtXGpE",
+      "parent_id": "1lcU4s5CSo3rWWosJTp5ZhBlFuMZp3PWU",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 19303,
+      "modified": "2026-08-15T11:55:34.000Z",
+      "checksum": "825c2ccdcf1978373fe8cf5a0d88ec41",
+      "folder": false
+    },
+    {
+      "id": "1-cD0ioCoyPWXmreJCWYKpxwpbW6EzpB9",
+      "parent_id": "1lcU4s5CSo3rWWosJTp5ZhBlFuMZp3PWU",
+      "name": "TRÍ THÔNG MINH THỰC DỤNG.epub",
+      "mime": "application/epub+zip",
+      "size": 393628,
+      "modified": "2026-08-15T11:55:45.000Z",
+      "checksum": "be9ffd8b513fc6ee793e6338498c5237",
+      "folder": false
+    },
+    {
+      "id": "1XjZ1D_SU5l0YFdyn8TfC1hj-M03UkpTe",
+      "parent_id": "1lcU4s5CSo3rWWosJTp5ZhBlFuMZp3PWU",
+      "name": "TRÍ THÔNG MINH THỰC DỤNG.pdf",
+      "mime": "application/pdf",
+      "size": 933191,
+      "modified": "2026-08-15T11:55:41.000Z",
+      "checksum": "ece2e2ba8a7672e8c18f35fdc8eb8d3b",
+      "folder": false
+    }
+  ]
+}

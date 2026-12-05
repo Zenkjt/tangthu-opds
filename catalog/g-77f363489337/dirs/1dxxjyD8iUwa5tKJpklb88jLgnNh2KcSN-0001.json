@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1dxxjyD8iUwa5tKJpklb88jLgnNh2KcSN",
+  "page": 1,
+  "items": [
+    {
+      "id": "1slqHNQvlmaXL8Ivov2ftoVYKvKpBG2h2",
+      "parent_id": "1dxxjyD8iUwa5tKJpklb88jLgnNh2KcSN",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1781,
+      "modified": "2026-08-15T11:35:22.000Z",
+      "checksum": "61845c7b7e1cd788b7ccadb6cbcb77d6",
+      "folder": false
+    },
+    {
+      "id": "1VwkDFeZs5tK70iiqJKL2_dRaIApMUao9",
+      "parent_id": "1dxxjyD8iUwa5tKJpklb88jLgnNh2KcSN",
+      "name": "DẪN DẮT - LÃNH ĐẠO CHỨ KHÔNG QUẢN LÝ.epub",
+      "mime": "application/epub+zip",
+      "size": 1430464,
+      "modified": "2026-08-15T11:35:30.000Z",
+      "checksum": "a09f6fd0a5860ab9aff2f74bbe925fcf",
+      "folder": false
+    },
+    {
+      "id": "1J6c-7W6M8ZUV2s_FxXgnC7Q5Yvn_GD24",
+      "parent_id": "1dxxjyD8iUwa5tKJpklb88jLgnNh2KcSN",
+      "name": "DẪN DẮT - LÃNH ĐẠO CHỨ KHÔNG QUẢN LÝ.pdf",
+      "mime": "application/pdf",
+      "size": 2672273,
+      "modified": "2026-08-15T11:35:27.000Z",
+      "checksum": "54765223d9bfe820d290eadf425cd3c1",
+      "folder": false
+    }
+  ]
+}

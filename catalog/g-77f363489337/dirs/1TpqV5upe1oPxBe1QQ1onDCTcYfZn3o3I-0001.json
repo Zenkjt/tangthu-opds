@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1TpqV5upe1oPxBe1QQ1onDCTcYfZn3o3I",
+  "page": 1,
+  "items": [
+    {
+      "id": "1PJeJybIl7IN64CP8sx3cAGAMl7sfJ6DB",
+      "parent_id": "1TpqV5upe1oPxBe1QQ1onDCTcYfZn3o3I",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 6844,
+      "modified": "2026-08-15T16:09:19.000Z",
+      "checksum": "0a4b2f84112bc3890ad4da78c28eec9d",
+      "folder": false
+    },
+    {
+      "id": "1GOUkJ7Wgt46dKwjiL-rIatWCiHrG2sF0",
+      "parent_id": "1TpqV5upe1oPxBe1QQ1onDCTcYfZn3o3I",
+      "name": "ƯỚC HẸN PHÙ HOA.epub",
+      "mime": "application/epub+zip",
+      "size": 1523698,
+      "modified": "2026-08-15T16:09:27.000Z",
+      "checksum": "940277678f756a2aed2db1c13c8b951a",
+      "folder": false
+    },
+    {
+      "id": "1DYG8qdLYG2-s2alsNteLlsXQtoclzGsY",
+      "parent_id": "1TpqV5upe1oPxBe1QQ1onDCTcYfZn3o3I",
+      "name": "ƯỚC HẸN PHÙ HOA.pdf",
+      "mime": "application/pdf",
+      "size": 2132866,
+      "modified": "2026-08-15T16:09:24.000Z",
+      "checksum": "c088904e3c463f5c5dc71269be2028ae",
+      "folder": false
+    }
+  ]
+}

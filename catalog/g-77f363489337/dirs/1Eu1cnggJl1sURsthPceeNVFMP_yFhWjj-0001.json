@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1Eu1cnggJl1sURsthPceeNVFMP_yFhWjj",
+  "page": 1,
+  "items": [
+    {
+      "id": "16M3uzXlFpTuqcOfdOkv14K0jE9hkyMzB",
+      "parent_id": "1Eu1cnggJl1sURsthPceeNVFMP_yFhWjj",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 5727,
+      "modified": "2026-08-15T11:47:57.000Z",
+      "checksum": "f5bc5f46241128e5c6650a512f12de89",
+      "folder": false
+    },
+    {
+      "id": "11kXdc_sYjoN7weUrXzzH1XBMHStJkakX",
+      "parent_id": "1Eu1cnggJl1sURsthPceeNVFMP_yFhWjj",
+      "name": "SỨC MẠNH CỦA SỰ KHÍCH LỆ.epub",
+      "mime": "application/epub+zip",
+      "size": 476009,
+      "modified": "2026-08-15T11:49:16.000Z",
+      "checksum": "baf6202568c043ad4989da40ba555d2f",
+      "folder": false
+    },
+    {
+      "id": "1ZgAGTrgsZce6grO_Zs0VvILStqGC7Vxx",
+      "parent_id": "1Eu1cnggJl1sURsthPceeNVFMP_yFhWjj",
+      "name": "SỨC MẠNH CỦA SỰ KHÍCH LỆ.pdf",
+      "mime": "application/pdf",
+      "size": 795245,
+      "modified": "2026-08-15T11:49:09.000Z",
+      "checksum": "014a533c9a4a06f960021dbe56010474",
+      "folder": false
+    }
+  ]
+}

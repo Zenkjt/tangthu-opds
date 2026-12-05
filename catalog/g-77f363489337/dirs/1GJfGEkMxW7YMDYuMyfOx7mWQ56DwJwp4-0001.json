@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1GJfGEkMxW7YMDYuMyfOx7mWQ56DwJwp4",
+  "page": 1,
+  "items": [
+    {
+      "id": "1CVIIwvxl6_bGGjlb0tgVfUNl1NeJ0h_H",
+      "parent_id": "1GJfGEkMxW7YMDYuMyfOx7mWQ56DwJwp4",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3534,
+      "modified": "2026-08-15T12:04:05.000Z",
+      "checksum": "57215f2bbbf7b341f7bca9e09f9e60c3",
+      "folder": false
+    },
+    {
+      "id": "1Sos5nqt9TkKJF7-3jqnXyhMem6UjiAaS",
+      "parent_id": "1GJfGEkMxW7YMDYuMyfOx7mWQ56DwJwp4",
+      "name": "THUẬT QUẢN LÝ THỜI GIAN.epub",
+      "mime": "application/epub+zip",
+      "size": 282413,
+      "modified": "2026-08-15T12:04:11.000Z",
+      "checksum": "8eb2f6f0dc2b0e4a7dc98295e97ff525",
+      "folder": false
+    },
+    {
+      "id": "1T3Lm9ZWb0nWuc5SC6FPWZDAV0GvUzjxu",
+      "parent_id": "1GJfGEkMxW7YMDYuMyfOx7mWQ56DwJwp4",
+      "name": "THUẬT QUẢN LÝ THỜI GIAN.pdf",
+      "mime": "application/pdf",
+      "size": 668565,
+      "modified": "2026-08-15T12:04:09.000Z",
+      "checksum": "39e066d7903e29819aab2fb48ec7ba70",
+      "folder": false
+    }
+  ]
+}

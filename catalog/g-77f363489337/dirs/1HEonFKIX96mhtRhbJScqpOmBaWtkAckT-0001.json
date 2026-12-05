@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1HEonFKIX96mhtRhbJScqpOmBaWtkAckT",
+  "page": 1,
+  "items": [
+    {
+      "id": "1ZEt1COCMTJYxDhxN6LzrjNLWcml-YRMz",
+      "parent_id": "1HEonFKIX96mhtRhbJScqpOmBaWtkAckT",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2219,
+      "modified": "2026-08-15T05:39:04.000Z",
+      "checksum": "d3ccf49ba19ed7051affe05412f9db45",
+      "folder": false
+    },
+    {
+      "id": "1QgBP85n95GFLTKCOIgyYiEE5-56s3ASM",
+      "parent_id": "1HEonFKIX96mhtRhbJScqpOmBaWtkAckT",
+      "name": "THUẬT MARKETING.epub",
+      "mime": "application/epub+zip",
+      "size": 328577,
+      "modified": "2026-08-15T05:39:11.000Z",
+      "checksum": "5a7503629debdfcb06ff81b0b7b99767",
+      "folder": false
+    },
+    {
+      "id": "1a-oU9tD5-6LrboFAimhtD_nCyfHQ3hVY",
+      "parent_id": "1HEonFKIX96mhtRhbJScqpOmBaWtkAckT",
+      "name": "THUẬT MARKETING.pdf",
+      "mime": "application/pdf",
+      "size": 448528,
+      "modified": "2026-08-15T05:39:08.000Z",
+      "checksum": "19aa7308f0fde8f442fdbff2da8c69ba",
+      "folder": false
+    }
+  ]
+}

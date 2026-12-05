@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1xFAhWO4ctxJkj1l-bATBDbqDvq7VqQH1",
+  "page": 1,
+  "items": [
+    {
+      "id": "1BIHztaCzUT6XvrUal68SVqh_fsgENVBh",
+      "parent_id": "1xFAhWO4ctxJkj1l-bATBDbqDvq7VqQH1",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3824,
+      "modified": "2026-08-15T05:19:12.000Z",
+      "checksum": "d6c8113413fd2475c11bfd29df9017de",
+      "folder": false
+    },
+    {
+      "id": "1qxPGMniOdx4E88uh3xE7gDkTh01CSDpZ",
+      "parent_id": "1xFAhWO4ctxJkj1l-bATBDbqDvq7VqQH1",
+      "name": "ĐỔI MỚI TỪ CỐT LÕI.epub",
+      "mime": "application/epub+zip",
+      "size": 1132401,
+      "modified": "2026-08-15T05:19:20.000Z",
+      "checksum": "919c07c445357b5f4f4ba354a7de76be",
+      "folder": false
+    },
+    {
+      "id": "1TG5jzgF0Ke9CbTw3QNdUdSH4I20cnwg7",
+      "parent_id": "1xFAhWO4ctxJkj1l-bATBDbqDvq7VqQH1",
+      "name": "ĐỔI MỚI TỪ CỐT LÕI.pdf",
+      "mime": "application/pdf",
+      "size": 2228695,
+      "modified": "2026-08-15T05:19:17.000Z",
+      "checksum": "ce4f790eb9d6e8aabd8d8c3ce19c21f7",
+      "folder": false
+    }
+  ]
+}

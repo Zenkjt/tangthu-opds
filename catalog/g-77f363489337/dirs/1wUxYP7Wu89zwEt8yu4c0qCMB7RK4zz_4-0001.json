@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1wUxYP7Wu89zwEt8yu4c0qCMB7RK4zz_4",
+  "page": 1,
+  "items": [
+    {
+      "id": "1XVcVf2XD38J4AGpDO3ih4letHI4uQ30x",
+      "parent_id": "1wUxYP7Wu89zwEt8yu4c0qCMB7RK4zz_4",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1173,
+      "modified": "2026-08-15T04:53:07.000Z",
+      "checksum": "0b2acf744d9aa8a0c5968a519aa09ae6",
+      "folder": false
+    },
+    {
+      "id": "1JjSLJidkIa6mqwNxfpu27fe3EvZfmdck",
+      "parent_id": "1wUxYP7Wu89zwEt8yu4c0qCMB7RK4zz_4",
+      "name": "TỔNG ĐỐC HOÀNG DIỆU.epub",
+      "mime": "application/epub+zip",
+      "size": 258322,
+      "modified": "2026-08-15T04:53:14.000Z",
+      "checksum": "25f543858d19b6b5ba387e0cd6e424a1",
+      "folder": false
+    },
+    {
+      "id": "1NBVw1MTN4RmfvBH5ddeHhVr0NrfkBISm",
+      "parent_id": "1wUxYP7Wu89zwEt8yu4c0qCMB7RK4zz_4",
+      "name": "TỔNG ĐỐC HOÀNG DIỆU.pdf",
+      "mime": "application/pdf",
+      "size": 162007,
+      "modified": "2026-08-15T04:53:12.000Z",
+      "checksum": "fdafc1ac73fe00a817923dcb1d30ac85",
+      "folder": false
+    }
+  ]
+}

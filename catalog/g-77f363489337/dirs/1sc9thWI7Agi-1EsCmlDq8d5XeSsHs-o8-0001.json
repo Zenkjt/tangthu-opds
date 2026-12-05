@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1sc9thWI7Agi-1EsCmlDq8d5XeSsHs-o8",
+  "page": 1,
+  "items": [
+    {
+      "id": "1IRfFrUpl2LJ4BZuwKAjYa9ehC7y94tAF",
+      "parent_id": "1sc9thWI7Agi-1EsCmlDq8d5XeSsHs-o8",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 812,
+      "modified": "2026-08-15T04:43:47.000Z",
+      "checksum": "0fbfabd5dbd4b5c7768d74e3c209a868",
+      "folder": false
+    },
+    {
+      "id": "1J7o5ZZDFKqBHNH5NhHFVTfz4QcymsuYS",
+      "parent_id": "1sc9thWI7Agi-1EsCmlDq8d5XeSsHs-o8",
+      "name": "HOÀNG ĐẾ QUANG TRUNG.epub",
+      "mime": "application/epub+zip",
+      "size": 695594,
+      "modified": "2026-08-15T04:43:57.000Z",
+      "checksum": "ad417d10728adeb6781c33ddb633f79b",
+      "folder": false
+    },
+    {
+      "id": "1rXKCvcLHA0NHvWuSmbckzvbRfRIJj_rJ",
+      "parent_id": "1sc9thWI7Agi-1EsCmlDq8d5XeSsHs-o8",
+      "name": "HOÀNG ĐẾ QUANG TRUNG.pdf",
+      "mime": "application/pdf",
+      "size": 1867987,
+      "modified": "2026-08-15T04:43:55.000Z",
+      "checksum": "cb784a0438b9b3ee0a0b1a23b39b3d38",
+      "folder": false
+    }
+  ]
+}

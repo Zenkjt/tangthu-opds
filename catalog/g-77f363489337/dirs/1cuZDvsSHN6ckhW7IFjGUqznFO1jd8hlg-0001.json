@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1cuZDvsSHN6ckhW7IFjGUqznFO1jd8hlg",
+  "page": 1,
+  "items": [
+    {
+      "id": "11t6uCIX4hcHPa3b2j4l1EpkphNKiw3Uz",
+      "parent_id": "1cuZDvsSHN6ckhW7IFjGUqznFO1jd8hlg",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3368,
+      "modified": "2026-08-15T11:35:13.000Z",
+      "checksum": "1faadda97a45bfcb34a01f5f735baf2f",
+      "folder": false
+    },
+    {
+      "id": "1Zj_iB9HdifMPILHqvRqYKLObthnlj1C5",
+      "parent_id": "1cuZDvsSHN6ckhW7IFjGUqznFO1jd8hlg",
+      "name": "THIẾU NỮ TOÀN PHONG.epub",
+      "mime": "application/epub+zip",
+      "size": 3363617,
+      "modified": "2026-08-15T11:35:25.000Z",
+      "checksum": "3ae241acf9da02e3fdf25d9e4b62ecd6",
+      "folder": false
+    },
+    {
+      "id": "1z7WMMQHAFdRUHJRkVQhs5cJc4nzDrE3X",
+      "parent_id": "1cuZDvsSHN6ckhW7IFjGUqznFO1jd8hlg",
+      "name": "THIẾU NỮ TOÀN PHONG.pdf",
+      "mime": "application/pdf",
+      "size": 2800732,
+      "modified": "2026-08-15T11:35:20.000Z",
+      "checksum": "d2a946b5be4f4772b52d9291965c0ad5",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1YtLmjH9jchQWuXTDx78UEYO2jjX501SF",
+  "page": 1,
+  "items": [
+    {
+      "id": "1SroxHbztuWCM2cBIeGBiL1e7CSGLt-tk",
+      "parent_id": "1YtLmjH9jchQWuXTDx78UEYO2jjX501SF",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2887,
+      "modified": "2026-08-15T11:42:09.000Z",
+      "checksum": "30c4a6e1148224f7a84d3e4a594a505a",
+      "folder": false
+    },
+    {
+      "id": "1Th1yeSX9SmvGfSWbVmyXP9Zjwd0Te78S",
+      "parent_id": "1YtLmjH9jchQWuXTDx78UEYO2jjX501SF",
+      "name": "DÁM HẠNH PHÚC.epub",
+      "mime": "application/epub+zip",
+      "size": 287940,
+      "modified": "2026-08-15T11:42:19.000Z",
+      "checksum": "a9210dd829c5bead2dd0e8318a81306e",
+      "folder": false
+    },
+    {
+      "id": "17qyL-Awm5SPs61n21wcL84C8czlYakTw",
+      "parent_id": "1YtLmjH9jchQWuXTDx78UEYO2jjX501SF",
+      "name": "DÁM HẠNH PHÚC.pdf",
+      "mime": "application/pdf",
+      "size": 1007825,
+      "modified": "2026-08-15T11:42:16.000Z",
+      "checksum": "d310402a4fe5819800d14a42bed34f07",
+      "folder": false
+    }
+  ]
+}

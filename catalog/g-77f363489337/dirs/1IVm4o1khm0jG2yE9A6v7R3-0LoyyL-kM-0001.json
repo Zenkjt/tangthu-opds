@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1IVm4o1khm0jG2yE9A6v7R3-0LoyyL-kM",
+  "page": 1,
+  "items": [
+    {
+      "id": "1e-6IyvY4QOpk1k7UXzfVMwJcxP4xPcyN",
+      "parent_id": "1IVm4o1khm0jG2yE9A6v7R3-0LoyyL-kM",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 10298,
+      "modified": "2026-08-15T05:16:02.000Z",
+      "checksum": "d9a35e580a3095c3c88246f9faeeead2",
+      "folder": false
+    },
+    {
+      "id": "1wq_h_LmVjF1tRvl6rKSuEe-BlBZm4ka7",
+      "parent_id": "1IVm4o1khm0jG2yE9A6v7R3-0LoyyL-kM",
+      "name": "NGUYÊN LÝ THỨ NĂM.epub",
+      "mime": "application/epub+zip",
+      "size": 1457115,
+      "modified": "2026-08-15T05:16:22.000Z",
+      "checksum": "b6604d9f8b694cf23df11dcaa1c2cf28",
+      "folder": false
+    },
+    {
+      "id": "1XpCz9ykmxQb8MPrO5A2r80oDBOUr6f-l",
+      "parent_id": "1IVm4o1khm0jG2yE9A6v7R3-0LoyyL-kM",
+      "name": "NGUYÊN LÝ THỨ NĂM.pdf",
+      "mime": "application/pdf",
+      "size": 2989476,
+      "modified": "2026-08-15T05:16:16.000Z",
+      "checksum": "28ac9e3a5425857e08001495d1cdb6a6",
+      "folder": false
+    }
+  ]
+}

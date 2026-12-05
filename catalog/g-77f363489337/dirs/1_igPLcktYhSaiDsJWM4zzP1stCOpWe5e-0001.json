@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1_igPLcktYhSaiDsJWM4zzP1stCOpWe5e",
+  "page": 1,
+  "items": [
+    {
+      "id": "1UTXq-nVgPHv7d1QzddfQXD51F2vGHU2L",
+      "parent_id": "1_igPLcktYhSaiDsJWM4zzP1stCOpWe5e",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1079,
+      "modified": "2026-08-15T05:12:32.000Z",
+      "checksum": "12a5ff531d33c9d02fce445bc5881fc1",
+      "folder": false
+    },
+    {
+      "id": "1E0c8Nw-lchxb5a2Ig6-J81s4xXWr-w74",
+      "parent_id": "1_igPLcktYhSaiDsJWM4zzP1stCOpWe5e",
+      "name": "THUẬT ĐẤU TRÍ CHÂU Á.epub",
+      "mime": "application/epub+zip",
+      "size": 653480,
+      "modified": "2026-08-15T05:12:40.000Z",
+      "checksum": "9ecf6c4f3a9a8683112eca4ee5963dc1",
+      "folder": false
+    },
+    {
+      "id": "1aiTik7SOS_rG2pEouz5vETJMh4A6vpSe",
+      "parent_id": "1_igPLcktYhSaiDsJWM4zzP1stCOpWe5e",
+      "name": "THUẬT ĐẤU TRÍ CHÂU Á.pdf",
+      "mime": "application/pdf",
+      "size": 1830381,
+      "modified": "2026-08-15T05:12:37.000Z",
+      "checksum": "934464588972635c79b10272d22ba031",
+      "folder": false
+    }
+  ]
+}

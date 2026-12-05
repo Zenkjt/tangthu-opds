@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1G6WekvYtQxlCQMj3GvrsC0UMnayKmb0V",
+  "page": 1,
+  "items": [
+    {
+      "id": "1Q6l92LjXq0MYCftlS0a2IIHT20SNcbiA",
+      "parent_id": "1G6WekvYtQxlCQMj3GvrsC0UMnayKmb0V",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 7301,
+      "modified": "2026-08-15T04:37:40.000Z",
+      "checksum": "283bf907ab83f583da050ddb4f78ce9e",
+      "folder": false
+    },
+    {
+      "id": "1OgR3YdvJE4eirYldCCRH2i00jsWXIuHY",
+      "parent_id": "1G6WekvYtQxlCQMj3GvrsC0UMnayKmb0V",
+      "name": "SỬ THI ODYSSEY - HOMER.epub",
+      "mime": "application/epub+zip",
+      "size": 1956777,
+      "modified": "2026-08-15T04:37:51.000Z",
+      "checksum": "5374e5ced6b273f94b9448ea8879e018",
+      "folder": false
+    },
+    {
+      "id": "1VgSlymm1Yji-AxIzMoRXKb_Ltfta8ue1",
+      "parent_id": "1G6WekvYtQxlCQMj3GvrsC0UMnayKmb0V",
+      "name": "SỬ THI ODYSSEY - HOMER.pdf",
+      "mime": "application/pdf",
+      "size": 3362235,
+      "modified": "2026-08-15T04:37:48.000Z",
+      "checksum": "8e4321b1c3b694bca0acd9369b9c5b4b",
+      "folder": false
+    }
+  ]
+}

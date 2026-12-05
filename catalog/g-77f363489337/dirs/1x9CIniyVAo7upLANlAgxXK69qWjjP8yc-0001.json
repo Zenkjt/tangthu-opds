@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1x9CIniyVAo7upLANlAgxXK69qWjjP8yc",
+  "page": 1,
+  "items": [
+    {
+      "id": "1Ga01iMLzHu4a287TMXglOID6Cr3ZdusI",
+      "parent_id": "1x9CIniyVAo7upLANlAgxXK69qWjjP8yc",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 567,
+      "modified": "2026-08-15T05:20:05.000Z",
+      "checksum": "03548123d79fecd52a6e53e5bc4fda1d",
+      "folder": false
+    },
+    {
+      "id": "1BKQLhRcHVoH5JRV7Kt4Hh2MDi7W5umQC",
+      "parent_id": "1x9CIniyVAo7upLANlAgxXK69qWjjP8yc",
+      "name": "SỨC MẠNH CỦA NHỮNG CON SỐ.epub",
+      "mime": "application/epub+zip",
+      "size": 2796905,
+      "modified": "2026-08-15T05:20:12.000Z",
+      "checksum": "86d462cef6ffbb0f56843658f9ea1a80",
+      "folder": false
+    },
+    {
+      "id": "1cFRnkFKwnmYSAqN9OKjfMUifvLlnaNZx",
+      "parent_id": "1x9CIniyVAo7upLANlAgxXK69qWjjP8yc",
+      "name": "SỨC MẠNH CỦA NHỮNG CON SỐ.pdf",
+      "mime": "application/pdf",
+      "size": 3097970,
+      "modified": "2026-08-15T05:20:09.000Z",
+      "checksum": "f7ab0eb254891286a9e15de6c9af386e",
+      "folder": false
+    }
+  ]
+}

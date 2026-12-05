@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1Ppgj_sxnpIKkwEA1OsNIkfQYenji0mLn",
+  "page": 1,
+  "items": [
+    {
+      "id": "1tYBQFNhrwFR-JQNOiKdkqP8JYPzGkZLA",
+      "parent_id": "1Ppgj_sxnpIKkwEA1OsNIkfQYenji0mLn",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 8649,
+      "modified": "2026-08-15T04:32:40.000Z",
+      "checksum": "6958f28045fb71f2ccc34a8b58b5b862",
+      "folder": false
+    },
+    {
+      "id": "1kppYFg4kn1J_EvCLPBJRfCg4ERVMJ_QS",
+      "parent_id": "1Ppgj_sxnpIKkwEA1OsNIkfQYenji0mLn",
+      "name": "MẢNH VỤN VĂN HỌC SỬ.epub",
+      "mime": "application/epub+zip",
+      "size": 432339,
+      "modified": "2026-08-15T04:32:49.000Z",
+      "checksum": "b4b537b72c51e48a73b12a55911747c5",
+      "folder": false
+    },
+    {
+      "id": "1vEWDt_tZAsIGiLG0YQWXNNPWVacKSzGk",
+      "parent_id": "1Ppgj_sxnpIKkwEA1OsNIkfQYenji0mLn",
+      "name": "MẢNH VỤN VĂN HỌC SỬ.pdf",
+      "mime": "application/pdf",
+      "size": 1246134,
+      "modified": "2026-08-15T04:32:46.000Z",
+      "checksum": "44435d5c81fa5b942ab9ebdbd44991fb",
+      "folder": false
+    }
+  ]
+}

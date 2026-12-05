@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1ew5QW1V516qIR0hRvAt161PULMwoUPea",
+  "page": 1,
+  "items": [
+    {
+      "id": "1HPumTVi0AlouMEV8dr7XqIE0p4xuyoqL",
+      "parent_id": "1ew5QW1V516qIR0hRvAt161PULMwoUPea",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1456,
+      "modified": "2026-08-15T04:44:47.000Z",
+      "checksum": "ec0df302502919469acb031df2688da8",
+      "folder": false
+    },
+    {
+      "id": "1yiSDNzR2aO9TMdcOzntFavVdPzKJD5kF",
+      "parent_id": "1ew5QW1V516qIR0hRvAt161PULMwoUPea",
+      "name": "LỊCH SỬ VIỆT NAM THỜI ĐẦU HẬU LÊ.epub",
+      "mime": "application/epub+zip",
+      "size": 240850,
+      "modified": "2026-08-15T04:44:53.000Z",
+      "checksum": "e902f3e41718fd77d328ce07255a979b",
+      "folder": false
+    },
+    {
+      "id": "1930_7du4h3xex3rzBNMQOqXHBZ9rYo_M",
+      "parent_id": "1ew5QW1V516qIR0hRvAt161PULMwoUPea",
+      "name": "LỊCH SỬ VIỆT NAM THỜI ĐẦU HẬU LÊ.pdf",
+      "mime": "application/pdf",
+      "size": 107996,
+      "modified": "2026-08-15T04:44:51.000Z",
+      "checksum": "9401dc9ff17b8628242281120cb03d7a",
+      "folder": false
+    }
+  ]
+}

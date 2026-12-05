@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1oRMaJRE78cQ8qP0-X20jXsZ1Y8fuPyxt",
+  "page": 1,
+  "items": [
+    {
+      "id": "1swMkVAUiBB9O5_BzAa0w_I89J6KvLLwV",
+      "parent_id": "1oRMaJRE78cQ8qP0-X20jXsZ1Y8fuPyxt",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2319,
+      "modified": "2026-08-15T05:36:47.000Z",
+      "checksum": "ca9ac0791a3703bfab79a0904930602a",
+      "folder": false
+    },
+    {
+      "id": "1I7pkaqT_O_-h7wwRkf7rd803Bf3IKT4Y",
+      "parent_id": "1oRMaJRE78cQ8qP0-X20jXsZ1Y8fuPyxt",
+      "name": "KINH THÁNH VỀ NGHỆ THUẬT BÁN HÀNG.epub",
+      "mime": "application/epub+zip",
+      "size": 592975,
+      "modified": "2026-08-15T05:37:01.000Z",
+      "checksum": "f79286f39f9513c458fde0db39ced1d1",
+      "folder": false
+    },
+    {
+      "id": "1hxvDFE2V-k6xbnmlENTAGfTx_rld5fhh",
+      "parent_id": "1oRMaJRE78cQ8qP0-X20jXsZ1Y8fuPyxt",
+      "name": "KINH THÁNH VỀ NGHỆ THUẬT BÁN HÀNG.pdf",
+      "mime": "application/pdf",
+      "size": 1243386,
+      "modified": "2026-08-15T05:36:56.000Z",
+      "checksum": "01b7970fcb1cc79058830267eaf2904d",
+      "folder": false
+    }
+  ]
+}

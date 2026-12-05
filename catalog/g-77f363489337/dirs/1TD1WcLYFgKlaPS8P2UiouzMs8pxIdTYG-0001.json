@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1TD1WcLYFgKlaPS8P2UiouzMs8pxIdTYG",
+  "page": 1,
+  "items": [
+    {
+      "id": "1V5Mk0OW2xrQ9QPaq4TvLB0r6DxwpNIpl",
+      "parent_id": "1TD1WcLYFgKlaPS8P2UiouzMs8pxIdTYG",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 6520,
+      "modified": "2026-08-15T04:32:28.000Z",
+      "checksum": "3da818bef30db0b13c4c36523ee9ff52",
+      "folder": false
+    },
+    {
+      "id": "1kd9weZDb5WgG3gd_i2kCdAaHuwLRiwFe",
+      "parent_id": "1TD1WcLYFgKlaPS8P2UiouzMs8pxIdTYG",
+      "name": "HÀN MÔN TRẠNG NGUYÊN.epub",
+      "mime": "application/epub+zip",
+      "size": 400762,
+      "modified": "2026-08-15T04:32:35.000Z",
+      "checksum": "401f65899e7c56185446afcd19cf1fda",
+      "folder": false
+    },
+    {
+      "id": "1fWPZ3qs6QKW7Xy1kuCNC16HXY1NO8aHA",
+      "parent_id": "1TD1WcLYFgKlaPS8P2UiouzMs8pxIdTYG",
+      "name": "HÀN MÔN TRẠNG NGUYÊN.pdf",
+      "mime": "application/pdf",
+      "size": 603874,
+      "modified": "2026-08-15T04:32:32.000Z",
+      "checksum": "44ae5180dd4fd4896b4672b990fe4a0d",
+      "folder": false
+    }
+  ]
+}

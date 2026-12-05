@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1zvD_Ur0YxD8zUYF9lieOUrV98V5PQEYV",
+  "page": 1,
+  "items": [
+    {
+      "id": "1GgzIKCPcn4P5aJOCUYWRUnjrAYeRfuRv",
+      "parent_id": "1zvD_Ur0YxD8zUYF9lieOUrV98V5PQEYV",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2514,
+      "modified": "2026-08-15T04:19:42.000Z",
+      "checksum": "b09da4d39ff0aeb785c4638f78e0ed12",
+      "folder": false
+    },
+    {
+      "id": "1YBGcyhiTXtkFz4AduNDVQtOgEtqBfaRu",
+      "parent_id": "1zvD_Ur0YxD8zUYF9lieOUrV98V5PQEYV",
+      "name": "NÔNG NGHIỆP SẠCH.epub",
+      "mime": "application/epub+zip",
+      "size": 189221,
+      "modified": "2026-08-15T04:19:48.000Z",
+      "checksum": "342cd1ef707317b9ec908784da080bf1",
+      "folder": false
+    },
+    {
+      "id": "1q0TO4gDdXP3mQkXjhNDVZJsbJvC5flAW",
+      "parent_id": "1zvD_Ur0YxD8zUYF9lieOUrV98V5PQEYV",
+      "name": "NÔNG NGHIỆP SẠCH.pdf",
+      "mime": "application/pdf",
+      "size": 278516,
+      "modified": "2026-08-15T04:19:45.000Z",
+      "checksum": "bb2bfbd66626f06d0ca60ede8780fc4d",
+      "folder": false
+    }
+  ]
+}

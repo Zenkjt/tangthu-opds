@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1SYN9WUtTko-E2rCg5Z5uFZ5jP0x8322N",
+  "page": 1,
+  "items": [
+    {
+      "id": "1qwnHIPdyNUd6RFEetVqKNuWHHAC_dvtb",
+      "parent_id": "1SYN9WUtTko-E2rCg5Z5uFZ5jP0x8322N",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 982,
+      "modified": "2026-08-15T04:54:24.000Z",
+      "checksum": "2ec05fff90db1703638829b6bc156ef4",
+      "folder": false
+    },
+    {
+      "id": "1y1J5aD7K2hN4Yb8E4dCt50IcyPSKwmCP",
+      "parent_id": "1SYN9WUtTko-E2rCg5Z5uFZ5jP0x8322N",
+      "name": "NHÀ THƠ XUÂN DIỆU.epub",
+      "mime": "application/epub+zip",
+      "size": 296637,
+      "modified": "2026-08-15T04:54:44.000Z",
+      "checksum": "1a27aba19713fe220f4df3ac3f913e81",
+      "folder": false
+    },
+    {
+      "id": "1u9EpuWJBmO1k9vFx3ZZI7vicQSytAi21",
+      "parent_id": "1SYN9WUtTko-E2rCg5Z5uFZ5jP0x8322N",
+      "name": "NHÀ THƠ XUÂN DIỆU.pdf",
+      "mime": "application/pdf",
+      "size": 88776,
+      "modified": "2026-08-15T04:54:28.000Z",
+      "checksum": "6b2394eca33b89d21fe1ecbe6077e45a",
+      "folder": false
+    }
+  ]
+}

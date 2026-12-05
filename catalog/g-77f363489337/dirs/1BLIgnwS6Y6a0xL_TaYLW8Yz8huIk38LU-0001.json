@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1BLIgnwS6Y6a0xL_TaYLW8Yz8huIk38LU",
+  "page": 1,
+  "items": [
+    {
+      "id": "1xJ9AaFBGeAhsUwm1eyJfFftD3JyTsNte",
+      "parent_id": "1BLIgnwS6Y6a0xL_TaYLW8Yz8huIk38LU",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 6606,
+      "modified": "2026-08-15T04:46:29.000Z",
+      "checksum": "fae85fa959550fcfe687838658311e5f",
+      "folder": false
+    },
+    {
+      "id": "1PSsrPbHCa1k7u98jFfFfH-zMigavJRnK",
+      "parent_id": "1BLIgnwS6Y6a0xL_TaYLW8Yz8huIk38LU",
+      "name": "GIỌT LỆ TRONG HỒN.epub",
+      "mime": "application/epub+zip",
+      "size": 386505,
+      "modified": "2026-08-15T04:46:40.000Z",
+      "checksum": "ddc1aa8dac0030b5abfa1f7bf84d2f8c",
+      "folder": false
+    },
+    {
+      "id": "1D0TGhLlMBXbM-tprdTMOARfC2kjVZIdu",
+      "parent_id": "1BLIgnwS6Y6a0xL_TaYLW8Yz8huIk38LU",
+      "name": "GIỌT LỆ TRONG HỒN.pdf",
+      "mime": "application/pdf",
+      "size": 890535,
+      "modified": "2026-08-15T04:46:37.000Z",
+      "checksum": "c97584d80b701d65811ab770d37b08ba",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1Xep34IurkDDPlIo8_tywNH7MxXb_pGN9",
+  "page": 1,
+  "items": [
+    {
+      "id": "1nOusxpYpIzt9tBnpUFpIhWNP1VbaKryQ",
+      "parent_id": "1Xep34IurkDDPlIo8_tywNH7MxXb_pGN9",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4370,
+      "modified": "2026-08-15T11:34:22.000Z",
+      "checksum": "4a047131fd9ce188ab454db2da4f0f87",
+      "folder": false
+    },
+    {
+      "id": "1I9ys_gMFxdTm8fqN4CDJGZ6Zpc-bEnml",
+      "parent_id": "1Xep34IurkDDPlIo8_tywNH7MxXb_pGN9",
+      "name": "THIỀN ĐỐN NGỘ.epub",
+      "mime": "application/epub+zip",
+      "size": 433794,
+      "modified": "2026-08-15T11:34:29.000Z",
+      "checksum": "327226280ae7d5631bfc7c7c02e656df",
+      "folder": false
+    },
+    {
+      "id": "1ElnqVothtr5stB1sgmGy6NWc359TC3VO",
+      "parent_id": "1Xep34IurkDDPlIo8_tywNH7MxXb_pGN9",
+      "name": "THIỀN ĐỐN NGỘ.pdf",
+      "mime": "application/pdf",
+      "size": 723768,
+      "modified": "2026-08-15T11:34:26.000Z",
+      "checksum": "d9cc7a445242ee899ecfa68c5ce0fdb8",
+      "folder": false
+    }
+  ]
+}

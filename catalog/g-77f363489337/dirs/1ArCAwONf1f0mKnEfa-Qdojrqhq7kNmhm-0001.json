@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1ArCAwONf1f0mKnEfa-Qdojrqhq7kNmhm",
+  "page": 1,
+  "items": [
+    {
+      "id": "1LXrhrNLfdTP6ngb37Y0yJ9Vfhff0wXWk",
+      "parent_id": "1ArCAwONf1f0mKnEfa-Qdojrqhq7kNmhm",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2245,
+      "modified": "2026-08-15T04:51:57.000Z",
+      "checksum": "00f25af8ddc78741d0d3b6dafccafa75",
+      "folder": false
+    },
+    {
+      "id": "1PzIJGEnRiSTfO54Qvt_VVJBv8azTUbOP",
+      "parent_id": "1ArCAwONf1f0mKnEfa-Qdojrqhq7kNmhm",
+      "name": "TRUYỆN PHẬT THÍCH CA.epub",
+      "mime": "application/epub+zip",
+      "size": 1059117,
+      "modified": "2026-08-15T04:52:06.000Z",
+      "checksum": "a2867bb6bb377ac9aa30a869c4a03c55",
+      "folder": false
+    },
+    {
+      "id": "1Ygvihw0FTBIL-r_1S8QxfxgX1YwNtIgx",
+      "parent_id": "1ArCAwONf1f0mKnEfa-Qdojrqhq7kNmhm",
+      "name": "TRUYỆN PHẬT THÍCH CA.pdf",
+      "mime": "application/pdf",
+      "size": 725564,
+      "modified": "2026-08-15T04:52:03.000Z",
+      "checksum": "a4d55ad44fd10de4b9d2b7fd98affdd6",
+      "folder": false
+    }
+  ]
+}

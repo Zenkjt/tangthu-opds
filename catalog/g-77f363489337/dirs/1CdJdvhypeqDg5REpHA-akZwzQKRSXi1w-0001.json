@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1CdJdvhypeqDg5REpHA-akZwzQKRSXi1w",
+  "page": 1,
+  "items": [
+    {
+      "id": "1NSISSHzY6Oup2JbcFZ1u8n1c2WHUXz6S",
+      "parent_id": "1CdJdvhypeqDg5REpHA-akZwzQKRSXi1w",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4393,
+      "modified": "2026-08-15T11:54:04.000Z",
+      "checksum": "72447bcff9ba907513f1cbb66428aae7",
+      "folder": false
+    },
+    {
+      "id": "1WHTVHzgn5-QncJjrGEHrZiU7OBrX3qI-",
+      "parent_id": "1CdJdvhypeqDg5REpHA-akZwzQKRSXi1w",
+      "name": "DÁM NGHĨ LỚN.epub",
+      "mime": "application/epub+zip",
+      "size": 596675,
+      "modified": "2026-08-15T11:54:11.000Z",
+      "checksum": "665d37cbef4fe65590d9e8ef4ac116cb",
+      "folder": false
+    },
+    {
+      "id": "1uk9WIZ2IW6TkyLJjdWVjUYvKEYzvzTa2",
+      "parent_id": "1CdJdvhypeqDg5REpHA-akZwzQKRSXi1w",
+      "name": "DÁM NGHĨ LỚN.pdf",
+      "mime": "application/pdf",
+      "size": 3406351,
+      "modified": "2026-08-15T11:54:08.000Z",
+      "checksum": "ac8e4a975d89daf27c562554f619810e",
+      "folder": false
+    }
+  ]
+}

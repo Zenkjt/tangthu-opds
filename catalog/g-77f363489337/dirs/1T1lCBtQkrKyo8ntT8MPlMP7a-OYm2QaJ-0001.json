@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1T1lCBtQkrKyo8ntT8MPlMP7a-OYm2QaJ",
+  "page": 1,
+  "items": [
+    {
+      "id": "1KVj0xweW-5zM_zltavs7kvuW-o9W6uC-",
+      "parent_id": "1T1lCBtQkrKyo8ntT8MPlMP7a-OYm2QaJ",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 829,
+      "modified": "2026-08-15T04:18:49.000Z",
+      "checksum": "11dfd34f45eb0963d9c6b3def0bd8b62",
+      "folder": false
+    },
+    {
+      "id": "1hA1Py0q6UY40vqMfKfpj_8Toe9jIte-J",
+      "parent_id": "1T1lCBtQkrKyo8ntT8MPlMP7a-OYm2QaJ",
+      "name": "KINH NGHIỆM LÀM VƯỜN.epub",
+      "mime": "application/epub+zip",
+      "size": 4778427,
+      "modified": "2026-08-15T04:18:56.000Z",
+      "checksum": "b429405a36825408622cb3ecd9766644",
+      "folder": false
+    },
+    {
+      "id": "1xY5TBxA6oyHsuGHtqhL7B3LsvIX5tguI",
+      "parent_id": "1T1lCBtQkrKyo8ntT8MPlMP7a-OYm2QaJ",
+      "name": "KINH NGHIỆM LÀM VƯỜN.pdf",
+      "mime": "application/pdf",
+      "size": 1936353,
+      "modified": "2026-08-15T04:18:53.000Z",
+      "checksum": "84a2c7ecf4bbfde76c4904a1a88f3a6c",
+      "folder": false
+    }
+  ]
+}

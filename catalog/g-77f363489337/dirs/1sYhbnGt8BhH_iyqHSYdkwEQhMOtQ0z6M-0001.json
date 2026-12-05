@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1sYhbnGt8BhH_iyqHSYdkwEQhMOtQ0z6M",
+  "page": 1,
+  "items": [
+    {
+      "id": "18ISLI2tXoPL82HiqIUCILZRCslRjBkAt",
+      "parent_id": "1sYhbnGt8BhH_iyqHSYdkwEQhMOtQ0z6M",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3201,
+      "modified": "2026-08-15T05:13:41.000Z",
+      "checksum": "4bbab10dba72c57a38148c700a3f5d2e",
+      "folder": false
+    },
+    {
+      "id": "1lGkI4H4LAdM8sKyMK0dvC82Ds_3DOasm",
+      "parent_id": "1sYhbnGt8BhH_iyqHSYdkwEQhMOtQ0z6M",
+      "name": "DÁM LÀM GIÀU.epub",
+      "mime": "application/epub+zip",
+      "size": 1987099,
+      "modified": "2026-08-15T05:13:49.000Z",
+      "checksum": "927eb5bd3639a48f6774b15e8229a3b3",
+      "folder": false
+    },
+    {
+      "id": "18NKNoguovrnUQvlp97sf2-KGerSLgCZK",
+      "parent_id": "1sYhbnGt8BhH_iyqHSYdkwEQhMOtQ0z6M",
+      "name": "DÁM LÀM GIÀU.pdf",
+      "mime": "application/pdf",
+      "size": 2833704,
+      "modified": "2026-08-15T05:13:46.000Z",
+      "checksum": "21e11de43888a47d0c4fc734d9a3daa7",
+      "folder": false
+    }
+  ]
+}

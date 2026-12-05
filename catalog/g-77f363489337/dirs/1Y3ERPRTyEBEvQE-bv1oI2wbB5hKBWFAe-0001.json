@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1Y3ERPRTyEBEvQE-bv1oI2wbB5hKBWFAe",
+  "page": 1,
+  "items": [
+    {
+      "id": "1sHCOpXVYrpQSqgg1jI1zCIx6iky7bwLl",
+      "parent_id": "1Y3ERPRTyEBEvQE-bv1oI2wbB5hKBWFAe",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4317,
+      "modified": "2026-08-15T04:31:56.000Z",
+      "checksum": "affe36675b17e617b988f28d672ad01d",
+      "folder": false
+    },
+    {
+      "id": "1V26KnkaMFGwd5zZc9PwZ4ElI9mv9XoCI",
+      "parent_id": "1Y3ERPRTyEBEvQE-bv1oI2wbB5hKBWFAe",
+      "name": "TÙY ĐƯỜNG DIỄN NGHĨA.epub",
+      "mime": "application/epub+zip",
+      "size": 1667969,
+      "modified": "2026-08-15T04:32:10.000Z",
+      "checksum": "b22bb5d481088d971014be586c8cd040",
+      "folder": false
+    },
+    {
+      "id": "1PLBicNYQU3VOld3IcqLiWf4LW2HOEEdo",
+      "parent_id": "1Y3ERPRTyEBEvQE-bv1oI2wbB5hKBWFAe",
+      "name": "TÙY ĐƯỜNG DIỄN NGHĨA.pdf",
+      "mime": "application/pdf",
+      "size": 5585523,
+      "modified": "2026-08-15T04:32:06.000Z",
+      "checksum": "67490771e5b8bec1939dde999b44be86",
+      "folder": false
+    }
+  ]
+}

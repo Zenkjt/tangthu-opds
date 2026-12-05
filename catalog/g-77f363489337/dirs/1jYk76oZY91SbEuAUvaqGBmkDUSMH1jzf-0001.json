@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1jYk76oZY91SbEuAUvaqGBmkDUSMH1jzf",
+  "page": 1,
+  "items": [
+    {
+      "id": "1zK0HzKulH0walt1gxMsdIR4slTTEHHi7",
+      "parent_id": "1jYk76oZY91SbEuAUvaqGBmkDUSMH1jzf",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 849,
+      "modified": "2026-08-15T12:02:56.000Z",
+      "checksum": "b6a9f7f104723fede7f8443f5a38773a",
+      "folder": false
+    },
+    {
+      "id": "1LKC83QGyzI2O-GSYSAPMR9jzVnbqTePl",
+      "parent_id": "1jYk76oZY91SbEuAUvaqGBmkDUSMH1jzf",
+      "name": "GƯƠNG CHIẾN ĐẤU.epub",
+      "mime": "application/epub+zip",
+      "size": 574430,
+      "modified": "2026-08-15T12:03:03.000Z",
+      "checksum": "ef14bbc20bd9f449a1d318ac258fbd9f",
+      "folder": false
+    },
+    {
+      "id": "1L2jKuhu0lsIJjcRhOXe6cTVmXxUQmMnr",
+      "parent_id": "1jYk76oZY91SbEuAUvaqGBmkDUSMH1jzf",
+      "name": "GƯƠNG CHIẾN ĐẤU.pdf",
+      "mime": "application/pdf",
+      "size": 982984,
+      "modified": "2026-08-15T12:03:00.000Z",
+      "checksum": "2a8ea0a3110b5b6638b4aab0cf4fec03",
+      "folder": false
+    }
+  ]
+}

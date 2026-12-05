@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1xRFGQtvlLBQWnxIfxZ7ZiqcjpWl2xZqk",
+  "page": 1,
+  "items": [
+    {
+      "id": "1YiLHXA2w-03GXa4sFet1xlqkPsY4VGfm",
+      "parent_id": "1xRFGQtvlLBQWnxIfxZ7ZiqcjpWl2xZqk",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 12041,
+      "modified": "2026-08-15T05:23:21.000Z",
+      "checksum": "96e2290c959e04e1b5a26c9bff3f0523",
+      "folder": false
+    },
+    {
+      "id": "1eLLd05VaIOktReTjJgYwTmRns6OR27vb",
+      "parent_id": "1xRFGQtvlLBQWnxIfxZ7ZiqcjpWl2xZqk",
+      "name": "SỨC MẠNH CỦA SỰ MƠ HỒ VÀ BÍ ẨN.epub",
+      "mime": "application/epub+zip",
+      "size": 570363,
+      "modified": "2026-08-15T05:23:29.000Z",
+      "checksum": "517464d7e6bfe445eeeeb23535db752c",
+      "folder": false
+    },
+    {
+      "id": "1Keyj6d-LAprvO1uRyeq0a2M-dauD5eEi",
+      "parent_id": "1xRFGQtvlLBQWnxIfxZ7ZiqcjpWl2xZqk",
+      "name": "SỨC MẠNH CỦA SỰ MƠ HỒ VÀ BÍ ẨN.pdf",
+      "mime": "application/pdf",
+      "size": 1608489,
+      "modified": "2026-08-15T05:23:26.000Z",
+      "checksum": "f3c2ea21430c244857375218bfde0e60",
+      "folder": false
+    }
+  ]
+}

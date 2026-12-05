@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "11lRTMZfH77Atr1dIeVIonEYEQxEQSdZ8",
+  "page": 1,
+  "items": [
+    {
+      "id": "1RQQoJcwVM8LztWqX7KhKWvgJdxRTlSex",
+      "parent_id": "11lRTMZfH77Atr1dIeVIonEYEQxEQSdZ8",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3998,
+      "modified": "2026-08-15T12:03:15.000Z",
+      "checksum": "09377d890a6f03900847f1aea0a41638",
+      "folder": false
+    },
+    {
+      "id": "16vIn4ZDrubjBf5L-h2GW8ctwq-7TnNaT",
+      "parent_id": "11lRTMZfH77Atr1dIeVIonEYEQxEQSdZ8",
+      "name": "HẠNH PHÚC TUỲ CÁCH NHÌN.epub",
+      "mime": "application/epub+zip",
+      "size": 555257,
+      "modified": "2026-08-15T12:03:22.000Z",
+      "checksum": "abe3d68c104707237afda2d569c58a13",
+      "folder": false
+    },
+    {
+      "id": "1roD8dbPw_PIYrkoCkLJDm6PwPcHF_pxo",
+      "parent_id": "11lRTMZfH77Atr1dIeVIonEYEQxEQSdZ8",
+      "name": "HẠNH PHÚC TUỲ CÁCH NHÌN.pdf",
+      "mime": "application/pdf",
+      "size": 1305935,
+      "modified": "2026-08-15T12:03:20.000Z",
+      "checksum": "19d119b56308ca50a0be565369669ef2",
+      "folder": false
+    }
+  ]
+}

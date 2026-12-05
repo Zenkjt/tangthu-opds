@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1TK0pARLl3WWDHPV9HrCRcjHBtz1s0-rg",
+  "page": 1,
+  "items": [
+    {
+      "id": "1ChejPwpEap8HmWdzPAbrPEgDZ51S4HYR",
+      "parent_id": "1TK0pARLl3WWDHPV9HrCRcjHBtz1s0-rg",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 4444,
+      "modified": "2026-08-15T14:46:48.000Z",
+      "checksum": "6de785c5d363ba29cb1bd6e597e5afc0",
+      "folder": false
+    },
+    {
+      "id": "1NPFzD81-PSQ3UsOm89eTcqgeio1dYOWO",
+      "parent_id": "1TK0pARLl3WWDHPV9HrCRcjHBtz1s0-rg",
+      "name": "ULYSSES MOORE TẬP 1 CÁNH CỬA THỜI GIAN.epub",
+      "mime": "application/epub+zip",
+      "size": 993231,
+      "modified": "2026-08-15T14:47:27.000Z",
+      "checksum": "937a27d435ff352fb903a7efdf2a4ea2",
+      "folder": false
+    },
+    {
+      "id": "1G91nyg1Pvhh5a7MLborFYh0Ixhvr1nRf",
+      "parent_id": "1TK0pARLl3WWDHPV9HrCRcjHBtz1s0-rg",
+      "name": "ULYSSES MOORE TẬP 1 CÁNH CỬA THỜI GIAN.pdf",
+      "mime": "application/pdf",
+      "size": 939135,
+      "modified": "2026-08-15T14:47:02.000Z",
+      "checksum": "400e4d59fe54cc23f479022f2f75bffd",
+      "folder": false
+    }
+  ]
+}

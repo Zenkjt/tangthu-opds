@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1gMHWuJHx3uxmdLaHsc_AItIWSkhs0g1j",
+  "page": 1,
+  "items": [
+    {
+      "id": "1F8gN0ACvztHoU7b536JD0g2Ap-0xDHBa",
+      "parent_id": "1gMHWuJHx3uxmdLaHsc_AItIWSkhs0g1j",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1480,
+      "modified": "2026-08-15T04:37:26.000Z",
+      "checksum": "61cf1b466f2c3a67e2336e604acc8e3d",
+      "folder": false
+    },
+    {
+      "id": "13ijUb2JFWf7VuV3BImgJnIzSXjcUk86n",
+      "parent_id": "1gMHWuJHx3uxmdLaHsc_AItIWSkhs0g1j",
+      "name": "TÔN TỬ BINH PHÁP.epub",
+      "mime": "application/epub+zip",
+      "size": 465845,
+      "modified": "2026-08-15T04:37:33.000Z",
+      "checksum": "bb39e6872f8e822559d8022247a9e18e",
+      "folder": false
+    },
+    {
+      "id": "1_Qm7cTeP5wdhTmHpgULYYH6kNVv6wEcn",
+      "parent_id": "1gMHWuJHx3uxmdLaHsc_AItIWSkhs0g1j",
+      "name": "TÔN TỬ BINH PHÁP.pdf",
+      "mime": "application/pdf",
+      "size": 297333,
+      "modified": "2026-08-15T04:37:30.000Z",
+      "checksum": "f20efaec65f80abfdf3981455c77b4ca",
+      "folder": false
+    }
+  ]
+}

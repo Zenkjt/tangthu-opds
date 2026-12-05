@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1DBvUPtL9kPIya4ApfzptKbeMFyyCgqfM",
+  "page": 1,
+  "items": [
+    {
+      "id": "1pdDT74dH_3mEgyWSA6EDXJBp3xrMb7W-",
+      "parent_id": "1DBvUPtL9kPIya4ApfzptKbeMFyyCgqfM",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3091,
+      "modified": "2026-08-15T04:41:49.000Z",
+      "checksum": "416a3bcdde3333b6ded26538b2b8ff87",
+      "folder": false
+    },
+    {
+      "id": "1iYBgN4iZbyP-N5dThks6l9YH75pnyctv",
+      "parent_id": "1DBvUPtL9kPIya4ApfzptKbeMFyyCgqfM",
+      "name": "SÁCH ĐẠN TINH ANH.epub",
+      "mime": "application/epub+zip",
+      "size": 631935,
+      "modified": "2026-08-15T04:41:59.000Z",
+      "checksum": "07b352337cd82734b57bbd8086cec238",
+      "folder": false
+    },
+    {
+      "id": "1GmZD3erd2Se-tqkPn9Sy38QIGmS9ywPL",
+      "parent_id": "1DBvUPtL9kPIya4ApfzptKbeMFyyCgqfM",
+      "name": "SÁCH ĐẠN TINH ANH.pdf",
+      "mime": "application/pdf",
+      "size": 1972068,
+      "modified": "2026-08-15T04:41:56.000Z",
+      "checksum": "2c3f3d9e27a3d74f2f84b60fe8e91efb",
+      "folder": false
+    }
+  ]
+}

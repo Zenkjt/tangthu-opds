@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1z5D4ApmWqT7EXxXztagS0F3SaILCM6rR",
+  "page": 1,
+  "items": [
+    {
+      "id": "1ss5za-S8ZWZNruXghCv30AoVB_mo8zv7",
+      "parent_id": "1z5D4ApmWqT7EXxXztagS0F3SaILCM6rR",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 1963,
+      "modified": "2026-08-15T04:37:26.000Z",
+      "checksum": "79f8aae3cc93385a4dd85d76fc86106b",
+      "folder": false
+    },
+    {
+      "id": "15fsqAEkc-_Jhs4Qie19Nxzrm_dxsSf4L",
+      "parent_id": "1z5D4ApmWqT7EXxXztagS0F3SaILCM6rR",
+      "name": "THƯỢNG KINH KÝ SỰ.epub",
+      "mime": "application/epub+zip",
+      "size": 416958,
+      "modified": "2026-08-15T04:37:32.000Z",
+      "checksum": "71704e6dfaa7553c844df559531326f9",
+      "folder": false
+    },
+    {
+      "id": "1214rk6-SToNQuwnGcxwjXhyX__94PSyC",
+      "parent_id": "1z5D4ApmWqT7EXxXztagS0F3SaILCM6rR",
+      "name": "THƯỢNG KINH KÝ SỰ.pdf",
+      "mime": "application/pdf",
+      "size": 588745,
+      "modified": "2026-08-15T04:37:30.000Z",
+      "checksum": "b626faedc2d7b9496658b070b41ffa00",
+      "folder": false
+    }
+  ]
+}

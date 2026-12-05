@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1WpD_pxRoispZHTy2fuTn3mazzSacaxTT",
+  "page": 1,
+  "items": [
+    {
+      "id": "1kO6P6aFfoRHty7ql02SzJFzaoXy6Sxgg",
+      "parent_id": "1WpD_pxRoispZHTy2fuTn3mazzSacaxTT",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 9619,
+      "modified": "2026-08-15T04:31:38.000Z",
+      "checksum": "d313203c5382e994c7861cc3ec2647ec",
+      "folder": false
+    },
+    {
+      "id": "1IlpryeyXabNW4IARod76JHJy0VP5bob6",
+      "parent_id": "1WpD_pxRoispZHTy2fuTn3mazzSacaxTT",
+      "name": "SHOGUN TƯỚNG QUÂN.epub",
+      "mime": "application/epub+zip",
+      "size": 1723242,
+      "modified": "2026-08-15T04:31:52.000Z",
+      "checksum": "98fa6bb422f1f01b62c9a1087d1ae5da",
+      "folder": false
+    },
+    {
+      "id": "1VIuu5j3H4IoeTqjuJWv2zLbCurL6GZj5",
+      "parent_id": "1WpD_pxRoispZHTy2fuTn3mazzSacaxTT",
+      "name": "SHOGUN TƯỚNG QUÂN.pdf",
+      "mime": "application/pdf",
+      "size": 3863720,
+      "modified": "2026-08-15T04:31:48.000Z",
+      "checksum": "c929f8f2feafa5f11fde450e5db63c47",
+      "folder": false
+    }
+  ]
+}

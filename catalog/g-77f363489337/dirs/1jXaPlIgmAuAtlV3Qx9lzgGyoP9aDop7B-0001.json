@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1jXaPlIgmAuAtlV3Qx9lzgGyoP9aDop7B",
+  "page": 1,
+  "items": [
+    {
+      "id": "1pE70jEZ2vLpXfAQ6r271y-RnxMm71LcX",
+      "parent_id": "1jXaPlIgmAuAtlV3Qx9lzgGyoP9aDop7B",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 892,
+      "modified": "2026-08-15T04:38:03.000Z",
+      "checksum": "fbf2ba5bd0c4d20ae04503442302fd22",
+      "folder": false
+    },
+    {
+      "id": "1iVVHZR8DTXVJOozICkQYcTBpqfoPiNAv",
+      "parent_id": "1jXaPlIgmAuAtlV3Qx9lzgGyoP9aDop7B",
+      "name": "VIỆT SỬ TOÀN THƯ.epub",
+      "mime": "application/epub+zip",
+      "size": 1337122,
+      "modified": "2026-08-15T04:38:11.000Z",
+      "checksum": "ca406c3ff585a7f9378e7bad8893f3ef",
+      "folder": false
+    },
+    {
+      "id": "1Smpl78bEoAIk88IkfOs_e_Frth2ZbbKF",
+      "parent_id": "1jXaPlIgmAuAtlV3Qx9lzgGyoP9aDop7B",
+      "name": "VIỆT SỬ TOÀN THƯ.pdf",
+      "mime": "application/pdf",
+      "size": 2186576,
+      "modified": "2026-08-15T04:38:08.000Z",
+      "checksum": "705e654e8a09bf4725bba1ad92443184",
+      "folder": false
+    }
+  ]
+}

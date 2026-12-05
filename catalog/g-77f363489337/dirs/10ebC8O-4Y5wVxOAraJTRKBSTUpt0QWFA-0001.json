@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "10ebC8O-4Y5wVxOAraJTRKBSTUpt0QWFA",
+  "page": 1,
+  "items": [
+    {
+      "id": "1OJEuR8a_v56oLMg8OYcqG602rs3tj0E7",
+      "parent_id": "10ebC8O-4Y5wVxOAraJTRKBSTUpt0QWFA",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 7857,
+      "modified": "2026-08-15T11:58:57.000Z",
+      "checksum": "028d7e4a5465280293eda4152ea3378c",
+      "folder": false
+    },
+    {
+      "id": "1EdvtxeOcrR4YQamNoBLj0ATHVW89QBgp",
+      "parent_id": "10ebC8O-4Y5wVxOAraJTRKBSTUpt0QWFA",
+      "name": "NHỮNG BÀI HỌC KHÔNG CÓ NƠI GIẢNG ĐƯỜNG.epub",
+      "mime": "application/epub+zip",
+      "size": 174672,
+      "modified": "2026-08-15T11:59:07.000Z",
+      "checksum": "f9e29a5b4b920b8d010e33531e1961a9",
+      "folder": false
+    },
+    {
+      "id": "1Pfp_UtaBAvuXNP2Hf7WTNjftEc1s3SSU",
+      "parent_id": "10ebC8O-4Y5wVxOAraJTRKBSTUpt0QWFA",
+      "name": "NHỮNG BÀI HỌC KHÔNG CÓ NƠI GIẢNG ĐƯỜNG.pdf",
+      "mime": "application/pdf",
+      "size": 3479490,
+      "modified": "2026-08-15T11:59:04.000Z",
+      "checksum": "710bc29573f259ac6dceabc17973189f",
+      "folder": false
+    }
+  ]
+}

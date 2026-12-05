@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1Jxgal0scp_HTT63cMbNYLia2mP66GR-g",
+  "page": 1,
+  "items": [
+    {
+      "id": "1lw28ZwslDGptP0SSRclQRNJe_ODhLPee",
+      "parent_id": "1Jxgal0scp_HTT63cMbNYLia2mP66GR-g",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 3828,
+      "modified": "2026-08-15T05:35:00.000Z",
+      "checksum": "9b6aa00ef14e87f0259b911cd24eee71",
+      "folder": false
+    },
+    {
+      "id": "1Gf2Rr0KysGBuBb-rES_QQVyx1O-UZUC6",
+      "parent_id": "1Jxgal0scp_HTT63cMbNYLia2mP66GR-g",
+      "name": "KHÁC BIỆT HAY LÀ CHẾT.epub",
+      "mime": "application/epub+zip",
+      "size": 392252,
+      "modified": "2026-08-15T05:35:06.000Z",
+      "checksum": "03e4e5947cb1a17e7f2b7395df30fe0f",
+      "folder": false
+    },
+    {
+      "id": "1dSTu_YwnLArX4uuCs_j6iV7LhSe5b2zw",
+      "parent_id": "1Jxgal0scp_HTT63cMbNYLia2mP66GR-g",
+      "name": "KHÁC BIỆT HAY LÀ CHẾT.pdf",
+      "mime": "application/pdf",
+      "size": 669118,
+      "modified": "2026-08-15T05:35:04.000Z",
+      "checksum": "53de6b8227bc1133e734d8e01a1fd354",
+      "folder": false
+    }
+  ]
+}

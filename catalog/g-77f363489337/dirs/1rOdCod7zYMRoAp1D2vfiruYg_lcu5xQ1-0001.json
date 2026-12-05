@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1rOdCod7zYMRoAp1D2vfiruYg_lcu5xQ1",
+  "page": 1,
+  "items": [
+    {
+      "id": "1yLFAM-X02_krMH-A9Zt7S_pSjBOODdo9",
+      "parent_id": "1rOdCod7zYMRoAp1D2vfiruYg_lcu5xQ1",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 502,
+      "modified": "2026-08-15T04:54:48.000Z",
+      "checksum": "36a42e7eb2f553a0fe312a391f8a1fff",
+      "folder": false
+    },
+    {
+      "id": "1tsU6_d9iHZELpxhliws4G21QZNjwTZAE",
+      "parent_id": "1rOdCod7zYMRoAp1D2vfiruYg_lcu5xQ1",
+      "name": "KHẢO LUẬN VỀ ÔNG PHAN THANH GIẢN.epub",
+      "mime": "application/epub+zip",
+      "size": 745843,
+      "modified": "2026-08-15T04:54:57.000Z",
+      "checksum": "043bb00be68710ee0e5bc7f05072c086",
+      "folder": false
+    },
+    {
+      "id": "1G5FDDNohIYULKqigvNs0mysg7WaxOvw2",
+      "parent_id": "1rOdCod7zYMRoAp1D2vfiruYg_lcu5xQ1",
+      "name": "KHẢO LUẬN VỀ ÔNG PHAN THANH GIẢN.pdf",
+      "mime": "application/pdf",
+      "size": 1284091,
+      "modified": "2026-08-15T04:54:54.000Z",
+      "checksum": "2274176f37a165a58ad8a8066af10bc2",
+      "folder": false
+    }
+  ]
+}

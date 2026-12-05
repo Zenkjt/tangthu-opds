@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1gKIy1q_bv62AVrhllSaw4uvgRLI07UUi",
+  "page": 1,
+  "items": [
+    {
+      "id": "1871UaiFqp2uIyXLMPwpe3wruPrJMQb8M",
+      "parent_id": "1gKIy1q_bv62AVrhllSaw4uvgRLI07UUi",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 9778,
+      "modified": "2026-08-15T05:13:09.000Z",
+      "checksum": "6b2670f1ca89add344ae11eba11b1bdf",
+      "folder": false
+    },
+    {
+      "id": "14aH0VX_pvATQ3bCiIZIZRQAFH3hxKVUZ",
+      "parent_id": "1gKIy1q_bv62AVrhllSaw4uvgRLI07UUi",
+      "name": "NGUYÊN TẮC 50 - KHÔNG SỢ HÃI.epub",
+      "mime": "application/epub+zip",
+      "size": 568804,
+      "modified": "2026-08-15T05:13:16.000Z",
+      "checksum": "f9c7af2756e57eccd980acb3710a7cdb",
+      "folder": false
+    },
+    {
+      "id": "1r01wFW6AHgkUfqUkoswqCXiG2uaMTkxz",
+      "parent_id": "1gKIy1q_bv62AVrhllSaw4uvgRLI07UUi",
+      "name": "NGUYÊN TẮC 50 - KHÔNG SỢ HÃI.pdf",
+      "mime": "application/pdf",
+      "size": 1260165,
+      "modified": "2026-08-15T05:13:13.000Z",
+      "checksum": "067ff7a9dedf26f4fc3d52ac248529c9",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1LclnSjhEbJS-FTF5X0kerpprW59SLbTH",
+  "page": 1,
+  "items": [
+    {
+      "id": "15yDEuPTVDR1CH5NqjHldPMflEpThmqKb",
+      "parent_id": "1LclnSjhEbJS-FTF5X0kerpprW59SLbTH",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 2501,
+      "modified": "2026-08-15T04:37:32.000Z",
+      "checksum": "32f958701826deed300ef0942aead780",
+      "folder": false
+    },
+    {
+      "id": "1GSM_xb1dKxnhcDfyYo_tWvpQkkM69IN9",
+      "parent_id": "1LclnSjhEbJS-FTF5X0kerpprW59SLbTH",
+      "name": "NHỮNG NĂM THÁNG KHÔNG THẾ NÀO QUÊN.epub",
+      "mime": "application/epub+zip",
+      "size": 536462,
+      "modified": "2026-08-15T04:37:40.000Z",
+      "checksum": "d1e718f0a998f66c5bb469170de7a2a3",
+      "folder": false
+    },
+    {
+      "id": "1nWST5WaZiYeknGxQq5e72QySQCJQNAct",
+      "parent_id": "1LclnSjhEbJS-FTF5X0kerpprW59SLbTH",
+      "name": "NHỮNG NĂM THÁNG KHÔNG THẾ NÀO QUÊN.pdf",
+      "mime": "application/pdf",
+      "size": 982226,
+      "modified": "2026-08-15T04:37:37.000Z",
+      "checksum": "f614bd3ac8c7528c67611064a5f2e0c6",
+      "folder": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "branch_id": "g-77f363489337",
+  "folder_id": "1X43wCyxl-VzU2GySwALoSPwGHdbuxORz",
+  "page": 1,
+  "items": [
+    {
+      "id": "1Y5GEXn6oudX-Bh3vxV0E8oMOK8OS9z0N",
+      "parent_id": "1X43wCyxl-VzU2GySwALoSPwGHdbuxORz",
+      "name": "description.txt",
+      "mime": "text/plain",
+      "size": 7007,
+      "modified": "2026-08-15T04:39:44.000Z",
+      "checksum": "49b1426d5028ec48a8b0324bd57a99d0",
+      "folder": false
+    },
+    {
+      "id": "1ajdf80qj_HqvK05ohFQY5mGlG0KOx9ny",
+      "parent_id": "1X43wCyxl-VzU2GySwALoSPwGHdbuxORz",
+      "name": "NHỮNG BÍ MẬT VỀ CHIẾN TRANH VIỆT NAM.epub",
+      "mime": "application/epub+zip",
+      "size": 820995,
+      "modified": "2026-08-15T04:39:54.000Z",
+      "checksum": "3e4c7ecc90544bcf19bb6eb15590cd14",
+      "folder": false
+    },
+    {
+      "id": "1TB0_OCoW5O940EOhbIFPxowU4UVi7wDm",
+      "parent_id": "1X43wCyxl-VzU2GySwALoSPwGHdbuxORz",
+      "name": "NHỮNG BÍ MẬT VỀ CHIẾN TRANH VIỆT NAM.pdf",
+      "mime": "application/pdf",
+      "size": 2687234,
+      "modified": "2026-08-15T04:39:50.000Z",
+      "checksum": "01bb1b0f40f0b73ed2cb73b4d5f495c2",
+      "folder": false
+    }
+  ]
+}
