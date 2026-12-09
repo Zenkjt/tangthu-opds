@@ -265,6 +265,153 @@ function sleepScreenReadI32_(bytes, offset) {
   );
 }
 
+
+/**
+ * Non-destructive Apps Script Editor test.
+ *
+ * Run testSleepScreen() manually from the Apps Script editor.
+ * It checks every active registered shelf that has a shelf_no:
+ * - branches.json can be read;
+ * - shelf_no is valid and unique;
+ * - the Drive folder is accessible;
+ * - the Advanced Drive service can read the folder metadata;
+ * - sleep.bmp is absent, present once, or duplicated.
+ *
+ * This function DOES NOT create, update, or delete any Drive file.
+ * It does not prove write permission; that is verified by the real
+ * initialize operation when the template is first created.
+ */
+function testSleepScreen() {
+  var report = {
+    ok: false,
+    test: 'sleep_screen_preflight',
+    read_only: true,
+    checked_at: new Date().toISOString(),
+    shelves_checked: 0,
+    results: [],
+    errors: []
+  };
+
+  var config;
+
+  try {
+    config = readConfig_();
+  } catch (err) {
+    report.errors.push('Cannot read branches.json: ' + String(err));
+    Logger.log(JSON.stringify(report, null, 2));
+    return report;
+  }
+
+  var branches = config.branches || [];
+  var seenShelfNos = {};
+  var activeCount = 0;
+
+  for (var i = 0; i < branches.length; i++) {
+    var branch = branches[i] || {};
+
+    if (branch.enabled === false) continue;
+
+    var rawShelfNo = branch.shelf_no;
+    if (rawShelfNo === undefined || rawShelfNo === null || String(rawShelfNo).trim() === '') {
+      continue;
+    }
+
+    activeCount++;
+
+    var shelfNo = Number(rawShelfNo);
+    var result = {
+      shelf_no: rawShelfNo,
+      shelf_name: String(branch.display_name || branch.id || ''),
+      folder_id_present: !!String(branch.root_folder_id || '').trim(),
+      ok: false
+    };
+
+    if (!isFinite(shelfNo) || shelfNo <= 0 || Math.floor(shelfNo) !== shelfNo) {
+      result.error = 'Invalid shelf_no.';
+      report.results.push(result);
+      report.errors.push('Shelf entry #' + (i + 1) + ': invalid shelf_no.');
+      continue;
+    }
+
+    var shelfKey = String(shelfNo);
+    if (seenShelfNos[shelfKey]) {
+      result.error = 'Duplicate shelf_no.';
+      report.results.push(result);
+      report.errors.push('Duplicate shelf_no: ' + shelfKey);
+      continue;
+    }
+    seenShelfNos[shelfKey] = true;
+
+    var folderId = String(branch.root_folder_id || '').trim();
+    if (!folderId) {
+      result.error = 'Missing root_folder_id.';
+      report.results.push(result);
+      report.errors.push('Shelf #' + shelfKey + ': missing root_folder_id.');
+      continue;
+    }
+
+    try {
+      var folder = DriveApp.getFolderById(folderId);
+      result.folder_name = folder.getName();
+
+      // Confirm the Advanced Drive service is enabled and can access this folder.
+      var driveFolder = Drive.Files.get(folderId, {
+        supportsAllDrives: true,
+        fields: 'id,name,mimeType,trashed'
+      });
+
+      if (!driveFolder || driveFolder.mimeType !== 'application/vnd.google-apps.folder') {
+        throw new Error('root_folder_id does not resolve to a Drive folder.');
+      }
+      if (driveFolder.trashed) {
+        throw new Error('Shelf folder is in the Drive trash.');
+      }
+
+      var files = folder.getFilesByName(SLEEP_SCREEN_FILENAME);
+      var count = 0;
+      var existing = null;
+
+      while (files.hasNext()) {
+        var file = files.next();
+        count++;
+        if (count === 1) existing = file;
+        if (count > 1) break;
+      }
+
+      result.sleep_bmp_count_at_least = count;
+      if (count === 0) {
+        result.sleep_bmp_status = 'missing';
+      } else if (count === 1) {
+        result.sleep_bmp_status = 'present';
+        result.sleep_bmp_file_id = String(existing.getId());
+        result.sleep_bmp_size = Number(existing.getSize() || 0);
+      } else {
+        result.sleep_bmp_status = 'duplicate';
+        result.error = 'Multiple sleep.bmp files found; initialization will refuse to proceed.';
+        report.errors.push('Shelf #' + shelfKey + ': duplicate sleep.bmp files.');
+      }
+
+      result.advanced_drive_service = 'available';
+      result.ok = count <= 1;
+    } catch (err) {
+      result.error = String(err && err.message ? err.message : err);
+      report.errors.push('Shelf #' + shelfKey + ': ' + result.error);
+    }
+
+    report.results.push(result);
+    report.shelves_checked++;
+  }
+
+  if (activeCount === 0) {
+    report.errors.push('No active shelf with shelf_no was found in branches.json.');
+  }
+
+  report.ok = report.errors.length === 0 && report.shelves_checked > 0;
+
+  Logger.log(JSON.stringify(report, null, 2));
+  return report;
+}
+
 function sleepScreenResult_(operation, file, branch, shelfNo) {
   return {
     ok: true,
