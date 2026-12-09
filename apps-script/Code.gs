@@ -739,6 +739,7 @@ function doPost(e) {
     if (action === 'story_cache') {
       return jsonResponse(storyCache_(body));
     }
+    if (action === 'sleep_screen') return jsonResponse(sleepScreen_(body));
 
     if (action === 'story_trigger') return jsonResponse(storyTrigger_(body));
     if (action === 'story_download') return jsonResponse(storyDownload_(body));
