@@ -114,6 +114,9 @@ jobs:
           TANGTHU_DOWNLOAD_WORKER_URL: ${{ vars.TANGTHU_DOWNLOAD_WORKER_URL }}
           TANGTHU_SHELVES: ${{ steps.resolve.outputs.shelves }}
         run: go run ./cmd/generate
+        
+      - name: Restore WOT verification
+        run: cp wot-verification.html docs/mywotdaeb8cbfded8dcdeeb3d.html
 
       - name: Merge suspended shelves
         if: steps.resolve.outputs.mode == 'full'
