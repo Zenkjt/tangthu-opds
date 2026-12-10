@@ -351,11 +351,13 @@ exit_search_js = """  function exitSearch(){
     pushNavState();
     renderContent();
   }
-  $('searchClear').onclick=exitSearch;
+  $('searchClear').addEventListener('click',exitSearch);
 """
 if text.count(new_search) != 1:
     raise SystemExit("Search exit handler anchor missing or ambiguous")
-text = text.replace(new_search, exit_search_js + new_search, 1)
+# IMPORTANT: registration post-processing replaces showShelf() up to runSearch().
+# Put the exit handler AFTER runSearch so that later post-processors cannot erase it.
+text = text.replace(new_search, new_search + "\n" + exit_search_js, 1)
 
 
 old_views = "$('viewsBtn').onclick=function(){state.view=state.view==='list'?'compact':'list';$('viewsBtn').querySelector('.lbl').textContent=state.view==='list'?'Views':'List'};"
