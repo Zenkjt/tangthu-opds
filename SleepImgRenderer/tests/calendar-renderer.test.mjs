@@ -27,4 +27,4 @@ assert.equal(disabled.book.progress, 46);
 assert.equal(disabled.date.lunarDay, null);
 assert.throws(() => buildCalendarModel({ date: { day: 32, month: 1, year: 2026, weekday: 1 } }), /date.day/);
 assert.throws(() => buildCalendarModel({ date: { day: 1, month: 13, year: 2026, weekday: 1 } }), /date.month/);
-console.log("PASS: Calendar model validation, Ubuntu font defaults, WMO weather code and optional sections.");
+console.log("PASS: Calendar model validation, Bokerlam font configuration, WMO weather code and optional sections.");

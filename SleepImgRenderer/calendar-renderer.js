@@ -1,6 +1,6 @@
 /**
  * Tàng Thư Sleep Screen — Calendar Screen renderer for X4.
- * Uses a consistent Ubuntu webfont and WMO weather codes for deterministic icons.
+ * Uses bundled Bokerlam fonts and WMO weather codes for deterministic icons.
  */
 import { encodeBmp, assertProfile } from "./renderer.js";
 
@@ -11,7 +11,7 @@ const DEFAULT_LAYOUT = {
   margin: 5, gap: 5, calendarHeight: 338, panelTop: 350, panelHeight: 440,
   panelGap: 5, headerHeight: 33, innerPadding: 10, borderWidth: 1.5, radius: 6,
   colors: { ink: 0, paper: 255, muted: 85, light: 220 },
-  fonts: { regular: '"Ubuntu", "Noto Sans", sans-serif', bold: '"Ubuntu", "Noto Sans", sans-serif' }
+  fonts: { regular: '"Bokerlam", "Noto Sans", sans-serif', bold: '"Bokerlam", "Noto Sans", sans-serif' }
 };
 
 let fontLoadPromise;
@@ -19,20 +19,29 @@ export function ensureCalendarFonts() {
   if (!fontLoadPromise) {
     fontLoadPromise = (async () => {
       if (typeof document === "undefined" || !document.fonts) return false;
-      if (!document.querySelector('link[data-sleep-ubuntu-font]')) {
-        const link = document.createElement("link");
-        link.rel = "stylesheet";
-        link.href = "https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;600;700;800&display=swap";
-        link.dataset.sleepUbuntuFont = "true";
-        document.head.appendChild(link);
+      const styleId = "sleep-screen-bokerlam-fonts";
+      if (!document.getElementById(styleId)) {
+        const style = document.createElement("style");
+        style.id = styleId;
+        const regular = new URL("./assets/fonts/Bokerlam-Regular.ttf", import.meta.url).href;
+        const bold = new URL("./assets/fonts/Bokerlam-Bold.ttf", import.meta.url).href;
+        const italic = new URL("./assets/fonts/Bokerlam-Italic.ttf", import.meta.url).href;
+        style.textContent = `
+          @font-face { font-family: "Bokerlam"; src: url("${regular}") format("truetype"); font-style: normal; font-weight: 400 500 600; font-display: block; }
+          @font-face { font-family: "Bokerlam"; src: url("${bold}") format("truetype"); font-style: normal; font-weight: 700 900; font-display: block; }
+          @font-face { font-family: "Bokerlam"; src: url("${italic}") format("truetype"); font-style: italic; font-weight: 400; font-display: block; }
+        `;
+        document.head.appendChild(style);
       }
       try {
+        const sample = "THỨ NĂM · THÁNG 12 · Âm lịch";
         await Promise.all([
-          document.fonts.load('400 16px "Ubuntu"'),
-          document.fonts.load('700 16px "Ubuntu"'),
-          document.fonts.load('800 16px "Ubuntu"')
+          document.fonts.load('400 16px "Bokerlam"', sample),
+          document.fonts.load('700 34px "Bokerlam"', sample),
+          document.fonts.load('italic 400 16px "Bokerlam"', sample)
         ]);
-        return document.fonts.check('400 16px "Ubuntu"') && document.fonts.check('800 16px "Ubuntu"');
+        return document.fonts.check('400 16px "Bokerlam"', sample) &&
+          document.fonts.check('700 34px "Bokerlam"', sample);
       } catch {
         return false;
       }
@@ -149,7 +158,7 @@ function drawCalendarPanel(ctx, model, w, y, layout) {
   setFont(ctx, 34, 800, layout.fonts.bold); ctx.fillStyle = `rgb(${ink},${ink},${ink})`; ctx.textAlign = "center"; ctx.fillText(MONTHS[model.date.month - 1], w / 2, y + 105);
   const day = String(model.date.day), size = fitText(ctx, day, w - 70, 170, 120, 800, layout.fonts.bold);
   setFont(ctx, size, 800, layout.fonts.bold); ctx.fillText(day, w / 2, y + 238);
-  setFont(ctx, 34, 800, layout.fonts.bold); ctx.fillText(model.date.weekday, w / 2, y + 279);
+  setFont(ctx, 34, 700, layout.fonts.bold); ctx.fillText(model.date.weekday, w / 2, y + 279);
   if (model.date.lunarDay != null && model.date.lunarMonth != null) {
     const text = `Âm lịch: ${model.date.lunarDay} tháng ${model.date.lunarMonth}`;
     setFont(ctx, fitText(ctx, text, w - 50, 24, 16, 700, layout.fonts.bold), 700, layout.fonts.bold); ctx.fillText(text, w / 2, y + 311);
