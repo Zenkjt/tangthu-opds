@@ -8,7 +8,7 @@ const WEEKDAYS = ["THỨ HAI", "THỨ BA", "THỨ TƯ", "THỨ NĂM", "THỨ SÁ
 const MONTHS = ["THÁNG 1", "THÁNG 2", "THÁNG 3", "THÁNG 4", "THÁNG 5", "THÁNG 6", "THÁNG 7", "THÁNG 8", "THÁNG 9", "THÁNG 10", "THÁNG 11", "THÁNG 12"];
 
 const DEFAULT_LAYOUT = {
-  margin: 5, gap: 5, calendarHeight: 338, panelTop: 350, panelHeight: 440,
+  margin: 5, gap: 5, calendarHeight: 350, panelTop: 362, panelHeight: 428,
   panelGap: 5, headerHeight: 33, innerPadding: 10, borderWidth: 1.5, radius: 6,
   colors: { ink: 0, paper: 255, muted: 85, light: 220 },
   fonts: { regular: '"Bokerlam", "Noto Sans", sans-serif', bold: '"Bokerlam", "Noto Sans", sans-serif' }
@@ -183,7 +183,9 @@ function wrapLines(ctx, text, maxWidth, maxLines) {
   return lines;
 }
 function drawBookInfo(ctx, book, owner, x, y, w, h, layout) {
-  const pad = layout.innerPadding, left = x + pad, maxW = w - pad * 2; let cursor = y + 35;
+  const pad = layout.innerPadding, left = x + pad, maxW = w - pad * 2;
+  // Keep book metadata clearly below the black section header.
+  let cursor = y + layout.headerHeight + 24;
   ctx.fillStyle = "#000"; ctx.textAlign = "left";
   if (book.title) { setFont(ctx, 24, 800, layout.fonts.bold); for (const line of wrapLines(ctx, book.title, maxW, 3)) { ctx.fillText(line, left, cursor + 2, maxW); cursor += 29; } }
   else { setFont(ctx, 18, 600, layout.fonts.regular); ctx.fillText("Chưa có sách đang đọc", left, cursor, maxW); cursor += 28; }
