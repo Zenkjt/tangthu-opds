@@ -135,6 +135,7 @@ jobs:
           TANGTHU_BASE_URL: https://tangthu.pages.dev
           TANGTHU_DOWNLOAD_WORKER_URL: ${{ vars.TANGTHU_DOWNLOAD_WORKER_URL }}
           TANGTHU_SHELVES: ${{ steps.resolve.outputs.shelves }}
+          TANGTHU_ALLOW_NEW_SHELF: ${{ steps.request.outputs.mode == 'single' }}
         run: go run ./cmd/generate
 
       - name: Merge suspended shelves
@@ -196,11 +197,11 @@ jobs:
         run: python3 scripts/postprocess_story_current.py
 
       - name: Apply shelf number
-        if: (steps.resolve.outputs.mode == 'full') && (steps.resolve.outputs.mode != 'skip')
+        if: (steps.resolve.outputs.mode == 'full' || steps.request.outputs.mode == 'single') && (steps.resolve.outputs.mode != 'skip')
         run: python3 scripts/postprocess_shelf_number.py
 
       - name: Persist assigned shelf numbers
-        if: (steps.resolve.outputs.mode == 'full') && (steps.resolve.outputs.mode != 'skip')
+        if: (steps.resolve.outputs.mode == 'full' || steps.request.outputs.mode == 'single') && (steps.resolve.outputs.mode != 'skip')
         run: |
           if git diff --quiet -- config/branches.json; then
             echo "No new shelf numbers to persist."
