@@ -12,7 +12,7 @@ const DEFAULT_LAYOUT = {
   panelGap: 5, headerHeight: 33, innerPadding: 10, borderWidth: 1.5, radius: 6,
   colors: { ink: 0, paper: 255, muted: 85, light: 220 },
   fonts: { regular: '"Bokerlam", "Noto Sans", sans-serif', bold: '"Bokerlam", "Noto Sans", sans-serif' },
-  infoTitleSize: 20, bookTitleSize: 19, authorSize: 16, noteSize: 14
+  infoTitleSize: 20, bookTitleSize: 19, authorSize: 16, noteSize: 13
 };
 
 let fontLoadPromise;
@@ -87,7 +87,7 @@ export function buildCalendarModel(data) {
     } : null,
     countdown: countdown ? { days: Number.isInteger(countdown.days) ? countdown.days : null, label: cleanText(countdown.label || "đến sự kiện", 48) } : null,
     book: { title: cleanText(book.title, 120), author: cleanText(book.author, 100), progress, pages, cover: book.cover instanceof Blob ? book.cover : null },
-    note: cleanText(noteSource, 160),
+    note: cleanText(noteSource, 160) || "Máy đọc sách của bs Phương 0843191075",
     owner: owner ? { name: cleanText(owner.name, 72), phone: cleanText(owner.phone, 48), email: cleanText(owner.email, 72) } : null
   };
 }
@@ -171,12 +171,58 @@ function drawSectionTitle(ctx, x, y, w, text, layout, fontSize = 21) {
   ctx.fillStyle = "#000"; ctx.fillRect(x, y, w, layout.headerHeight); ctx.fillStyle = "#fff";
   setFont(ctx, fontSize, 700, layout.fonts.bold); ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(text, x + w / 2, y + layout.headerHeight / 2 + 1, w - 8); ctx.textBaseline = "alphabetic";
 }
+let defaultCoverPromise;
+async function loadDefaultStoryCover() {
+  if (!defaultCoverPromise) {
+    defaultCoverPromise = (async () => {
+      const url = new URL("./assets/default-story-cover.png", import.meta.url);
+      const response = await fetch(url);
+      if (!response.ok) throw new Error(`Không tải được ảnh bìa mặc định: ${response.status}`);
+      return createImageBitmap(await response.blob());
+    })();
+  }
+  return defaultCoverPromise;
+}
+
 async function drawCover(ctx, cover, x, y, w, h) {
-  if (!cover) return false;
-  if (typeof createImageBitmap !== "function") throw new Error("Trình duyệt không hỗ trợ giải mã ảnh bìa.");
-  const bitmap = await createImageBitmap(cover);
-  try { const scale = Math.min(w / bitmap.width, h / bitmap.height), dw = bitmap.width * scale, dh = bitmap.height * scale; ctx.fillStyle = "#fff"; ctx.fillRect(x, y, w, h); ctx.drawImage(bitmap, x + (w - dw) / 2, y + (h - dh) / 2, dw, dh); return true; }
-  finally { bitmap.close?.(); }
+  let bitmap = null;
+  let shouldClose = false;
+  if (cover) {
+    try {
+      if (typeof createImageBitmap !== "function") throw new Error("Trình duyệt không hỗ trợ giải mã ảnh bìa.");
+      bitmap = await createImageBitmap(cover);
+      shouldClose = true;
+    } catch {
+      bitmap = null;
+    }
+  }
+  if (!bitmap) {
+    try {
+      bitmap = await loadDefaultStoryCover();
+    } catch {
+      // Last-resort vector fallback keeps the cover panel usable if the asset cannot load.
+      ctx.fillStyle = "#d8d8d8";
+      ctx.fillRect(x, y, w, h);
+      ctx.strokeStyle = "#555";
+      ctx.lineWidth = 2;
+      ctx.strokeRect(x + 5, y + 5, w - 10, h - 10);
+      ctx.fillStyle = "#222";
+      ctx.textAlign = "center";
+      setFont(ctx, 25, 700, '"Bokerlam", sans-serif');
+      ctx.fillText("Truyện", x + w / 2, y + h / 2);
+      return false;
+    }
+  }
+  try {
+    const scale = Math.min(w / bitmap.width, h / bitmap.height);
+    const dw = bitmap.width * scale, dh = bitmap.height * scale;
+    ctx.fillStyle = "#d8d8d8";
+    ctx.fillRect(x, y, w, h);
+    ctx.drawImage(bitmap, x + (w - dw) / 2, y + (h - dh) / 2, dw, dh);
+    return true;
+  } finally {
+    if (shouldClose) bitmap.close?.();
+  }
 }
 function wrapLines(ctx, text, maxWidth, maxLines) {
   const words = text.split(/\s+/).filter(Boolean), lines = []; let line = "";
@@ -243,18 +289,19 @@ function drawBookInfo(ctx, book, note, x, y, w, h, layout) {
     ctx.fillText(`${book.pages.current} / ${book.pages.total} trang`, x + w / 2, y + 249, maxW);
   }
 
-  // A dedicated, editable note area beneath reading progress.
-  const noteX = left;
-  const noteY = y + 276;
-  const noteW = maxW;
-  const noteH = Math.max(54, y + h - 16 - noteY);
-  roundedRect(ctx, noteX, noteY, noteW, noteH, 3, "#fff", "#777", 1);
-  setFont(ctx, 12, 700, layout.fonts.bold);
-  ctx.textAlign = "left";
-  ctx.fillText("GHI CHÚ", noteX + 7, noteY + 16, noteW - 14);
+  // Note is plain text below a divider, not a bordered box.
+  const noteDividerY = y + 276;
+  ctx.strokeStyle = "#000";
+  ctx.lineWidth = 1;
+  ctx.beginPath();
+  ctx.moveTo(left, noteDividerY);
+  ctx.lineTo(x + w - pad, noteDividerY);
+  ctx.stroke();
+
   setFont(ctx, layout.noteSize, 400, layout.fonts.regular);
-  const noteLines = wrapLines(ctx, note || "", noteW - 14, 4);
-  noteLines.forEach((line, index) => ctx.fillText(line, noteX + 7, noteY + 37 + index * 18, noteW - 14));
+  ctx.textAlign = "left";
+  const noteLines = wrapLines(ctx, note || "Máy đọc sách của bs Phương 0843191075", maxW, 3);
+  noteLines.forEach((line, index) => ctx.fillText(line, left, noteDividerY + 23 + index * 18, maxW));
 }
 
 async function drawReadingPanels(ctx, model, w, y, layout) {
