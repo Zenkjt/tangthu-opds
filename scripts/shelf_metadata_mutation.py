@@ -59,7 +59,11 @@ def main() -> None:
     request = urllib.request.Request(
         url,
         data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
-        headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
+        headers={
+            "Authorization": f"Bearer {token}",
+            "Content-Type": "application/json",
+            "User-Agent": "TangThu-Shelf-Mutation/1.0",
+        },
         method="POST",
     )
     try:
