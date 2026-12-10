@@ -262,8 +262,10 @@ new_fn = r"""
             return;
           }
 
-          setMessage(action==='create'
-            ? 'Đã tạo tủ. Đang chờ website cập nhật, sau đó hệ thống sẽ tự quét tủ mới…'
+          setMessage(data.already_registered
+            ? 'Tủ này đã được đăng ký. Đang kiểm tra và hoàn tất lần build còn thiếu…'
+            : action==='create'
+              ? 'Đã tạo tủ. Đang chờ website cập nhật, sau đó hệ thống sẽ tự quét tủ mới…'
             : action==='rename'
               ? 'Đã đổi tên tủ. Đang chờ website cập nhật…'
               : 'Đã xóa tủ. Đang chờ website cập nhật…');

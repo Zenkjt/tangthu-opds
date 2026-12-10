@@ -23,6 +23,8 @@ var REPO_BRANCH = 'main';
 var CONFIG_PATH = 'config/branches.json';
 
 var MUTATION_COOLDOWN_MS = 24 * 60 * 60 * 1000;
+// TEMPORARY TEST SWITCH: only rename/delete cooldown is bypassed. Restore true after validation.
+var MUTATION_COOLDOWN_ENABLED = false;
 
 var DRIVE_CHANGE_STATE_KEY = 'TANGTHU_DRIVE_CHANGE_STATE_V5';
 var DRIVE_SYNC_LOCK_MS = 30000;
@@ -905,9 +907,29 @@ function mutate_(action, body) {
     if (action === 'create') {
 
       if (index >= 0) {
-
-        return mutationBlocked_(config.branches[index], 'Tủ sách này đã được đăng ký.');
-
+        var existing = config.branches[index];
+        var retryDispatched = false;
+        var retryError = '';
+        try {
+          // Idempotent recovery: if the first bootstrap dispatch was missed,
+          // dispatch it again. resolve-single handles both bootstrap and refresh.
+          dispatchSingleShelfBuild_(existing.id);
+          retryDispatched = true;
+        } catch (dispatchErr) {
+          retryError = String(dispatchErr);
+        }
+        return {
+          ok: true,
+          action: 'create',
+          already_registered: true,
+          branch_id: existing.id,
+          folder_id: folderId,
+          folder_name: folder.name,
+          display_name: existing.display_name,
+          build_dispatched: retryDispatched,
+          build_error: retryError,
+          next_mutation_at: nextMutationAt_(existing.last_mutation)
+        };
       }
 
 
@@ -982,10 +1004,8 @@ function mutate_(action, body) {
 
 
 
-    if (!canMutate_(branch.last_mutation)) {
-
+    if (MUTATION_COOLDOWN_ENABLED && !canMutate_(branch.last_mutation)) {
       return mutationBlocked_(branch, 'Tủ này đang trong thời gian chờ 24 giờ.');
-
     }
 
 
@@ -1016,22 +1036,27 @@ function mutate_(action, body) {
 
       writeConfig_(config, 'TÀNG THƯ: đổi tên tủ ' + newName);
 
-
+      var renameDispatched = false;
+      var renameError = '';
+      try {
+        dispatchShelfMetadataBuild_('rename', branch);
+        renameDispatched = true;
+      } catch (dispatchErr) {
+        renameError = String(dispatchErr);
+      }
 
       return {
-
         ok: true,
-
         action: 'rename',
-
+        branch_id: branch.id,
+        root_folder_id: branch.root_folder_id,
         folder_id: folderId,
-
         folder_name: folder.name,
-
         display_name: newName,
-
-        next_mutation_at: new Date(now.getTime() + MUTATION_COOLDOWN_MS).toISOString()
-
+        build_dispatched: renameDispatched,
+        build_error: renameError,
+        next_mutation_at: null,
+        can_mutate: true
       };
 
     }
@@ -1041,25 +1066,28 @@ function mutate_(action, body) {
     if (action === 'delete') {
 
       config.branches.splice(index, 1);
-
-
-
       writeConfig_(config, 'TÀNG THƯ: xóa tủ ' + branch.display_name);
 
-
+      var deleteDispatched = false;
+      var deleteError = '';
+      try {
+        dispatchShelfMetadataBuild_('delete', branch);
+        deleteDispatched = true;
+      } catch (dispatchErr) {
+        deleteError = String(dispatchErr);
+      }
 
       return {
-
         ok: true,
-
         action: 'delete',
-
+        branch_id: branch.id,
+        root_folder_id: branch.root_folder_id,
         folder_id: folderId,
-
         folder_name: folder.name,
-
-        display_name: branch.display_name
-
+        display_name: branch.display_name,
+        build_dispatched: deleteDispatched,
+        build_error: deleteError,
+        can_mutate: true
       };
 
     }
@@ -1403,6 +1431,38 @@ function dispatchSingleShelfBuild_(branchId) {
 }
 
 
+function dispatchShelfMetadataBuild_(action, branch) {
+  if (action !== 'rename' && action !== 'delete') {
+    throw new Error('Unsupported shelf metadata mutation: ' + action);
+  }
+  var token = githubToken_();
+  var url = 'https://api.github.com/repos/' +
+    encodeURIComponent(REPO_OWNER) + '/' +
+    encodeURIComponent(REPO_NAME) + '/dispatches';
+  var payload = {
+    event_type: 'partial_build_requested',
+    client_payload: {
+      source: 'tangthu-shelf-mutation',
+      mode: 'metadata',
+      mutation: action,
+      branch_id: String(branch.id),
+      root_folder_id: String(branch.root_folder_id),
+      display_name: String(branch.display_name || ''),
+      requested_at: new Date().toISOString()
+    }
+  };
+  var response = UrlFetchApp.fetch(url, {
+    method: 'post', muteHttpExceptions: true,
+    contentType: 'application/json', payload: JSON.stringify(payload),
+    headers: githubHeaders_(token)
+  });
+  if (response.getResponseCode() !== 204) {
+    throw new Error('GitHub metadata dispatch thất bại: HTTP ' +
+      response.getResponseCode() + ' ' + response.getContentText());
+  }
+}
+
+
 function githubHeaders_(token) {
 
   return {
@@ -1421,6 +1481,8 @@ function githubHeaders_(token) {
 
 function canMutate_(lastMutation) {
 
+  if (!MUTATION_COOLDOWN_ENABLED) return true;
+
   if (!lastMutation) return true;
 
 
@@ -1438,6 +1500,8 @@ function canMutate_(lastMutation) {
 
 
 function nextMutationAt_(lastMutation) {
+
+  if (!MUTATION_COOLDOWN_ENABLED) return null;
 
   if (!lastMutation) return null;
 
