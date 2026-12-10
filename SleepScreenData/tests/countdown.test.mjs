@@ -1,0 +1,15 @@
+import assert from 'node:assert/strict';
+import { getCountdown } from '../countdown.js';
+const at = iso => new Date(iso);
+let result = getCountdown({ now: at('2026-12-10T04:00:00Z'), timeZone: 'Asia/Ho_Chi_Minh' });
+assert.deepEqual([result.days, result.label, result.targetDate, result.source], [21, 'đến hết năm', '2026-12-31', 'year-end']);
+result = getCountdown({ now: at('2026-12-10T04:00:00Z'), events: [{ date: '2026-12-20', label: 'Sinh nhật' }, { date: '2026-12-15', label: 'Hẹn khám' }] });
+assert.deepEqual([result.days, result.label, result.targetDate], [5, 'đến Hẹn khám', '2026-12-15']);
+result = getCountdown({ now: at('2026-12-10T04:00:00Z'), events: [{ date: '2026-12-10', label: 'Hôm nay' }] });
+assert.equal(result.days, 0);
+result = getCountdown({ now: at('2026-12-31T17:30:00Z'), timeZone: 'Asia/Ho_Chi_Minh' });
+assert.deepEqual([result.days, result.targetDate], [364, '2027-12-31']);
+result = getCountdown({ now: at('2026-12-10T04:00:00Z'), events: [{ date: '2000-12-25', label: 'Giáng sinh', recurrence: 'yearly' }] });
+assert.deepEqual([result.days, result.targetDate], [15, '2026-12-25']);
+assert.throws(() => getCountdown({ events: [{ date: '2026-02-30', label: 'bad' }] }), /không phải ngày hợp lệ/);
+console.log('PASS countdown rules');
