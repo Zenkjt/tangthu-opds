@@ -14,52 +14,32 @@ const WEATHER_CODES = new Map([
 ]);
 
 function normalizePayload(payload, city, stale = false) {
-  const current = payload?.current;
-  const daily = payload?.daily;
+  const current = payload?.current, daily = payload?.daily;
   if (!current || !daily) throw new Error("Open-Meteo trả về dữ liệu không đầy đủ.");
   const code = Number(current.weather_code);
   return {
     city: String(city || "").trim(),
+    weatherCode: Number.isInteger(code) ? code : null,
     condition: WEATHER_CODES.get(code) || "Thời tiết biến đổi",
     temperature: Number.isFinite(current.temperature_2m) ? Math.round(current.temperature_2m) : null,
     high: Number.isFinite(daily.temperature_2m_max?.[0]) ? Math.round(daily.temperature_2m_max[0]) : null,
     low: Number.isFinite(daily.temperature_2m_min?.[0]) ? Math.round(daily.temperature_2m_min[0]) : null,
     humidity: Number.isFinite(current.relative_humidity_2m) ? Math.round(current.relative_humidity_2m) : null,
-    stale,
-    observedAt: current.time || null,
-    provider: "open-meteo"
+    stale, observedAt: current.time || null, provider: "open-meteo"
   };
 }
 
-/**
- * fetchWeather({ latitude, longitude, city, timeZone?, cachedValue?, fetchImpl? })
- * On network/API failure returns the supplied cachedValue marked stale; without
- * cache it rethrows so callers can decide whether to hide the weather section.
- */
-export async function fetchWeather({
-  latitude, longitude, city = "", timeZone = "Asia/Ho_Chi_Minh",
-  cachedValue = null, fetchImpl = globalThis.fetch
-} = {}) {
-  if (!Number.isFinite(latitude) || latitude < -90 || latitude > 90 ||
-      !Number.isFinite(longitude) || longitude < -180 || longitude > 180) {
-    throw new Error("Cần latitude/longitude hợp lệ để lấy thời tiết.");
-  }
+export async function fetchWeather({ latitude, longitude, city = "", timeZone = "Asia/Ho_Chi_Minh", cachedValue = null, fetchImpl = globalThis.fetch } = {}) {
+  if (!Number.isFinite(latitude) || latitude < -90 || latitude > 90 || !Number.isFinite(longitude) || longitude < -180 || longitude > 180) throw new Error("Cần latitude/longitude hợp lệ để lấy thời tiết.");
   if (typeof fetchImpl !== "function") throw new Error("Không có fetch implementation.");
   const url = new URL(OPEN_METEO_URL);
-  url.search = new URLSearchParams({
-    latitude: String(latitude), longitude: String(longitude),
-    current: "temperature_2m,relative_humidity_2m,weather_code",
-    daily: "temperature_2m_max,temperature_2m_min",
-    timezone: timeZone, forecast_days: "1"
-  }).toString();
+  url.search = new URLSearchParams({ latitude: String(latitude), longitude: String(longitude), current: "temperature_2m,relative_humidity_2m,weather_code", daily: "temperature_2m_max,temperature_2m_min", timezone: timeZone, forecast_days: "1" }).toString();
   try {
     const response = await fetchImpl(url.toString(), { headers: { Accept: "application/json" } });
     if (!response.ok) throw new Error(`Open-Meteo HTTP ${response.status}.`);
     return normalizePayload(await response.json(), city, false);
   } catch (error) {
-    if (cachedValue && typeof cachedValue === "object") {
-      return { ...cachedValue, stale: true, staleReason: String(error?.message || error) };
-    }
+    if (cachedValue && typeof cachedValue === "object") return { ...cachedValue, stale: true, staleReason: String(error?.message || error) };
     throw error;
   }
 }
