@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "profiles": {
+    "x4-reference": {
+      "label": "Xteink X4 — theo sleep.bmp mẫu của Tàng Thư",
+      "width": 480,
+      "height": 800,
+      "bitDepth": 4,
+      "palette": [0, 85, 170, 255],
+      "topDown": false,
+      "source": "docs/assets/sleep-screen/sleep.bmp (GitHub main, blob cd951cdd2eea451d2850f5b6bbd2e93cbd8bbb03)",
+      "verifiedFromBmpHeader": true,
+      "note": "BMP mẫu có 4bpp BI_RGB, 4 palette entries và pixel offset 70 bytes. Đây là profile tham chiếu theo file mẫu; cần xác nhận trên thiết bị X4 thực tế trước khi phát hành rộng."
+    }
+  }
+}
