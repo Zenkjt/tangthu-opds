@@ -12,7 +12,7 @@ const DEFAULT_LAYOUT = {
   panelGap: 5, headerHeight: 33, innerPadding: 10, borderWidth: 1.5, radius: 6,
   colors: { ink: 0, paper: 255, muted: 85, light: 220 },
   fonts: { regular: '"Bokerlam", "Noto Sans", sans-serif', bold: '"Bokerlam", "Noto Sans", sans-serif' },
-  infoTitleSize: 20, bookTitleSize: 19, authorSize: 16, noteSize: 13
+  infoTitleSize: 20, bookTitleSize: 19, authorSize: 16, noteSize: 16
 };
 
 let fontLoadPromise;
@@ -301,7 +301,12 @@ function drawBookInfo(ctx, book, note, x, y, w, h, layout) {
   setFont(ctx, layout.noteSize, 400, layout.fonts.regular);
   ctx.textAlign = "left";
   const noteLines = wrapLines(ctx, note || "Máy đọc sách của bs Phương 0843191075", maxW, 3);
-  noteLines.forEach((line, index) => ctx.fillText(line, left, noteDividerY + 23 + index * 18, maxW));
+  const lineHeight = layout.noteSize + 5;
+  const noteAreaBottom = y + h - 12;
+  const noteAreaHeight = noteAreaBottom - noteDividerY;
+  const textBlockHeight = noteLines.length * lineHeight;
+  const firstBaseline = noteDividerY + (noteAreaHeight - textBlockHeight) / 2 + layout.noteSize;
+  noteLines.forEach((line, index) => ctx.fillText(line, left, firstBaseline + index * lineHeight, maxW));
 }
 
 async function drawReadingPanels(ctx, model, w, y, layout) {

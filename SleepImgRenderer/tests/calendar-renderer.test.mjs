@@ -40,3 +40,5 @@ console.log("PASS: Calendar model, editable note, compact typography, and X4 pan
 
 const emptyNote = buildCalendarModel({ date: { day: 1, month: 1, year: 2027, weekday: 5 }, note: "   " });
 assert.equal(emptyNote.note, "Máy đọc sách của bs Phương 0843191075");
+
+assert.equal(CALENDAR_LAYOUT_DEFAULTS.noteSize, 16);
