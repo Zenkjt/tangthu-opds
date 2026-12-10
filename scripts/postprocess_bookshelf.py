@@ -74,6 +74,7 @@ text=text.replace(old_directory,new_directory,1)
 
 css_marker = "/* TANGTHU_BOOKSHELF_V10 */"
 css = r'''
+.searchbar #searchClear{min-width:64px;padding:0 7px}
 /* TANGTHU_BOOKSHELF_V10 */
 .shelf-view{padding:12px;background:#fff;min-height:100%;overflow:hidden}
 .shelf-row{position:relative;margin:0 0 18px;padding:10px 12px 30px;min-height:196px;background:#c0c0c0;overflow:hidden}
@@ -187,6 +188,8 @@ renderer = r'''  var shelfResizeObserver=null;
       state.branch=shelf.id;
       state.parent=shelf.root_folder_id;
       state.selected=null;
+      state.search='';$('searchInput').value='';
+      history.replaceState(navState(),'');
       $('viewsBtn').querySelector('.lbl').textContent='Views';
       var main=document.querySelector('.main');
       if(main)main.classList.remove('shelf-only');
@@ -272,6 +275,20 @@ renderer = r'''  var shelfResizeObserver=null;
 renderer = renderer.replace('__ICON_ASSIGNMENT__', ICON_ASSIGNMENT_JS)
 text = text[:start] + renderer + text[end:]
 
+# Exact wildcard-extension queries bypass fuzzy matching and compare only the suffix.
+old_extension_query = "    var q=state.search.trim();"
+new_extension_query = "    var q=state.search.trim();\n    var extensionMatch=/^\\*\\.([a-z0-9]+)$/i.exec(q);\n    var requestedExtension=extensionMatch?extensionMatch[1].toUpperCase():'';"
+if text.count(old_extension_query) != 1:
+    raise SystemExit("Search extension patch anchor missing or ambiguous: query")
+text = text.replace(old_extension_query, new_extension_query, 1)
+
+old_match = "var target=[f.name,f.mime,shelf.name,f.path].join(' ');if(fuzzyMatch(q,target))rows.push({file:f,shelf:shelf})"
+new_match = "var target=[f.name,f.mime,shelf.name,f.path].join(' ');if(extensionMatch?ext(f.name)===requestedExtension:fuzzyMatch(q,target))rows.push({file:f,shelf:shelf})"
+if text.count(old_match) != 1:
+    raise SystemExit("Search extension patch anchor missing or ambiguous: match predicate")
+text = text.replace(old_match, new_match, 1)
+
+
 old_state = "var state={catalog:null,branch:null,parent:null,view:'list',selected:null,search:'',fileCache:{},renderToken:0};"
 new_state = "var state={catalog:null,branch:null,parent:null,view:'shelves',selected:null,search:'',fileCache:{},renderToken:0};"
 if old_state not in text:
@@ -288,17 +305,46 @@ old_branch_variants = [
     "main.onclick=function(){\n        state.branch=b.id;\n        state.parent=b.root_folder_id;\n        state.selected=null;\n        renderBranches();\n        renderContent();\n      };",
     "main.onclick=function(){\n        state.branch=b.id;state.parent=b.root_folder_id;state.selected=null;\n        renderBranches();renderContent();\n      };",
 ]
-new_branch = "main.onclick=function(){\n        state.view='list';\n        $('viewsBtn').querySelector('.lbl').textContent='Views';\n        state.branch=b.id;\n        state.parent=b.root_folder_id;\n        state.selected=null;\n        renderBranches();\n        renderContent();\n      };"
+new_branch = "main.onclick=function(){\n        state.view='list';\n        $('viewsBtn').querySelector('.lbl').textContent='Views';\n        state.branch=b.id;\n        state.parent=b.root_folder_id;\n        state.search='';$('searchInput').value='';\n        state.selected=null;\n        history.replaceState(navState(),'');\n        renderBranches();\n        renderContent();\n      };"
 matched_branch = next((anchor for anchor in old_branch_variants if text.count(anchor) == 1), None)
 if matched_branch is None:
     raise SystemExit("Bookshelf patch anchor missing or ambiguous: sidebar branch click")
 text = text.replace(matched_branch, new_branch, 1)
+
+# Keep search exit reachable without scrolling back to the top of long results.
+search_button_anchor = '<button id="searchDo">Tìm</button>'
+search_button_replacement = search_button_anchor + '<button id="searchClear" type="button" title="Thoát tìm kiếm">Thoát</button>'
+if text.count(search_button_anchor) != 1:
+    raise SystemExit("Search exit button anchor missing or ambiguous")
+text = text.replace(search_button_anchor, search_button_replacement, 1)
+
 
 old_search = "  function runSearch(){state.search=$('searchInput').value;state.searchScope=$('searchScope').value||'all';state.selected=null;pushNavState();renderContent()}"
 new_search = "  function runSearch(){state.view='list';$('viewsBtn').querySelector('.lbl').textContent='Views';state.search=$('searchInput').value;state.searchScope=$('searchScope').value||'all';state.selected=null;pushNavState();renderContent()}"
 if old_search not in text:
     raise SystemExit("Bookshelf patch anchor missing: runSearch")
 text = text.replace(old_search, new_search, 1)
+
+exit_search_js = """  function exitSearch(){
+    var scope=state.searchScope||'all';
+    state.search='';$('searchInput').value='';
+    state.selected=null;
+    if(scope==='all'){
+      state.view='shelves';
+      $('viewsBtn').querySelector('.lbl').textContent='List';
+    }else{
+      state.view='list';
+      $('viewsBtn').querySelector('.lbl').textContent='Views';
+    }
+    pushNavState();
+    renderContent();
+  }
+  $('searchClear').onclick=exitSearch;
+"""
+if text.count(new_search) != 1:
+    raise SystemExit("Search exit handler anchor missing or ambiguous")
+text = text.replace(new_search, exit_search_js + new_search, 1)
+
 
 old_views = "$('viewsBtn').onclick=function(){state.view=state.view==='list'?'compact':'list';$('viewsBtn').querySelector('.lbl').textContent=state.view==='list'?'Views':'List'};"
 new_views = "$('viewsBtn').onclick=function(){state.view=state.view==='shelves'?'list':'shelves';$('viewsBtn').querySelector('.lbl').textContent=state.view==='shelves'?'List':'Views';var main=document.querySelector('.main');if(main)main.classList.toggle('shelf-only',state.view==='shelves');renderContent()};"
