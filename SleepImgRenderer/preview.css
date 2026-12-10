@@ -1,0 +1,51 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #f4f4f1;
+  color: #171717;
+  font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+.sp-page { max-width: 1180px; margin: 0 auto; padding: 28px 22px 48px; }
+.sp-heading { margin-bottom: 22px; }
+.sp-heading h1 { margin: 2px 0 6px; font-size: clamp(24px, 4vw, 34px); line-height: 1.2; }
+.sp-heading p { margin: 0; color: #555; }
+.sp-heading .sp-eyebrow { color: #777; font-size: 11px; font-weight: 700; letter-spacing: .13em; }
+.sleep-preview { --line: #d5d5d0; }
+.sp-toolbar { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.sp-layout { display: grid; grid-template-columns: minmax(280px, 1fr) minmax(280px, 480px); gap: 22px; align-items: start; }
+.sp-controls, .sp-preview-pane {
+  min-width: 0; padding: 18px; border: 1px solid var(--line);
+  border-radius: 12px; background: #fff;
+}
+.sp-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.sp-field { display: flex; min-width: 0; flex-direction: column; gap: 5px; color: #555; font-size: 13px; }
+.sp-field input, .sp-field select, .sp-toolbar select {
+  width: 100%; min-width: 0; min-height: 38px; padding: 7px 9px;
+  border: 1px solid #c9c9c3; border-radius: 7px; background: #fff; color: #171717;
+  font: inherit;
+}
+.sp-field input[type="range"] { padding: 0; }
+.sp-field input[type="file"] { font-size: 12px; }
+.sp-toolbar select { width: auto; min-width: 190px; }
+.sp-preview-pane { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.sp-output {
+  display: block; width: min(100%, 360px); height: auto; aspect-ratio: 3 / 5;
+  object-fit: contain; background: #e5e5e5; border: 1px solid #bbb;
+  image-rendering: pixelated;
+}
+.sp-meta { color: #555; font-size: 12px; text-align: center; }
+.sp-status { min-height: 42px; margin: 0; color: #555; font-size: 13px; text-align: center; }
+.sp-download {
+  display: inline-flex; justify-content: center; padding: 9px 16px;
+  border: 1px solid #222; border-radius: 7px; color: #111; text-decoration: none;
+  font-weight: 650;
+}
+.sp-download:hover { background: #eee; }
+[hidden] { display: none !important; }
+@media (max-width: 760px) {
+  .sp-page { padding: 20px 14px 32px; }
+  .sp-layout { grid-template-columns: 1fr; }
+  .sp-preview-pane { grid-row: 1; }
+  .sp-fields { grid-template-columns: 1fr; }
+  .sp-toolbar select { width: 100%; }
+}

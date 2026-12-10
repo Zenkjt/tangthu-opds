@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tàng Thư — Sleep Screen Preview</title>
+  <link rel="stylesheet" href="./preview.css">
+</head>
+<body>
+  <main class="sp-page">
+    <header class="sp-heading">
+      <div>
+        <p class="sp-eyebrow">TÀNG THƯ · SLEEP SCREEN</p>
+        <h1>Trình xem trước Sleep Screen</h1>
+        <p>Preview được dựng từ chính BMP đầu ra, theo profile Xteink X4.</p>
+      </div>
+    </header>
+    <div id="sleep-screen-preview"></div>
+  </main>
+  <script type="module">
+    import { mountSleepScreenPreview } from "./preview.js";
+    mountSleepScreenPreview(document.querySelector("#sleep-screen-preview"));
+  </script>
+</body>
+</html>
