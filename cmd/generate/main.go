@@ -315,7 +315,8 @@ func main() {
 			fatal("incremental build aborted: one or more selected shelves are unavailable")
 		}
 
-		if err := mergeCatalogShards(outDir, branches); err != nil {
+		allowNewShelf := strings.EqualFold(strings.TrimSpace(os.Getenv("TANGTHU_ALLOW_NEW_SHELF")), "true")
+		if err := mergeCatalogShardsWithNewShelf(outDir, branches, allowNewShelf); err != nil {
 			fatal(err.Error())
 		}
 		fmt.Printf("Incrementally generated %d branches at %s (%s)\n", len(branches), outDir, time.Now().Format(time.RFC3339))
@@ -778,6 +779,10 @@ func writeCatalogManifest(out string, branches []Branch) error {
 }
 
 func mergeCatalogShards(out string, replacements []Branch) error {
+	return mergeCatalogShardsWithNewShelf(out, replacements, false)
+}
+
+func mergeCatalogShardsWithNewShelf(out string, replacements []Branch, allowNewShelf bool) error {
 	path := filepath.Join(out, "catalog.json")
 	manifest, err := readCatalogManifest(path)
 	if err != nil {
@@ -794,7 +799,7 @@ func mergeCatalogShards(out string, replacements []Branch) error {
 		}
 		byID[br.Config.ID] = branchCatalogMeta(br)
 	}
-	merged := make([]catalogBranch, 0, len(manifest.Branches))
+	merged := make([]catalogBranch, 0, len(manifest.Branches)+len(byID))
 	for _, old := range manifest.Branches {
 		if replacement, ok := byID[old.ID]; ok {
 			merged = append(merged, replacement)
@@ -804,8 +809,16 @@ func mergeCatalogShards(out string, replacements []Branch) error {
 		}
 	}
 	if len(byID) != 0 {
-		return fmt.Errorf("incremental catalog merge found unknown shelf IDs; full build required")
+		if !allowNewShelf || len(byID) != 1 {
+			return fmt.Errorf("incremental catalog merge found unknown shelf IDs; full build required")
+		}
+		for _, added := range byID {
+			merged = append(merged, added)
+		}
 	}
+	sort.SliceStable(merged, func(i, j int) bool {
+		return branchLess(merged[i].Name, merged[j].Name)
+	})
 	manifest.Generated = time.Now().UTC().Format(time.RFC3339)
 	manifest.Branches = merged
 	return writeJSON(path, manifest)

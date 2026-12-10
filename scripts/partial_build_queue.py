@@ -110,6 +110,87 @@ def validate_shelves(ids: list[str]) -> None:
         raise RuntimeError('Partial build safety check failed; queue retained. Full Build is required before Partial Build.')
 
 
+def validate_new_shelf_bootstrap(shelf_id: str) -> None:
+    """Allow exactly one newly registered shelf to bootstrap an otherwise healthy catalog."""
+    required = [
+        Path('docs/catalog.json'),
+        Path('config/branches.json'),
+        Path('.build/lifecycle.json'),
+        Path('.build/branches.json'),
+    ]
+    if not all(path.exists() for path in required):
+        raise RuntimeError(
+            'Required catalog/lifecycle state missing; new-shelf bootstrap refused. Run Full Build first.'
+        )
+
+    catalog = json.loads(required[0].read_text(encoding='utf-8'))
+    config = json.loads(required[1].read_text(encoding='utf-8'))
+    lifecycle = json.loads(required[2].read_text(encoding='utf-8'))
+    active = json.loads(required[3].read_text(encoding='utf-8'))
+
+    catalog_rows = catalog.get('branches', [])
+    config_rows = config.get('branches', [])
+    lifecycle_rows = lifecycle.get('branches', [])
+    active_rows = active.get('branches', [])
+
+    catalog_ids_list = [str(row.get('id')) for row in catalog_rows if row.get('id')]
+    config_ids_list = [str(row.get('id')) for row in config_rows if row.get('id')]
+    catalog_ids = set(catalog_ids_list)
+    config_ids = set(config_ids_list)
+    active_ids = {str(row.get('id')) for row in active_rows if row.get('id')}
+
+    if catalog.get('version') != 2 or not catalog_rows:
+        raise RuntimeError('New-shelf bootstrap requires a healthy version-2 catalog; Full Build is required.')
+    if len(catalog_ids) != len(catalog_rows) or len(config_ids) != len(config_rows):
+        raise RuntimeError('Duplicate or invalid shelf IDs detected; bootstrap refused.')
+
+    catalog_stats_ok = all(
+        isinstance(row.get('book_count'), int)
+        and isinstance(row.get('font_count'), int)
+        and isinstance(row.get('format_counts'), dict)
+        for row in catalog_rows
+    )
+    if not catalog_stats_ok:
+        raise RuntimeError('Catalog statistics are incomplete; bootstrap refused.')
+
+    target_rows = [row for row in config_rows if str(row.get('id') or '') == shelf_id]
+    if len(target_rows) != 1:
+        raise RuntimeError('Bootstrap target must exist exactly once in config/branches.json.')
+    target = target_rows[0]
+    if target.get('enabled', True) is False or shelf_id not in active_ids:
+        raise RuntimeError('Bootstrap target is not active; bootstrap refused.')
+    if shelf_id in catalog_ids:
+        raise RuntimeError('Target shelf already exists in catalog; use the normal isolated Refresh path.')
+
+    # The only permitted catalog/config difference is this one newly created shelf.
+    if catalog_ids != (config_ids - {shelf_id}):
+        raise RuntimeError(
+            'Catalog/config shelf sets differ beyond the new target; bootstrap refused. Full Build is required.'
+        )
+
+    by_id = {str(row.get('id')): row for row in catalog_rows}
+    lifecycle_changed = any(
+        str(row.get('id') or '') != shelf_id
+        and by_id.get(str(row.get('id')), {}).get('status', 'active') != row.get('status', 'active')
+        for row in lifecycle_rows
+    )
+
+    def clean_name(row):
+        return str(row.get('name') or row.get('display_name') or '').removeprefix('[SUSPENDED] ')
+
+    names_changed = any(
+        str(row.get('id') or '') != shelf_id and (
+            clean_name(by_id.get(str(row.get('id')), {})) != row.get('display_name')
+            or by_id.get(str(row.get('id')), {}).get('root_folder_id') != row.get('root_folder_id')
+        )
+        for row in config_rows
+    )
+    if lifecycle_changed or names_changed:
+        raise RuntimeError(
+            'Existing shelf lifecycle or metadata changed; new-shelf bootstrap refused. Run Full Build first.'
+        )
+
+
 def write_resolution(ids: list[str], reason: str) -> None:
     Path('.build/build_mode').write_text('incremental\n', encoding='utf-8')
     Path('.build/changed_shelves.txt').write_text(','.join(ids) + '\n', encoding='utf-8')
@@ -132,8 +213,21 @@ def resolve_single(shelf_id: str) -> None:
     shelf_id = str(shelf_id or '').strip()
     if not shelf_id:
         raise RuntimeError('Single-shelf build requires a non-empty branch_id.')
-    validate_shelves([shelf_id])
-    write_resolution([shelf_id], f'validated isolated Refresh for {shelf_id}')
+    catalog_path = Path('docs/catalog.json')
+    catalog_ids = set()
+    if catalog_path.exists():
+        catalog = json.loads(catalog_path.read_text(encoding='utf-8'))
+        catalog_ids = {
+            str(row.get('id')) for row in catalog.get('branches', []) if row.get('id')
+        }
+
+    if shelf_id in catalog_ids:
+        validate_shelves([shelf_id])
+        reason = f'validated isolated Refresh for {shelf_id}'
+    else:
+        validate_new_shelf_bootstrap(shelf_id)
+        reason = f'validated one-shelf bootstrap for {shelf_id}'
+    write_resolution([shelf_id], reason)
 
 
 def ack() -> None:

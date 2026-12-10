@@ -928,40 +928,36 @@ function mutate_(action, body) {
 
 
 
-      config.branches.push({
-
+      var newBranch = {
         id: 'g-' + Utilities.getUuid().replace(/-/g, '').slice(0, 12),
-
         display_name: displayName,
-
         root_folder_id: folderId,
-
         enabled: true,
-
         last_mutation: nowIso
+      };
 
-      });
-
-
-
+      config.branches.push(newBranch);
       writeConfig_(config, 'TÀNG THƯ: tạo tủ ' + displayName);
 
-
+      var buildDispatched = false;
+      var buildError = '';
+      try {
+        dispatchSingleShelfBuild_(newBranch.id);
+        buildDispatched = true;
+      } catch (dispatchErr) {
+        buildError = String(dispatchErr);
+      }
 
       return {
-
         ok: true,
-
         action: 'create',
-
+        branch_id: newBranch.id,
         folder_id: folderId,
-
         folder_name: folder.name,
-
         display_name: displayName,
-
+        build_dispatched: buildDispatched,
+        build_error: buildError,
         next_mutation_at: new Date(now.getTime() + MUTATION_COOLDOWN_MS).toISOString()
-
       };
 
     }
@@ -1368,6 +1364,43 @@ function githubContentsUrl_() {
 
 }
 
+
+
+function dispatchSingleShelfBuild_(branchId) {
+  var token = githubToken_();
+  var url =
+    'https://api.github.com/repos/' +
+    encodeURIComponent(REPO_OWNER) +
+    '/' +
+    encodeURIComponent(REPO_NAME) +
+    '/dispatches';
+
+  var payload = {
+    event_type: 'partial_build_requested',
+    client_payload: {
+      source: 'tangthu-registration',
+      mode: 'single',
+      branch_id: String(branchId),
+      requested_at: new Date().toISOString()
+    }
+  };
+
+  var response = UrlFetchApp.fetch(url, {
+    method: 'post',
+    muteHttpExceptions: true,
+    contentType: 'application/json',
+    payload: JSON.stringify(payload),
+    headers: githubHeaders_(token)
+  });
+
+  var status = response.getResponseCode();
+  if (status !== 204) {
+    throw new Error(
+      'GitHub single-shelf dispatch thất bại: HTTP ' +
+      status + ' ' + response.getContentText()
+    );
+  }
+}
 
 
 function githubHeaders_(token) {
