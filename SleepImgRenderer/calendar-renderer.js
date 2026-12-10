@@ -11,7 +11,8 @@ const DEFAULT_LAYOUT = {
   margin: 5, gap: 5, calendarHeight: 350, panelTop: 362, panelHeight: 428,
   panelGap: 5, headerHeight: 33, innerPadding: 10, borderWidth: 1.5, radius: 6,
   colors: { ink: 0, paper: 255, muted: 85, light: 220 },
-  fonts: { regular: '"Bokerlam", "Noto Sans", sans-serif', bold: '"Bokerlam", "Noto Sans", sans-serif' }
+  fonts: { regular: '"Bokerlam", "Noto Sans", sans-serif', bold: '"Bokerlam", "Noto Sans", sans-serif' },
+  infoTitleSize: 20, bookTitleSize: 19, authorSize: 16, noteSize: 14
 };
 
 let fontLoadPromise;
@@ -75,6 +76,7 @@ export function buildCalendarModel(data) {
   let pages = null;
   if (Number.isInteger(book.currentPage) && Number.isInteger(book.totalPages) && book.currentPage >= 0 && book.totalPages > 0) pages = { current: book.currentPage, total: book.totalPages };
   const weatherCode = Number.isInteger(weather?.weatherCode) ? weather.weatherCode : null;
+  const noteSource = data.note?.text ?? data.note ?? "Máy đọc sách của bs Phương 0843191075";
   return {
     date: { day: date.day, month: date.month, year: date.year, weekday: cleanText(date.weekdayText || WEEKDAYS[date.weekday - 1], 24), lunarDay: lunar.day ?? null, lunarMonth: lunar.month ?? null },
     weather: weather ? {
@@ -85,13 +87,14 @@ export function buildCalendarModel(data) {
     } : null,
     countdown: countdown ? { days: Number.isInteger(countdown.days) ? countdown.days : null, label: cleanText(countdown.label || "đến sự kiện", 48) } : null,
     book: { title: cleanText(book.title, 120), author: cleanText(book.author, 100), progress, pages, cover: book.cover instanceof Blob ? book.cover : null },
+    note: cleanText(noteSource, 160),
     owner: owner ? { name: cleanText(owner.name, 72), phone: cleanText(owner.phone, 48), email: cleanText(owner.email, 72) } : null
   };
 }
 
 function roundedRect(ctx, x, y, w, h, r, fill, stroke, lineWidth = 1) {
   const rr = Math.min(r, w / 2, h / 2);
-  ctx.beginPath(); ctx.moveTo(x + rr, y); ctx.arcTo(x + w, y, x + w, y + h, rr); ctx.arcTo(x + w, y + h, x, y + h, rr);
+  ctx.beginPath(); ctx.moveTo(x + rr, y); ctx.arcTo(x + w, y, x + w, y + h, rr); ctx.arcTo(x + w, y + h, x + w, y + h, rr);
   ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath();
   if (fill != null) { ctx.fillStyle = fill; ctx.fill(); }
   if (stroke != null) { ctx.strokeStyle = stroke; ctx.lineWidth = lineWidth; ctx.stroke(); }
@@ -164,9 +167,9 @@ function drawCalendarPanel(ctx, model, w, y, layout) {
     setFont(ctx, fitText(ctx, text, w - 50, 24, 16, 700, layout.fonts.bold), 700, layout.fonts.bold); ctx.fillText(text, w / 2, y + 311);
   }
 }
-function drawSectionTitle(ctx, x, y, w, text, layout) {
+function drawSectionTitle(ctx, x, y, w, text, layout, fontSize = 21) {
   ctx.fillStyle = "#000"; ctx.fillRect(x, y, w, layout.headerHeight); ctx.fillStyle = "#fff";
-  setFont(ctx, 21, 800, layout.fonts.bold); ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(text, x + w / 2, y + layout.headerHeight / 2 + 1, w - 8); ctx.textBaseline = "alphabetic";
+  setFont(ctx, fontSize, 700, layout.fonts.bold); ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(text, x + w / 2, y + layout.headerHeight / 2 + 1, w - 8); ctx.textBaseline = "alphabetic";
 }
 async function drawCover(ctx, cover, x, y, w, h) {
   if (!cover) return false;
@@ -182,27 +185,87 @@ function wrapLines(ctx, text, maxWidth, maxLines) {
   if (lines.length === maxLines && words.join(" ") !== lines.join(" ")) { let last = lines[maxLines - 1]; while (last && ctx.measureText(`${last}…`).width > maxWidth) last = last.slice(0, -1); lines[maxLines - 1] = `${last.trimEnd()}…`; }
   return lines;
 }
-function drawBookInfo(ctx, book, owner, x, y, w, h, layout) {
-  const pad = layout.innerPadding, left = x + pad, maxW = w - pad * 2;
-  // Keep book metadata clearly below the black section header.
-  let cursor = y + layout.headerHeight + 24;
-  ctx.fillStyle = "#000"; ctx.textAlign = "left";
-  if (book.title) { setFont(ctx, 24, 800, layout.fonts.bold); for (const line of wrapLines(ctx, book.title, maxW, 3)) { ctx.fillText(line, left, cursor + 2, maxW); cursor += 29; } }
-  else { setFont(ctx, 18, 600, layout.fonts.regular); ctx.fillText("Chưa có sách đang đọc", left, cursor, maxW); cursor += 28; }
-  if (book.author) { setFont(ctx, 18, 500, layout.fonts.regular); for (const line of wrapLines(ctx, book.author, maxW, 2)) { ctx.fillText(line, left, cursor + 1, maxW); cursor += 23; } }
-  cursor = Math.max(cursor + 14, y + 145); ctx.strokeStyle = "#000"; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(left, cursor); ctx.lineTo(x + w - pad, cursor); ctx.stroke(); cursor += 31;
-  if (book.progress != null) { setFont(ctx, 17, 600, layout.fonts.regular); ctx.fillText("Tiến trình đọc", left, cursor); setFont(ctx, 17, 800, layout.fonts.bold); ctx.textAlign = "right"; ctx.fillText(`${book.progress}%`, x + w - pad, cursor); const barY = cursor + 12; roundedRect(ctx, left, barY, maxW, 11, 5, "#fff", "#000", 1); roundedRect(ctx, left, barY, Math.max(0, (maxW - 2) * book.progress / 100), 9, 4, "#000", null); cursor = barY + 39; }
-  if (book.pages) { setFont(ctx, 17, 700, layout.fonts.bold); ctx.textAlign = "center"; ctx.fillText(`${book.pages.current} / ${book.pages.total} trang`, x + w / 2, cursor + 1, maxW); cursor += 28; }
-  if (owner && (owner.name || owner.phone || owner.email)) { const lineY = Math.min(Math.max(cursor + 8, y + h - 62), y + h - 45); ctx.beginPath(); ctx.moveTo(left, lineY - 17); ctx.lineTo(x + w - pad, lineY - 17); ctx.stroke(); setFont(ctx, 14, 600, layout.fonts.regular); ctx.textAlign = "center"; [owner.name, owner.phone, owner.email].filter(Boolean).slice(0, 3).forEach((line, i) => ctx.fillText(line, x + w / 2, lineY + i * 17, maxW)); }
+
+function drawBookInfo(ctx, book, note, x, y, w, h, layout) {
+  const pad = layout.innerPadding;
+  const left = x + pad;
+  const maxW = w - pad * 2;
+  ctx.fillStyle = "#000";
+  ctx.textAlign = "left";
+
+  // Compact typography prevents long titles from crowding the section header.
+  let cursor = y + layout.headerHeight + 27;
+  if (book.title) {
+    setFont(ctx, layout.bookTitleSize, 700, layout.fonts.bold);
+    for (const line of wrapLines(ctx, book.title, maxW, 3)) {
+      ctx.fillText(line, left, cursor, maxW);
+      cursor += 25;
+    }
+  } else {
+    setFont(ctx, 16, 500, layout.fonts.regular);
+    ctx.fillText("Chưa có sách đang đọc", left, cursor, maxW);
+    cursor += 22;
+  }
+
+  if (book.author) {
+    setFont(ctx, layout.authorSize, 400, layout.fonts.regular);
+    for (const line of wrapLines(ctx, book.author, maxW, 2)) {
+      ctx.fillText(line, left, cursor + 1, maxW);
+      cursor += 20;
+    }
+  }
+
+  // Reserve a fixed metadata area below title/author, independent of title length.
+  const dividerY = Math.max(cursor + 12, y + 164);
+  ctx.strokeStyle = "#000";
+  ctx.lineWidth = 1;
+  ctx.beginPath();
+  ctx.moveTo(left, dividerY);
+  ctx.lineTo(x + w - pad, dividerY);
+  ctx.stroke();
+
+  const progressY = y + 202;
+  if (book.progress != null) {
+    setFont(ctx, 16, 500, layout.fonts.regular);
+    ctx.textAlign = "left";
+    ctx.fillText("Tiến trình đọc", left, progressY);
+    setFont(ctx, 16, 700, layout.fonts.bold);
+    ctx.textAlign = "right";
+    ctx.fillText(`${book.progress}%`, x + w - pad, progressY);
+    const barY = progressY + 12;
+    roundedRect(ctx, left, barY, maxW, 11, 5, "#fff", "#000", 1);
+    roundedRect(ctx, left, barY, Math.max(0, (maxW - 2) * book.progress / 100), 9, 4, "#000", null);
+  }
+
+  if (book.pages) {
+    setFont(ctx, 16, 700, layout.fonts.bold);
+    ctx.textAlign = "center";
+    ctx.fillText(`${book.pages.current} / ${book.pages.total} trang`, x + w / 2, y + 249, maxW);
+  }
+
+  // A dedicated, editable note area beneath reading progress.
+  const noteX = left;
+  const noteY = y + 276;
+  const noteW = maxW;
+  const noteH = Math.max(54, y + h - 16 - noteY);
+  roundedRect(ctx, noteX, noteY, noteW, noteH, 3, "#fff", "#777", 1);
+  setFont(ctx, 12, 700, layout.fonts.bold);
+  ctx.textAlign = "left";
+  ctx.fillText("GHI CHÚ", noteX + 7, noteY + 16, noteW - 14);
+  setFont(ctx, layout.noteSize, 400, layout.fonts.regular);
+  const noteLines = wrapLines(ctx, note || "", noteW - 14, 4);
+  noteLines.forEach((line, index) => ctx.fillText(line, noteX + 7, noteY + 37 + index * 18, noteW - 14));
 }
+
 async function drawReadingPanels(ctx, model, w, y, layout) {
   const margin = layout.margin, gap = layout.panelGap, panelW = (w - margin * 2 - gap) / 2, leftX = margin, rightX = leftX + panelW + gap, h = layout.panelHeight;
   const stroke = `rgb(${layout.colors.ink},${layout.colors.ink},${layout.colors.ink})`;
   roundedRect(ctx, leftX, y, panelW, h, layout.radius, null, stroke, layout.borderWidth); roundedRect(ctx, rightX, y, panelW, h, layout.radius, null, stroke, layout.borderWidth);
-  drawSectionTitle(ctx, leftX, y, panelW, "ĐANG ĐỌC", layout); drawSectionTitle(ctx, rightX, y, panelW, "THÔNG TIN SÁCH", layout);
+  drawSectionTitle(ctx, leftX, y, panelW, "ĐANG ĐỌC", layout);
+  drawSectionTitle(ctx, rightX, y, panelW, "THÔNG TIN", layout, layout.infoTitleSize);
   const pad = 10, coverX = leftX + pad, coverY = y + layout.headerHeight + pad, coverW = panelW - pad * 2, coverH = h - layout.headerHeight - pad * 2;
   if (!await drawCover(ctx, model.book.cover, coverX, coverY, coverW, coverH)) { roundedRect(ctx, coverX, coverY, coverW, coverH, 2, "#fff", "#999", 1); ctx.fillStyle = "#000"; ctx.textAlign = "center"; setFont(ctx, 17, 600, layout.fonts.regular); ctx.fillText("Chưa có bìa sách", coverX + coverW / 2, coverY + coverH / 2, coverW - 12); }
-  drawBookInfo(ctx, model.book, model.owner, rightX, y, panelW, h, layout);
+  drawBookInfo(ctx, model.book, model.note, rightX, y, panelW, h, layout);
 }
 async function canvasToExactPreview(bmp, width, height) {
   const bitmap = await createImageBitmap(bmp);
