@@ -27,22 +27,31 @@ jobs:
           EVENT_NAME: ${{ github.event_name }}
           REQUEST_MODE: ${{ github.event.client_payload.mode || 'queue' }}
           REQUEST_BRANCH_ID: ${{ github.event.client_payload.branch_id || '' }}
+          REQUEST_MUTATION: ${{ github.event.client_payload.mutation || '' }}
+          REQUEST_ROOT_FOLDER_ID: ${{ github.event.client_payload.root_folder_id || '' }}
+          REQUEST_DISPLAY_NAME: ${{ github.event.client_payload.display_name || '' }}
         run: |
           set -euo pipefail
           mode=queue
           if [ "$EVENT_NAME" = "repository_dispatch" ]; then
             mode="$REQUEST_MODE"
           fi
-          if [ "$mode" != "queue" ] && [ "$mode" != "single" ]; then
+          if [ "$mode" != "queue" ] && [ "$mode" != "single" ] && [ "$mode" != "metadata" ]; then
             echo "Unsupported build request mode: $mode"
             exit 1
           fi
-          if [ "$mode" = "single" ] && [[ ! "$REQUEST_BRANCH_ID" =~ ^[A-Za-z0-9_-]+$ ]]; then
-            echo "Single-shelf request has a missing or invalid branch_id."
-            exit 1
+          if [ "$mode" = "single" ] || [ "$mode" = "metadata" ]; then
+            [[ "$REQUEST_BRANCH_ID" =~ ^[A-Za-z0-9_-]+$ ]] || { echo "Invalid branch_id"; exit 1; }
+          fi
+          if [ "$mode" = "metadata" ]; then
+            [[ "$REQUEST_MUTATION" == "rename" || "$REQUEST_MUTATION" == "delete" ]] || { echo "Invalid metadata mutation"; exit 1; }
+            [[ -n "$REQUEST_ROOT_FOLDER_ID" ]] || { echo "Missing root_folder_id"; exit 1; }
           fi
           echo "mode=$mode" >> "$GITHUB_OUTPUT"
           echo "branch_id=$REQUEST_BRANCH_ID" >> "$GITHUB_OUTPUT"
+          echo "mutation=$REQUEST_MUTATION" >> "$GITHUB_OUTPUT"
+          echo "root_folder_id=$REQUEST_ROOT_FOLDER_ID" >> "$GITHUB_OUTPUT"
+          echo "display_name=$REQUEST_DISPLAY_NAME" >> "$GITHUB_OUTPUT"
           echo "Build request: $mode${REQUEST_BRANCH_ID:+ ($REQUEST_BRANCH_ID)}"
 
       - name: Snapshot accumulated changed shelves
@@ -78,12 +87,14 @@ jobs:
           go-version: "1.26"
 
       - name: Check shelf lifecycle
+        if: steps.request.outputs.mode != 'metadata'
         env:
           TANGTHU_GOOGLE_API_KEY: ${{ secrets.TANGTHU_GOOGLE_API_KEY }}
           TANGTHU_BRANCH_CONFIG: config/branches.json
         run: python3 scripts/tangthu_lifecycle.py preflight
 
       - name: Persist lifecycle state
+        if: steps.request.outputs.mode != 'metadata'
         run: |
           if git diff --quiet -- config/branches.json; then
             echo "No lifecycle state change."
@@ -117,7 +128,11 @@ jobs:
           REQUEST_BRANCH_ID: ${{ steps.request.outputs.branch_id }}
         run: |
           set -euo pipefail
-          if [ "$REQUEST_MODE" = "single" ]; then
+          if [ "$REQUEST_MODE" = "metadata" ]; then
+            mkdir -p .build
+            printf 'metadata\n' > .build/build_mode
+            printf '%s\n' "$REQUEST_BRANCH_ID" > .build/changed_shelves.txt
+          elif [ "$REQUEST_MODE" = "single" ]; then
             python3 scripts/partial_build_queue.py resolve-single "$REQUEST_BRANCH_ID"
           else
             python3 scripts/partial_build_queue.py resolve
@@ -125,8 +140,19 @@ jobs:
           echo "mode=$(cat .build/build_mode)" >> "$GITHUB_OUTPUT"
           echo "shelves=$(cat .build/changed_shelves.txt)" >> "$GITHUB_OUTPUT"
 
+      - name: Apply shelf metadata mutation
+        if: steps.request.outputs.mode == 'metadata'
+        env:
+          TANGTHU_R2_API_URL: ${{ vars.TANGTHU_R2_API_URL }}
+          TANGTHU_R2_API_TOKEN: ${{ secrets.TANGTHU_R2_API_TOKEN }}
+          REQUEST_MUTATION: ${{ steps.request.outputs.mutation }}
+          REQUEST_BRANCH_ID: ${{ steps.request.outputs.branch_id }}
+          REQUEST_ROOT_FOLDER_ID: ${{ steps.request.outputs.root_folder_id }}
+          REQUEST_DISPLAY_NAME: ${{ steps.request.outputs.display_name }}
+        run: python3 scripts/shelf_metadata_mutation.py
+
       - name: Generate static catalog from R2 snapshots
-        if: steps.resolve.outputs.mode != 'skip'
+        if: steps.resolve.outputs.mode != 'skip' && steps.resolve.outputs.mode != 'metadata'
         env:
           TANGTHU_R2_API_URL: ${{ vars.TANGTHU_R2_API_URL }}
           TANGTHU_R2_API_TOKEN: ${{ secrets.TANGTHU_R2_API_TOKEN }}
@@ -143,7 +169,7 @@ jobs:
         run: python3 scripts/tangthu_lifecycle.py merge
 
       - name: Restore bookshelf assets
-        if: steps.resolve.outputs.mode != 'skip'
+        if: steps.resolve.outputs.mode != 'skip' && steps.resolve.outputs.mode != 'metadata'
         run: |
           mkdir -p docs/assets
           cp -a .build-assets/bookshelf docs/assets/
