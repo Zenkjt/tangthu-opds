@@ -607,9 +607,23 @@ function driveCheckContinuation() {
     var refreshIndex = refreshQueue.findIndex(function(item) {
       return String((item || {}).status || '') !== 'paused_error';
     });
-    // New shelves get first scan priority. They never wait for an entire L3 cycle.
+    // New shelves get first scan priority. L3 and manual Refresh alternate
+    // one execution slice at a time so neither queue can starve the other.
     var l3Runnable = !!(l3Job && ['queued', 'running', 'retry_wait'].indexOf(String(l3Job.status || '')) >= 0);
-    var jobType = newShelfIndex >= 0 ? 'new_shelf' : (l3Runnable ? 'l3' : (refreshIndex >= 0 ? 'refresh' : ''));
+    var refreshRunnable = refreshIndex >= 0;
+    var jobType = '';
+    if (newShelfIndex >= 0) {
+      jobType = 'new_shelf';
+    } else if (l3Runnable && refreshRunnable) {
+      jobType = state.continuation_last_job_type === 'l3' ? 'refresh' : 'l3';
+    } else if (l3Runnable) {
+      jobType = 'l3';
+    } else if (refreshRunnable) {
+      jobType = 'refresh';
+    }
+    if (jobType === 'l3' || jobType === 'refresh') {
+      state.continuation_last_job_type = jobType;
+    }
     if (!jobType) {
       if (state.partial_build_dispatch_pending) {
         if (Object.keys(state.pending_partial_build || {}).length) {
@@ -889,11 +903,16 @@ function applyLargeShelfPriority_(entry, id, shelfName) {
 }
 
 function schedulePriorityContinuation_() {
-  var triggers = ScriptApp.getProjectTriggers();
-  for (var i=0; i<triggers.length; i++) {
-    if (triggers[i].getHandlerFunction() === PRIORITY_CONTINUATION_HANDLER) return;
-  }
-  ScriptApp.newTrigger(PRIORITY_CONTINUATION_HANDLER).timeBased().after(60 * 1000).create();
+  // .after() creates a one-shot trigger. After it fires Apps Script can leave
+  // its trigger record visible as Disabled; getProjectTriggers() may still
+  // return that record. Never treat handler-name existence as proof that a
+  // usable continuation is armed: replace every old record unconditionally.
+  removePriorityContinuationTriggers_();
+  var trigger = ScriptApp.newTrigger(PRIORITY_CONTINUATION_HANDLER)
+    .timeBased().after(60 * 1000).create();
+  priorityLog_('CONTINUATION REARMED | handler=' + PRIORITY_CONTINUATION_HANDLER +
+    ' | trigger=' + trigger.getUniqueId() + ' | delay=60s');
+  return trigger;
 }
 
 function removePriorityContinuationTriggers_() {
@@ -902,18 +921,12 @@ function removePriorityContinuationTriggers_() {
   });
 }
 
-// Manual Refresh must not trust an old continuation trigger: it may be disabled.
-// Replace it with a fresh one-shot trigger so the newly queued job can start.
+// Refresh and new-shelf queues share the durable continuation worker.
+// The scheduler always replaces the one-shot trigger, including disabled remnants.
 function scheduleRefreshContinuation_() {
-  var triggers = ScriptApp.getProjectTriggers();
-  for (var i = 0; i < triggers.length; i++) {
-    if (triggers[i].getHandlerFunction() === PRIORITY_CONTINUATION_HANDLER) {
-      ScriptApp.deleteTrigger(triggers[i]);
-    }
-  }
-  ScriptApp.newTrigger(PRIORITY_CONTINUATION_HANDLER)
-    .timeBased().after(60 * 1000).create();
-  priorityLog_('REFRESH CONTINUATION REARMED | delay=60s');
+  var trigger = schedulePriorityContinuation_();
+  priorityLog_('REFRESH CONTINUATION REQUESTED | trigger=' + trigger.getUniqueId());
+  return trigger;
 }
 
 function enqueueNewShelfFastLane_(branchId) {
