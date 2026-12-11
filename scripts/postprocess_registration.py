@@ -257,15 +257,15 @@ new_fn = r"""
             return;
           }
 
-          if(!data.build_dispatched){
-            setMessage('Đã lưu thay đổi nhưng không kích hoạt được build: '+(data.build_error||'lỗi không xác định')+'. Hãy tải lại trang sau khi Full Build chạy.');
+          if(!data.queued && !data.build_dispatched){
+            setMessage('Đã lưu tủ nhưng chưa xếp được luồng quét ưu tiên: '+(data.build_error||'lỗi không xác định')+'. Hãy thử lại thao tác đăng ký sau ít phút.');
             return;
           }
 
           setMessage(data.already_registered
             ? 'Tủ này đã được đăng ký. Đang kiểm tra và hoàn tất lần build còn thiếu…'
             : action==='create'
-              ? 'Đã tạo tủ. Đang chờ website cập nhật, sau đó hệ thống sẽ tự quét tủ mới…'
+              ? 'Đã đăng ký tủ. Đang quét Drive theo luồng ưu tiên; tủ sẽ xuất hiện sau khi nội dung được xuất bản…'
             : action==='rename'
               ? 'Đã đổi tên tủ. Đang chờ website cập nhật…'
               : 'Đã xóa tủ. Đang chờ website cập nhật…');
@@ -284,16 +284,18 @@ new_fn = r"""
 
   function waitForCatalogMutation(apiUrl,setMessage,action,branchId,expectedName,attempt){
     attempt=attempt||0;
-    if(attempt>=120){
+    if(attempt>=720){
       closeModal();
-      $('statusLeft').textContent='Đã lưu thay đổi nhưng website chưa deploy xong. Hãy tải lại trang sau ít phút.';
+      $('statusLeft').textContent='Tủ vẫn đang được xử lý. Mày có thể tải lại trang sau; hệ thống sẽ tiếp tục quét theo checkpoint.';
       return;
     }
     fetch('catalog.json?mutation='+Date.now(),{cache:'no-store'})
       .then(function(r){if(!r.ok)throw new Error('catalog '+r.status);return r.json();})
       .then(function(catalog){
         var shelf=(catalog.branches||[]).find(function(x){return String(x.id)===String(branchId)});
-        var ready=action==='create' ? !!shelf
+        var hasPublishedContent = !!shelf &&
+          (Number(shelf.book_count || 0) + Number(shelf.font_count || 0) > 0);
+        var ready=action==='create' ? !!shelf && hasPublishedContent
           : action==='rename' ? !!shelf && shelf.name===expectedName
           : action==='delete' ? !shelf : false;
         if(!ready){
@@ -307,8 +309,8 @@ new_fn = r"""
           return;
         }
 
-        // Do not expose or scan a new shelf until its catalog metadata and
-        // the corresponding empty root shard are both published and valid.
+        // The New Shelf Fast Lane publishes the catalog only after its first
+        // Drive scan and R2 snapshot are complete. Validate before exposing it.
         shelfMetadataReady(shelf).then(function(complete){
           if(!complete){
             retryCatalogMutation(apiUrl,setMessage,action,branchId,expectedName,attempt);
@@ -325,7 +327,7 @@ new_fn = r"""
   }
 
   function retryCatalogMutation(apiUrl,setMessage,action,branchId,expectedName,attempt){
-    setMessage('Đã lưu. Đang chờ metadata và dữ liệu tủ được xuất bản… ('+(attempt+1)+'/120)');
+    setMessage('Đã lưu. Đang chờ metadata và dữ liệu tủ được xuất bản… ('+(attempt+1)+'/720)');
     window.setTimeout(function(){waitForCatalogMutation(apiUrl,setMessage,action,branchId,expectedName,attempt+1);},5000);
   }
 
@@ -345,32 +347,12 @@ new_fn = r"""
   }
 
   function publishNewShelf(apiUrl,catalog,shelf){
-    // The Full Build has published the complete empty shelf. Now use the
-    // existing per-shelf Refresh path for its first Drive scan.
-    var baseline=shelfSnapshot(shelf);
     state.catalog=catalog;
     if(!state.branch){state.branch=shelf.id;state.parent=shelf.root_folder_id;}
     renderBranches();
     renderContent();
     closeModal();
-    $('statusLeft').textContent='Tủ mới đã xuất hiện. Đang đưa tủ vào hàng đợi quét Google Drive…';
-
-    fetch(apiUrl,{
-      method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},
-      body:JSON.stringify({action:'reload',branch_id:shelf.id})
-    }).then(function(r){return r.text().then(function(t){
-      var data={};try{data=JSON.parse(t||'{}');}catch(e){throw new Error('Apps Script trả về trạng thái Refresh không hợp lệ.');}
-      if(!r.ok)throw new Error('HTTP '+r.status);
-      return data;
-    });}).then(function(data){
-      if(!data.ok || !data.job_id){
-        $('statusLeft').textContent=data.error||'Tủ đã được tạo; hệ thống sẽ quét theo lịch ưu tiên.';
-        return;
-      }
-      pollRefreshJob(shelf,{disabled:true,textContent:'↻'},baseline,data.job_id,0);
-    }).catch(function(err){
-      $('statusLeft').textContent='Tủ đã được tạo; chưa xếp được Refresh ngay: '+String(err)+'. Hệ thống sẽ quét theo lịch ưu tiên.';
-    });
+    $('statusLeft').textContent='Tủ mới đã có nội dung đầu tiên và được xuất bản thành công.';
   }
 
 """

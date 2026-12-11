@@ -866,7 +866,9 @@ function mutate_(action, body) {
 
   var lock = LockService.getScriptLock();
 
-  lock.waitLock(30000);
+  // DriveCheck may hold the shared lock for its 4-minute execution budget.
+  // Wait for that bounded run instead of failing registration after 30 seconds.
+  lock.waitLock(240000);
 
 
 
@@ -911,10 +913,8 @@ function mutate_(action, body) {
         var retryDispatched = false;
         var retryError = '';
         try {
-          // Idempotent recovery: if the first bootstrap dispatch was missed,
-          // dispatch it again. resolve-single handles both bootstrap and refresh.
-          dispatchSingleShelfBuild_(existing.id);
-          retryDispatched = true;
+          var retryQueue = enqueueNewShelfFastLane_(existing.id);
+          retryDispatched = !!retryQueue.queued;
         } catch (dispatchErr) {
           retryError = String(dispatchErr);
         }
@@ -926,7 +926,8 @@ function mutate_(action, body) {
           folder_id: folderId,
           folder_name: folder.name,
           display_name: existing.display_name,
-          build_dispatched: retryDispatched,
+          build_dispatched: false,
+          queued: retryDispatched,
           build_error: retryError,
           next_mutation_at: nextMutationAt_(existing.last_mutation)
         };
@@ -963,9 +964,10 @@ function mutate_(action, body) {
 
       var buildDispatched = false;
       var buildError = '';
+      var fastLane = null;
       try {
-        dispatchSingleShelfBuild_(newBranch.id);
-        buildDispatched = true;
+        fastLane = enqueueNewShelfFastLane_(newBranch.id);
+        buildDispatched = !!fastLane.queued;
       } catch (dispatchErr) {
         buildError = String(dispatchErr);
       }
@@ -977,7 +979,9 @@ function mutate_(action, body) {
         folder_id: folderId,
         folder_name: folder.name,
         display_name: displayName,
-        build_dispatched: buildDispatched,
+        build_dispatched: false,
+        queued: !!(fastLane && fastLane.queued),
+        queue_position: fastLane ? fastLane.queue_position : null,
         build_error: buildError,
         next_mutation_at: new Date(now.getTime() + MUTATION_COOLDOWN_MS).toISOString()
       };

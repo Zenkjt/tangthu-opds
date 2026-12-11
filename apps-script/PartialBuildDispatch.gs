@@ -1,8 +1,8 @@
 /**
- * TÀNG THƯ — Trigger the existing Partial Build workflow after a changed Refresh.
+ * TÀNG THƯ — Dispatch the durable shared Partial Build queue.
  *
  * Reuses githubToken_() and githubHeaders_() from apps-script/Code.gs.
- * Manual Refresh uses an isolated single-shelf build; the shared queue is untouched.
+ * The workflow snapshots pending shelves and ACKs only after successful deployment.
  */
 function dispatchPartialBuildWorkflow_(info) {
   var token = githubToken_();
@@ -10,8 +10,8 @@ function dispatchPartialBuildWorkflow_(info) {
   var payload = {
     event_type: 'partial_build_requested',
     client_payload: {
-      source: 'tangthu-refresh',
-      mode: 'single',
+      source: String((info || {}).source || 'tangthu-priority-queue'),
+      mode: String((info || {}).mode || 'queue'),
       branch_id: String((info || {}).branch_id || (info || {}).shelf_id || ''),
       detected_at: new Date().toISOString()
     }
@@ -32,7 +32,7 @@ function dispatchPartialBuildWorkflow_(info) {
       var status = response.getResponseCode();
       if (status === 204) {
         Logger.log(
-          'TÀNG THƯ: Partial Build dispatched after changed Refresh. shelf=' +
+          'TÀNG THƯ: Partial Build queue dispatched. shelf=' +
           String((info || {}).branch_id || (info || {}).shelf_id || '')
         );
         return {ok: true, dispatched: true};
