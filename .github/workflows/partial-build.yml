@@ -134,11 +134,14 @@ jobs:
             printf '%s\n' "$REQUEST_BRANCH_ID" > .build/changed_shelves.txt
           elif [ "$REQUEST_MODE" = "single" ]; then
             python3 scripts/partial_build_queue.py resolve-single "$REQUEST_BRANCH_ID"
+            printf 'true\n' > .build/allow_new_shelf
           else
             python3 scripts/partial_build_queue.py resolve
           fi
+          test -f .build/allow_new_shelf || printf 'false\n' > .build/allow_new_shelf
           echo "mode=$(cat .build/build_mode)" >> "$GITHUB_OUTPUT"
           echo "shelves=$(cat .build/changed_shelves.txt)" >> "$GITHUB_OUTPUT"
+          echo "allow_new_shelf=$(cat .build/allow_new_shelf)" >> "$GITHUB_OUTPUT"
 
       - name: Apply shelf metadata mutation
         if: steps.request.outputs.mode == 'metadata'
@@ -161,7 +164,7 @@ jobs:
           TANGTHU_BASE_URL: https://tangthu.pages.dev
           TANGTHU_DOWNLOAD_WORKER_URL: ${{ vars.TANGTHU_DOWNLOAD_WORKER_URL }}
           TANGTHU_SHELVES: ${{ steps.resolve.outputs.shelves }}
-          TANGTHU_ALLOW_NEW_SHELF: ${{ steps.request.outputs.mode == 'single' }}
+          TANGTHU_ALLOW_NEW_SHELF: ${{ steps.resolve.outputs.allow_new_shelf == 'true' }}
         run: go run ./cmd/generate
 
       - name: Merge suspended shelves
@@ -201,12 +204,6 @@ jobs:
         if: (steps.resolve.outputs.mode == 'full') && (steps.resolve.outputs.mode != 'skip')
         run: python3 scripts/postprocess_bookshelf.py
 
-      - name: Apply registration UI
-        if: (steps.resolve.outputs.mode == 'full') && (steps.resolve.outputs.mode != 'skip')
-        env:
-          TANGTHU_APPS_SCRIPT_URL: ${{ vars.TANGTHU_APPS_SCRIPT_URL }}
-        run: python3 scripts/postprocess_registration.py
-
       - name: Apply news UI
         if: (steps.resolve.outputs.mode == 'full') && (steps.resolve.outputs.mode != 'skip')
         run: python3 scripts/postprocess_news.py
@@ -223,11 +220,11 @@ jobs:
         run: python3 scripts/postprocess_story_current.py
 
       - name: Apply shelf number
-        if: (steps.resolve.outputs.mode == 'full' || steps.request.outputs.mode == 'single') && (steps.resolve.outputs.mode != 'skip')
+        if: (steps.resolve.outputs.mode == 'full' || steps.request.outputs.mode == 'single' || steps.resolve.outputs.allow_new_shelf == 'true') && (steps.resolve.outputs.mode != 'skip')
         run: python3 scripts/postprocess_shelf_number.py
 
       - name: Persist assigned shelf numbers
-        if: (steps.resolve.outputs.mode == 'full' || steps.request.outputs.mode == 'single') && (steps.resolve.outputs.mode != 'skip')
+        if: (steps.resolve.outputs.mode == 'full' || steps.request.outputs.mode == 'single' || steps.resolve.outputs.allow_new_shelf == 'true') && (steps.resolve.outputs.mode != 'skip')
         run: |
           if git diff --quiet -- config/branches.json; then
             echo "No new shelf numbers to persist."
@@ -254,6 +251,12 @@ jobs:
 
           echo "Unable to persist shelf numbers after 3 attempts."
           exit 1
+
+      - name: Apply registration UI
+        if: steps.resolve.outputs.mode != 'skip' && steps.resolve.outputs.mode != 'metadata'
+        env:
+          TANGTHU_APPS_SCRIPT_URL: ${{ vars.TANGTHU_APPS_SCRIPT_URL }}
+        run: python3 scripts/postprocess_registration.py
 
       - name: Diagnose Pages asset distribution
         if: (always()) && (steps.resolve.outputs.mode != 'skip')
