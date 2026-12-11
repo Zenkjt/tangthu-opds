@@ -807,14 +807,6 @@ function reloadShelf(e) {
       return {ok:false, rejected:true, branch_id:id, error:'Refresh không áp dụng cho tủ L3.'};
     }
 
-    // Reject immediately while any L3 cycle is queued or running.
-    var l3Job = state.l3_job;
-    var l3Active = !!(l3Job && ['queued', 'running', 'retry_wait'].indexOf(String(l3Job.status || '')) >= 0);
-    if (l3Active) {
-      priorityLog_('REFRESH REJECTED | L3 cycle active | shelf=' + id);
-      return {ok:false, busy:true, rejected:true, branch_id:id, error:'Chu kỳ L3 đang chạy. Refresh bị từ chối; hãy thử lại sau khi L3 kết thúc.'};
-    }
-
     var queue = Array.isArray(state.refresh_queue) ? state.refresh_queue : [];
     var existingJob = queue.filter(function(j){return String(j.branch_id) === id;})[0];
     if (existingJob) {
