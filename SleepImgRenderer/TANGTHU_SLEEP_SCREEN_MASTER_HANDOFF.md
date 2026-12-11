@@ -1,7 +1,7 @@
 # MASTER HANDOFF — Tàng Thư Sleep Screen
 
 **Ngày cập nhật:** 2026-12-11  
-**Trạng thái:** Kiến trúc sản phẩm, luồng khởi tạo shelf và metadata generation đã chốt; generation shelf #1 hoàn tất, audit R2 và tích hợp consumer còn chờ.  
+**Trạng thái:** Kiến trúc sản phẩm, luồng khởi tạo shelf, metadata generation và render hai lớp Daily Base + Reading Overlay đã chốt; generation shelf #1 hoàn tất, audit R2 và tích hợp consumer còn chờ.  
 **Hướng triển khai:** Tạo repository độc lập `Zenkjt/tangthu-sleep-screen`; tích hợp giao diện vào Tàng Thư hiện tại; dùng Google Drive của từng tủ sách làm nơi lưu trữ chính thức của `sleep.bmp`.  
 **Nguyên tắc:** Inspect trước, thiết kế contract sau, triển khai từng phần; không sửa hoặc deploy khi chưa được người dùng chấp thuận.
 
@@ -742,3 +742,134 @@ Chức năng chỉ được coi là hoàn thành khi:
 - Không commit/deploy nếu chưa có yêu cầu hoặc xác nhận rõ ràng.
 
 **Trạng thái cuối (cập nhật 2026-12-09):** Mỗi shelf có một `sleep.bmp` duy nhất trong Google Drive. Người dùng chỉ nhập số tủ; backend resolve `root_folder_id` từ `branches.json`, kiểm tra quyền ghi thực tế, tạo file mẫu từ asset repo nếu chưa có và ghi nhận File ID. Các lần cập nhật ghi đè file hiện tại, giữ nguyên File ID. Native Catalog đã được xác minh có thể tải `sleep.bmp` về SD root. Bước tiếp theo là hoàn tất các kiểm tra kỹ thuật còn thiếu và lập API contract/file plan trước khi code.
+
+
+---
+
+# AMENDMENT — Two-layer Sleep Screen rendering: Daily Base + Reading Overlay
+
+**Ngày chốt:** 2026-12-11  
+**Ưu tiên:** Đây là quyết định kiến trúc mới nhất cho pipeline render. Nếu mô tả render một lượt toàn màn hình ở các phần cũ mâu thuẫn với amendment này, áp dụng kiến trúc hai lớp dưới đây. Các quyết định về nơi lưu `sleep.bmp`, metadata R2, shelf và CrossPoint vẫn giữ nguyên.
+
+## 1. Quyết định
+
+Sleep Screen sử dụng kiến trúc **render hai lớp** để tránh render lại các thành phần ít thay đổi mỗi khi thiết bị yêu cầu ảnh mới:
+
+1. **Daily Base** — lớp nền được tạo trước, tối đa một lần mỗi ngày cho từng cấu hình/profile phù hợp.
+2. **Reading Overlay** — lớp nội dung sách đang đọc, được dựng khi plugin/device yêu cầu cập nhật.
+3. **Final BMP** — dịch vụ ghép hai lớp thành ảnh hoàn chỉnh, sau đó trả về cho luồng phân phối hiện tại.
+
+Đây là tách biệt theo vùng nội dung và chu kỳ cập nhật, không phải tạo hai file BMP chính thức trên Google Drive.
+
+## 2. Daily Base — render trước
+
+Daily Base chứa các thành phần có chu kỳ cập nhật theo ngày hoặc ít thay đổi trong ngày:
+
+- Lịch dương và lịch âm.
+- Thời tiết.
+- Đếm ngược sự kiện.
+- Note.
+- Khung, đường viền, tiêu đề panel và các thành phần bố cục cố định.
+- Nền/placeholder đúng vị trí của vùng Reading Overlay.
+
+Daily Base được render trước theo lịch ngày, sau khi dữ liệu ngày (lịch, thời tiết, countdown, note) sẵn sàng. Cache phải phân biệt ít nhất theo:
+- Ngày địa phương của shelf/device (không mặc định UTC).
+- Device profile: width, height, bit depth, palette/orientation và các tham số render liên quan.
+- Phiên bản layout/template và cấu hình nội dung ảnh hưởng đến kết quả.
+
+Nếu cache còn hợp lệ thì tái sử dụng, không render lại. Nếu dữ liệu nền thay đổi đáng kể trong ngày hoặc template/profile thay đổi, phải invalidation/rebuild theo cache key; không dùng ảnh nền cũ như dữ liệu mới.
+
+Daily Base là artefact cache nội bộ của dịch vụ Sleep Screen, không phải bản chính thức và không lưu trong Google Drive shelf. Không tạo file `daily-base.bmp` trên SD hoặc trong root shelf.
+
+## 3. Reading Overlay — render theo yêu cầu
+
+Reading Overlay chỉ chứa vùng động của hai panel sách:
+
+- Ảnh bìa sách đang đọc.
+- Tên sách.
+- Tác giả.
+- Tiến trình đọc (%).
+- Trang hiện tại / tổng số trang.
+- Empty/default-cover state khi thiếu dữ liệu.
+
+Khi plugin/device yêu cầu ảnh hiện hành:
+
+1. Xác thực device và shelf association.
+2. Đọc trạng thái sách đang đọc và tiến trình từ nguồn dữ liệu đọc đáng tin cậy.
+3. Dùng Drive file ID (hoặc định danh ổn định đã được xác minh) để tra metadata catalogue theo snapshot generation hiện hành.
+4. Đọc cover object từ R2 theo JSON envelope `tangthu-binary-base64-v1`, giải mã Base64 và tạo Blob đúng MIME.
+5. Render phần Reading Overlay ở đúng tọa độ/kích thước đã định nghĩa trong layout/profile.
+
+Không tải hoặc giải nén EPUB trên thiết bị. Không để CrossPoint xử lý metadata hay ảnh bìa.
+
+## 4. Ghép ảnh và encode BMP
+
+Dịch vụ `tangthu-sleep-screen` thực hiện compositing:
+
+1. Nạp Daily Base đã cache.
+2. Render Reading Overlay vào đúng vùng pixel được dành riêng.
+3. Ghép overlay lên base để tạo final frame.
+4. Xuất BMP theo đúng device profile.
+5. Trả BMP hoàn chỉnh cho luồng cập nhật thiết bị hiện có.
+
+**Tối ưu quan trọng:** không lượng tử hóa/dither lại toàn bộ 480 × 800 pixel nếu Daily Base đã được tạo ở dạng pixel cuối cùng phù hợp với profile. Giữ nguyên pixel đã xử lý của vùng tĩnh; chỉ xử lý/quantize vùng động rồi ghép theo cùng palette/profile. Phải bảo đảm ranh giới vùng ghép, palette, orientation, bit depth và row stride nhất quán để BMP cuối cùng hợp lệ.
+
+Có thể cache Daily Base ở dạng pixel buffer đã quantize hoặc dạng trung gian tương đương nếu điều đó giúp compositing chính xác và tránh encode/decode BMP không cần thiết. Định dạng cache nội bộ là chi tiết triển khai, không phải API contract công khai.
+
+## 5. Lưu trữ và phân phối — không thay đổi
+
+- Google Drive shelf vẫn chỉ có một file chính thức `sleep.bmp`.
+- Final BMP được tạo khi có yêu cầu cập nhật/áp dụng theo flow đã chốt; chỉ final artifact mới được ghi vào `sleep.bmp` theo quy tắc safe overwrite hiện hành.
+- Daily Base và Reading Overlay không trở thành file chính thức, không tạo lịch sử BMP và không ghi vào Google Drive shelf.
+- R2 tiếp tục chỉ giữ metadata catalogue và cover objects theo generation; không dùng R2 làm nơi lưu `sleep.bmp`.
+- CrossPoint plugin chỉ tải/ghi final `sleep.bmp` vào `/sleep.bmp`; không nhận các lớp trung gian.
+
+## 6. Hành vi lỗi và fallback
+
+- Nếu Daily Base cache hợp lệ: tiếp tục sử dụng.
+- Nếu Daily Base chưa tồn tại hoặc hết hạn: tạo mới trước khi ghép.
+- Nếu không lấy được trạng thái đọc hoặc metadata/cover: vẫn tạo final BMP từ Daily Base với empty/default reading state; không làm hỏng phần lịch/thời tiết/note.
+- Nếu cover không tải/giải mã được: dùng default cover hiện có.
+- Nếu quá trình ghép/encode thất bại: không ghi đè `sleep.bmp` hiện hành; giữ nguyên bản Drive và bản SD cũ.
+- Chỉ báo thành công sau khi final BMP được tạo và bước lưu/phân phối tương ứng xác nhận thành công.
+
+## 7. Mục tiêu hiệu năng và cách đo
+
+Mục tiêu kiến trúc là giảm công việc lặp lại khi plugin yêu cầu cập nhật, không tuyên bố trước một tỷ lệ tăng tốc cụ thể.
+
+Trước/sau khi triển khai phải đo riêng:
+- Thời gian tạo Daily Base (cache miss).
+- Thời gian đọc cache Daily Base (cache hit).
+- Thời gian đọc metadata và cover từ R2.
+- Thời gian giải mã ảnh bìa.
+- Thời gian render/quantize Reading Overlay.
+- Thời gian compositing.
+- Thời gian encode final BMP.
+- Tổng latency từ request của plugin đến khi nhận final BMP.
+
+So sánh với baseline render toàn màn hình hiện tại trên cùng runtime, device profile và dữ liệu đầu vào. Chỉ kết luận có tăng tốc sau khi có số đo thực tế.
+
+## 8. Thay đổi vào kế hoạch triển khai
+
+Bổ sung/điều chỉnh thứ tự triển khai:
+
+1. Giữ nguyên renderer hiện tại làm baseline và ghi benchmark theo từng công đoạn.
+2. Tách layout thành vùng Daily Base và vùng Reading Overlay bằng tọa độ/layout contract dùng chung.
+3. Xây Daily Base renderer và cache key/invalidation.
+4. Xây Reading Overlay renderer, dùng metadata consumer và trạng thái đọc.
+5. Xây pixel compositing theo cùng palette/profile; tránh full-frame dithering khi cache base đã quantize.
+6. Tạo final BMP và kiểm tra byte-level/profile correctness.
+7. Benchmark cache hit/cache miss và so sánh với baseline.
+8. Chỉ sau khi test đạt mới nối vào API/device flow và safe overwrite `sleep.bmp`.
+
+## 9. Acceptance criteria bổ sung
+
+- Daily Base được tạo trước và tái sử dụng khi cache key còn hợp lệ.
+- Thay đổi ngày, dữ liệu nền, layout version hoặc device profile làm cache được invalidated đúng.
+- Reading Overlay chỉ vẽ trong vùng động, không làm thay đổi pixel vùng Daily Base.
+- Ghép hai lớp không tạo seam, lệch tọa độ, sai palette, sai orientation hoặc sai BMP stride.
+- Khi metadata/cover/trạng thái đọc lỗi, phần nền vẫn render được với empty/default reading state.
+- Khi compositing/encode thất bại, bản `sleep.bmp` hiện hành không bị ghi đè.
+- Có benchmark so sánh với renderer toàn màn hình; báo cáo số đo thực tế, không suy đoán mức tăng tốc.
+
+**Trạng thái:** Kiến trúc hai lớp đã được người dùng chốt. Chưa triển khai code; cần benchmark baseline và thiết kế contract/layout vùng tĩnh–động trước khi sửa renderer.
