@@ -255,7 +255,7 @@ function driveCheckPriority() {
       var due = isPriorityDue_(e) || !e.snapshot_available;
       var forced = !!force[id];
       var pending = hasPendingPriorityScan_(e);
-      var refreshOwned = Array.isArray(state.refresh_queue) && state.refresh_queue.some(function(j){ return String(j.branch_id) === id; });
+      var refreshOwned = Array.isArray(state.refresh_queue) && state.refresh_queue.some(function(j){ return String(j.branch_id) === id && ['queued', 'running', 'retry_wait'].indexOf(String(j.status || '')) >= 0; });
       if (refreshOwned) {
         skipped++; skippedNames.push(String(branch.display_name || id) + ' REFRESH_OWNED');
         cursor = (cursor + 1) % enabled.length; visitedThisRound++;
