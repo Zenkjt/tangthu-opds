@@ -98,6 +98,7 @@ css = r'''
 @media(max-width:1050px){.shelf-books{gap:18px 12px}.shelf-book{width:200px;min-width:200px;grid-template-columns:100px 1fr;column-gap:8px}.shelf-book-cover,.shelf-book img{width:100px;height:124px}.shelf-book-name{left:14px;right:14px;top:74px;font-size:11px;padding:0 3px}.shelf-book-stats{font-size:10px}}
 @media(max-width:760px){.shelf-view{padding:8px}.shelf-row{padding-left:7px;padding-right:7px}.shelf-books{gap:16px 10px}.shelf-book{width:180px;min-width:180px;grid-template-columns:88px 1fr;column-gap:6px}.shelf-book-cover,.shelf-book img{width:82px;height:108px}.shelf-book-name{left:11px;right:11px;top:63px;font-size:10px;padding:0 3px}.shelf-book-stats{font-size:10px}}
 @media(max-width:500px){.shelf-books{gap:12px 8px}.shelf-book{width:165px;min-width:165px;grid-template-columns:78px 1fr}.shelf-book-cover,.shelf-book img{width:78px;height:102px}.shelf-book-name{left:10px;right:10px;top:58px;font-size:9px;padding:0 2px}}
+.shelf-book-stats{font-size:9px;font-weight:700}
 '''
 
 for marker in ("/* TANGTHU_BOOKSHELF_V10 */", "/* TANGTHU_BOOKSHELF_V9 */"):
