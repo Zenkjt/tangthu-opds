@@ -866,11 +866,15 @@ function mutate_(action, body) {
 
   var lock = LockService.getScriptLock();
 
-  // DriveCheck may hold the shared lock for its 4-minute execution budget.
-  // Wait for that bounded run instead of failing registration after 30 seconds.
-  lock.waitLock(240000);
-
-
+  // Do not leave the browser waiting behind DriveCheck or another mutation.
+  // Return a clear retry-later message when the shared ScriptLock is occupied.
+  if (!lock.tryLock(1000)) {
+    return {
+      ok: false,
+      busy: true,
+      error: 'Hệ thống bận, vui lòng thử lại sau 5 phút.'
+    };
+  }
 
   try {
 
