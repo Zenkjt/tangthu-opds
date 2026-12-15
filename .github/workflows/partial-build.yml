@@ -213,6 +213,20 @@ jobs:
           TANGTHU_APPS_SCRIPT_URL: ${{ vars.TANGTHU_APPS_SCRIPT_URL }}
         run: python3 scripts/postprocess_registration.py
 
+      # Registration UI replaces the showShelf()..runSearch() block, which also
+      # contains showStory(). Reapply Story UI after registration on incremental
+      # builds so the Story handler survives in the deployed index.html.
+      - name: Reapply story UI after registration
+        if: steps.resolve.outputs.mode == 'incremental' && steps.resolve.outputs.mode != 'skip' && steps.request.outputs.mode != 'metadata'
+        env:
+          TANGTHU_STORY_API_URL: ${{ vars.TANGTHU_STORY_API_URL }}
+          TANGTHU_STORY_SOURCES_URL: ${{ vars.TANGTHU_STORY_SOURCES_URL }}
+        run: python3 scripts/postprocess_story.py
+
+      - name: Restore current story UI after registration
+        if: steps.resolve.outputs.mode == 'incremental' && steps.resolve.outputs.mode != 'skip' && steps.request.outputs.mode != 'metadata'
+        run: python3 scripts/postprocess_story_current.py
+
       - name: Diagnose Pages asset distribution
         if: (always()) && (steps.resolve.outputs.mode != 'skip')
         run: |
