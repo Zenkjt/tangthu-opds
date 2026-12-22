@@ -28,7 +28,7 @@ def main():
     ap.add_argument("--zip", required=True, type=Path)
     ap.add_argument("--output", required=True, type=Path)
     ap.add_argument("--worker-base", default="https://tangthu-catalog-v3.<account>.workers.dev")
-    ap.add_argument("--download-base", default="https://tangthu-download-worker.mienluonngon.workers.dev")
+    ap.add_argument("--download-base", default="https://tangthu-download-test.mienluonngon.workers.dev")
     args = ap.parse_args()
     if args.output.exists(): shutil.rmtree(args.output)
     args.output.mkdir(parents=True)
@@ -81,8 +81,6 @@ def main():
     dir_base = f"{worker}/catalog/{BRANCH_ID}/dir/"
     search_base = f"{worker}/catalog/{BRANCH_ID}/search/"
 
-    # The root shard contains directory metadata only. Per-folder contents are
-    # resolved dynamically by the V3 Worker from the parent index and catalog shards.
     directory_rows = []
     for folder in folders.values():
         directory_rows.append({

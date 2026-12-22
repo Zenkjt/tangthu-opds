@@ -3,7 +3,8 @@
 // initial publication is performed with an R2-scoped S3 credential.
 const BRANCH_ID = "yen3";
 const BRANCH_NAME = "Sách Yến 3";
-const DOWNLOAD_BASE = "https://tangthu-download-worker.mienluonngon.workers.dev";
+// Verified live download endpoint. Do not use the obsolete tangthu-download-worker hostname.
+const DOWNLOAD_BASE = "https://tangthu-download-test.mienluonngon.workers.dev";
 const CACHE_SECONDS = 300;
 const xml = (v) => String(v ?? "").replace(/[&<>\"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&apos;"}[c]));
 const jsonHeaders = {"Content-Type":"application/json; charset=utf-8","Access-Control-Allow-Origin":"*","Cache-Control":`public, max-age=${CACHE_SECONDS}`};
@@ -22,7 +23,6 @@ async function active(env) {
   return {pointer, manifest, prefix:`generations/${pointer.generation_id}/`};
 }
 function firstByteHex(s) {
-  // IDs are ASCII. WebCrypto SHA-256 yields the same partition used by the offline builder.
   return crypto.subtle.digest("SHA-256", new TextEncoder().encode(s)).then(b => [...new Uint8Array(b).slice(0,1)].map(x=>x.toString(16).padStart(2,"0")).join(""));
 }
 async function indexEntries(env, state, type, key) {
@@ -40,7 +40,6 @@ async function indexEntries(env, state, type, key) {
   return found;
 }
 async function childrenFor(env, state, parentId) {
-  // A large folder may be represented by multiple Parent-index chunks.
   const parentEntries = await indexEntries(env, state, "parent", parentId);
   if (!parentEntries.length) return [];
   const refs = parentEntries.sort((a,b)=>(a.chunk_index||0)-(b.chunk_index||0)).flatMap(e => e.children || []);
@@ -93,7 +92,7 @@ async function handle(request, env) {
     const root = await getJSON(env.CATALOG_V3, "web/root.json");
     const base = url.origin;
     root.root_shards = [`${base}/catalog/${BRANCH_ID}/dir/${encodeURIComponent(root.root_folder_id)}.json`];
-    root.directories = (root.directories || []).map(d => ({...d, shards:[`${base}/catalog/${BRANCH_ID}/dir/${encodeURIComponent(d.id)}.json`]}));
+    root.directories = (root.directories || []).map(d => ({...d,shards:[`${base}/catalog/${BRANCH_ID}/dir/${encodeURIComponent(d.id)}.json`]}));
     return Response.json(root,{headers:jsonHeaders});
   }
   const dirMatch = path.match(new RegExp(`^/catalog/${BRANCH_ID}/dir/([^/]+)\\.json$`));
