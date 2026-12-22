@@ -88,6 +88,13 @@ async function handle(request, env) {
   if (request.method !== "GET" && request.method !== "HEAD") return new Response("Method not allowed",{status:405});
   const state = await active(env);
   if (path === "/healthz") return Response.json({ok:true,branch_id:BRANCH_ID,generation_id:state.pointer.generation_id,records:state.manifest.record_count});
+  if (path === `/catalog/${BRANCH_ID}/branch.json`) {
+    const branch = await getJSON(env.CATALOG_V3, "web/branch.json");
+    if (branch.id !== BRANCH_ID || branch.status !== "active") {
+      return new Response("Yến 3 branch is not active", {status:404, headers:jsonHeaders});
+    }
+    return Response.json(branch, {headers:jsonHeaders});
+  }
   if (path === `/catalog/${BRANCH_ID}/root.json`) {
     const root = await getJSON(env.CATALOG_V3, "web/root.json");
     const base = url.origin;
