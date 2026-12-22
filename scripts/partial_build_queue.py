@@ -13,6 +13,11 @@ SNAPSHOT_FILE = Path('.build/partial_build_snapshot.json')
 ACK_RETRY_INTERVAL_SECONDS = 30
 ACK_RETRY_TIMEOUT_SECONDS = 30 * 60
 
+# Catalogs managed outside the legacy Drive shelf configuration.
+# They are merged into docs/catalog.json for public discovery, but must not
+# participate in config/branches.json parity checks or legacy build queues.
+EXTERNAL_CATALOG_IDS = {'yen3'}
+
 
 def post(action: str, payload: dict) -> dict:
     url = os.environ.get('TANGTHU_APPS_SCRIPT_URL', '').strip()
@@ -82,7 +87,8 @@ def validate_shelves(ids: list[str]) -> None:
     lifecycle = json.loads(required[2].read_text(encoding='utf-8'))
     active = json.loads(required[3].read_text(encoding='utf-8'))
     catalog_rows = catalog.get('branches', [])
-    catalog_ids = {str(row.get('id')) for row in catalog_rows if row.get('id')}
+    all_catalog_ids = {str(row.get('id')) for row in catalog_rows if row.get('id')}
+    catalog_ids = all_catalog_ids - EXTERNAL_CATALOG_IDS
     config_rows = config.get('branches', [])
     config_ids = {str(row.get('id')) for row in config_rows if row.get('id')}
     active_ids = {str(row.get('id')) for row in active.get('branches', []) if row.get('id')}
@@ -135,13 +141,14 @@ def validate_new_shelf_bootstrap(shelf_id: str) -> None:
 
     catalog_ids_list = [str(row.get('id')) for row in catalog_rows if row.get('id')]
     config_ids_list = [str(row.get('id')) for row in config_rows if row.get('id')]
-    catalog_ids = set(catalog_ids_list)
+    all_catalog_ids = set(catalog_ids_list)
+    catalog_ids = all_catalog_ids - EXTERNAL_CATALOG_IDS
     config_ids = set(config_ids_list)
     active_ids = {str(row.get('id')) for row in active_rows if row.get('id')}
 
     if catalog.get('version') != 2 or not catalog_rows:
         raise RuntimeError('New-shelf bootstrap requires a healthy version-2 catalog; Full Build is required.')
-    if len(catalog_ids) != len(catalog_rows) or len(config_ids) != len(config_rows):
+    if len(all_catalog_ids) != len(catalog_rows) or len(config_ids) != len(config_rows):
         raise RuntimeError('Duplicate or invalid shelf IDs detected; bootstrap refused.')
 
     catalog_stats_ok = all(
@@ -207,13 +214,15 @@ def validate_queue_shelves(ids: list[str]) -> bool:
     active_rows = active.get('branches', [])
     catalog_ids_list = [str(row.get('id')) for row in catalog_rows if row.get('id')]
     config_ids_list = [str(row.get('id')) for row in config_rows if row.get('id')]
-    catalog_ids, config_ids = set(catalog_ids_list), set(config_ids_list)
+    all_catalog_ids = set(catalog_ids_list)
+    catalog_ids = all_catalog_ids - EXTERNAL_CATALOG_IDS
+    config_ids = set(config_ids_list)
     active_ids = {str(row.get('id')) for row in active_rows if row.get('id')}
     requested = set(ids)
     new_ids = config_ids - catalog_ids
     if catalog.get('version') != 2 or not catalog_rows:
         raise RuntimeError('New-shelf queue requires a healthy version-2 catalog; Full Build is required.')
-    if len(catalog_ids) != len(catalog_rows) or len(config_ids) != len(config_rows):
+    if len(all_catalog_ids) != len(catalog_rows) or len(config_ids) != len(config_rows):
         raise RuntimeError('Duplicate or invalid shelf IDs detected.')
     if not catalog_ids.issubset(config_ids):
         raise RuntimeError('Catalog contains shelves missing from config; Full Build is required.')
