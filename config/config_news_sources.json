@@ -76,6 +76,13 @@
       "url": "https://vnexpress.net/goc-nhin",
       "enabled": true,
       "order": 15
+    },
+    {
+      "id": "s-43a766260fa9",
+      "name": "https://thethaovanhoa.vn/van-hoa.htm",
+      "url": "https://thethaovanhoa.vn/van-hoa.htm",
+      "enabled": true,
+      "order": 16
     }
   ]
 }
