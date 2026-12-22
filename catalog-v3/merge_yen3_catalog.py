@@ -20,13 +20,29 @@ def fetch_branch(worker_url: str) -> dict:
     url = base + "/catalog/yen3/branch.json"
     request = urllib.request.Request(
         url,
-        headers={"Accept": "application/json", "Cache-Control": "no-cache"},
+        headers={
+            "Accept": "application/json",
+            "Cache-Control": "no-cache",
+            # Cloudflare security layers may reject urllib's default Python UA.
+            "User-Agent": (
+                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                "AppleWebKit/537.36 (KHTML, like Gecko) "
+                "Chrome/131.0.0.0 Safari/537.36"
+            ),
+        },
     )
     try:
         with urllib.request.urlopen(request, timeout=30) as response:
-            if response.status != 200:
-                raise RuntimeError(f"Worker returned HTTP {response.status}")
             value = json.load(response)
+    except urllib.error.HTTPError as exc:
+        # Preserve Cloudflare's diagnostic body (Ray ID / block reason).
+        detail = exc.read(2000).decode("utf-8", errors="replace").strip()
+        ray_id = exc.headers.get("cf-ray", "unknown")
+        server = exc.headers.get("server", "unknown")
+        raise RuntimeError(
+            f"Cannot fetch branch descriptor from {url}: HTTP {exc.code}; "
+            f"server={server}; cf-ray={ray_id}; response={detail[:1000]!r}"
+        ) from exc
     except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as exc:
         raise RuntimeError(f"Cannot fetch branch descriptor from {url}: {exc}") from exc
     if not isinstance(value, dict):
