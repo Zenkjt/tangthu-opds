@@ -95,6 +95,18 @@ jobs:
         env:
           TANGTHU_CATALOG_V3_WORKER_URL: ${{ vars.TANGTHU_CATALOG_V3_WORKER_URL }}
         run: python3 catalog-v3/merge_yen3_catalog.py --catalog docs/catalog.json
+
+      - name: Validate protected Yến 3 placement
+        run: |
+          python3 - <<'PY'
+          import json
+          rows=json.load(open("docs/catalog.json",encoding="utf-8"))["branches"]
+          ids=[x.get("id") for x in rows]
+          assert ids.count("yen3")==1, "Yến 3 missing or duplicated"
+          i=ids.index("yen3")
+          assert i>0 and ids[i-1]=="g-7daa3b16549b", "Yến 3 must immediately follow Yến 2"
+          print("Yến 3 protected: exactly one entry, immediately after Yến 2")
+          PY
         
       - name: Restore WOT verification
         run: cp wot-verification.html docs/mywotdaeb8cbfded8dcdeeb3d.html
