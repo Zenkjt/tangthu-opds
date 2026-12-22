@@ -1,0 +1,60 @@
+name: Upload Yến 3 Catalog V3 to isolated R2
+
+on:
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: GitHub Release tag containing the one-time payload ZIP
+        required: true
+        default: yen3-v3-initial-payload
+      asset_name:
+        description: Release asset filename
+        required: true
+        default: CATALOG_V3_YEN3_R2_PAYLOAD_fe008d20216b498a8815f92303174497.zip
+
+permissions:
+  contents: read
+
+concurrency:
+  group: yen3-catalog-v3-initial-publish
+  cancel-in-progress: false
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download one-time payload from GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ inputs.release_tag }}
+          ASSET_NAME: ${{ inputs.asset_name }}
+        run: |
+          set -euo pipefail
+          mkdir -p .build/yen3-payload
+          gh release download "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --pattern "$ASSET_NAME" --dir .build/yen3-payload
+          test -s ".build/yen3-payload/$ASSET_NAME"
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install R2 S3 client
+        run: python -m pip install --disable-pip-version-check boto3==1.35.99
+
+      - name: Upload, read back, verify and activate
+        env:
+          YEN3_R2_ACCOUNT_ID: ${{ secrets.YEN3_R2_ACCOUNT_ID }}
+          YEN3_R2_ACCESS_KEY_ID: ${{ secrets.YEN3_R2_ACCESS_KEY_ID }}
+          YEN3_R2_SECRET_ACCESS_KEY: ${{ secrets.YEN3_R2_SECRET_ACCESS_KEY }}
+          ASSET_NAME: ${{ inputs.asset_name }}
+        run: |
+          set -euo pipefail
+          test -n "$YEN3_R2_ACCOUNT_ID"
+          test -n "$YEN3_R2_ACCESS_KEY_ID"
+          test -n "$YEN3_R2_SECRET_ACCESS_KEY"
+          python catalog-v3/upload_yen3_r2.py --archive ".build/yen3-payload/$ASSET_NAME"
