@@ -48,7 +48,7 @@ jobs:
 
       - name: Upload, read back, verify and activate
         env:
-          YEN3_R2_ACCOUNT_ID: ${{ secrets.YEN3_R2_ACCOUNT_ID }}
+          YEN3_R2_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           YEN3_R2_ACCESS_KEY_ID: ${{ secrets.YEN3_R2_ACCESS_KEY_ID }}
           YEN3_R2_SECRET_ACCESS_KEY: ${{ secrets.YEN3_R2_SECRET_ACCESS_KEY }}
           ASSET_NAME: ${{ inputs.asset_name }}
