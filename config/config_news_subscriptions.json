@@ -199,6 +199,116 @@
       "enabled": false,
       "created_at": "2026-11-18T15:50:02.555Z",
       "updated_at": "2026-11-26T06:38:36.153Z"
+    },
+    {
+      "id": "sub-14e2d7722b3e",
+      "branch_id": "g-9bcb0649445e",
+      "source_id": "s-d18f41563365",
+      "article_count": 15,
+      "edition_mode": "text",
+      "enabled": true,
+      "created_at": "2026-12-26T15:02:46.955Z",
+      "updated_at": "2026-12-26T15:02:46.955Z"
+    },
+    {
+      "id": "sub-907bb614e3a0",
+      "branch_id": "g-9bcb0649445e",
+      "source_id": "s-9be786efe3f7",
+      "article_count": 5,
+      "edition_mode": "text",
+      "enabled": true,
+      "created_at": "2026-12-26T15:02:46.955Z",
+      "updated_at": "2026-12-26T15:02:46.955Z"
+    },
+    {
+      "id": "sub-987b64c6db75",
+      "branch_id": "g-9bcb0649445e",
+      "source_id": "s-b1540afe5a40",
+      "article_count": 5,
+      "edition_mode": "text",
+      "enabled": true,
+      "created_at": "2026-12-26T15:02:46.955Z",
+      "updated_at": "2026-12-26T15:02:46.955Z"
+    },
+    {
+      "id": "sub-7c8904561956",
+      "branch_id": "g-9bcb0649445e",
+      "source_id": "s-be033261cd1d",
+      "article_count": 10,
+      "edition_mode": "text",
+      "enabled": true,
+      "created_at": "2026-12-26T15:02:46.955Z",
+      "updated_at": "2026-12-26T15:02:46.955Z"
+    },
+    {
+      "id": "sub-d5a2f4fef3bb",
+      "branch_id": "g-9bcb0649445e",
+      "source_id": "s-c856fab26972",
+      "article_count": 5,
+      "edition_mode": "text",
+      "enabled": true,
+      "created_at": "2026-12-26T15:02:46.955Z",
+      "updated_at": "2026-12-26T15:02:46.955Z"
+    },
+    {
+      "id": "sub-d99cd7923941",
+      "branch_id": "g-9bcb0649445e",
+      "source_id": "s-6ccd3104e718",
+      "article_count": 5,
+      "edition_mode": "text",
+      "enabled": true,
+      "created_at": "2026-12-26T15:02:46.955Z",
+      "updated_at": "2026-12-26T15:02:46.955Z"
+    },
+    {
+      "id": "sub-21e230762d9e",
+      "branch_id": "g-9bcb0649445e",
+      "source_id": "s-9bc4d0fa3068",
+      "article_count": 5,
+      "edition_mode": "text",
+      "enabled": true,
+      "created_at": "2026-12-26T15:02:46.955Z",
+      "updated_at": "2026-12-26T15:02:46.955Z"
+    },
+    {
+      "id": "sub-6c1a0d34893d",
+      "branch_id": "g-9bcb0649445e",
+      "source_id": "s-e1cb35c2bd57",
+      "article_count": 5,
+      "edition_mode": "text",
+      "enabled": true,
+      "created_at": "2026-12-26T15:02:46.955Z",
+      "updated_at": "2026-12-26T15:02:46.955Z"
+    },
+    {
+      "id": "sub-debc551147d6",
+      "branch_id": "g-9bcb0649445e",
+      "source_id": "s-43a766260fa9",
+      "article_count": 5,
+      "edition_mode": "text",
+      "enabled": true,
+      "created_at": "2026-12-26T15:02:46.955Z",
+      "updated_at": "2026-12-26T15:02:46.955Z"
+    },
+    {
+      "id": "sub-e2b6af73ca2f",
+      "branch_id": "g-9bcb0649445e",
+      "source_id": "s-7b31d495e658",
+      "article_count": 5,
+      "edition_mode": "text",
+      "enabled": true,
+      "created_at": "2026-12-26T15:02:46.955Z",
+      "updated_at": "2026-12-26T15:02:46.955Z"
+    },
+    {
+      "id": "sub-6ba614098c8f",
+      "branch_id": "g-9bcb0649445e",
+      "source_id": "s-09590e3ac297",
+      "article_count": 5,
+      "edition_mode": "text",
+      "enabled": true,
+      "created_at": "2026-12-26T15:02:46.955Z",
+      "updated_at": "2026-12-26T15:02:46.955Z"
     }
   ]
 }
