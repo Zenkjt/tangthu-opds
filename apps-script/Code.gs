@@ -1639,7 +1639,7 @@ function uploadEpub_(body) {
     '0neNews.epub': true,
     '0neStory.epub': true,
     '0neStoryTOC.epub': true,
-    '0neAgenda.epub': true
+    'Agenda.epub': true
   };
   if (!allowed[filename]) return { ok: false, error: 'Filename is not allowlisted.' };
   if (String(body.mime_type || '') !== 'application/epub+zip') {
