@@ -12,6 +12,7 @@
 var PRIORITY_STATE_KEY = 'TANGTHU_DRIVE_PRIORITY_STATE_V2';
 var PARTIAL_BUILD_QUEUE_TOKEN_KEY = 'TANGTHU_BUILD_SYNC_TOKEN';
 var PRIORITY_LOCK_MS = 30000;
+var PARTIAL_BUILD_QUEUE_LOCK_WAIT_MS = 180000;
 var PRIORITY_EXECUTION_SLICE_MS = 50 * 1000;
 // New-shelf scan burst: keep Apps Script execution below its hard runtime limit,
 // leaving headroom for state persistence, R2 manifest publication and build dispatch.
@@ -1322,7 +1323,7 @@ function validatePartialBuildQueueToken_(body) {
 
 function getPartialBuildQueue_(body) {
   validatePartialBuildQueueToken_(body);
-  var lock = LockService.getScriptLock(); lock.waitLock(PRIORITY_LOCK_MS);
+  var lock = LockService.getScriptLock(); lock.waitLock(PARTIAL_BUILD_QUEUE_LOCK_WAIT_MS);
   try {
     var config = readConfig_();
     var enabled = config.branches.filter(function(b) { return b.enabled; });
@@ -1338,7 +1339,7 @@ function getPartialBuildQueue_(body) {
 function ackPartialBuildQueue_(body) {
   validatePartialBuildQueueToken_(body);
   var snapshot = Array.isArray(body.snapshot) ? body.snapshot : [];
-  var lock = LockService.getScriptLock(); lock.waitLock(PRIORITY_LOCK_MS);
+  var lock = LockService.getScriptLock(); lock.waitLock(PARTIAL_BUILD_QUEUE_LOCK_WAIT_MS);
   try {
     var config = readConfig_();
     var enabled = config.branches.filter(function(b) { return b.enabled; });
