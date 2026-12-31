@@ -26,7 +26,7 @@ def post(action: str, payload: dict) -> dict:
         raise RuntimeError('Missing TANGTHU_APPS_SCRIPT_URL or TANGTHU_BUILD_SYNC_TOKEN.')
     body = json.dumps({'action': action, 'token': token, **payload}).encode()
     request = urllib.request.Request(url, data=body, headers={'Content-Type': 'application/json'}, method='POST')
-    with urllib.request.urlopen(request, timeout=60) as response:
+    with urllib.request.urlopen(request, timeout=240) as response:
         result = json.loads(response.read().decode('utf-8'))
     if not result.get('ok'):
         raise RuntimeError(f'Apps Script {action} failed: {result}')
