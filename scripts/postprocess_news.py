@@ -374,6 +374,7 @@ news_fn = r'''  function showNews(){
         return {id:s.id,name:s.name,url:s.url,enabled:true};
       });
 
+      if(window.__tangthuModalSetBusy)window.__tangthuModalSetBusy(true,'đăng ký nhận tin');
       workerPost('/news/register',{
         branch_id:branch.id,
         edition_mode:mode,
@@ -383,12 +384,14 @@ news_fn = r'''  function showNews(){
           return {source_id:x.id,article_count:x.count};
         })
       }).then(function(result){
+        if(window.__tangthuModalSetBusy)window.__tangthuModalSetBusy(false,'');
         var anySelected=selected.length>0;
         $('newsShelfStatus').textContent=anySelected?((result.branch_name||branch.display_name||branch.id)+' đăng ký nhận tin thành công'):((result.branch_name||branch.display_name||branch.id)+' đã hủy nhận tin');
         btn.disabled=true;
         draft.pending={};
         loadJSON(configUrl).then(function(cfg){subscriptions=Array.isArray(cfg.subscriptions)?cfg.subscriptions:subscriptions;syncSelectionForBranch();renderSources();});
       }).catch(function(err){
+        if(window.__tangthuModalSetBusy)window.__tangthuModalSetBusy(false,'');
         $('newsShelfStatus').textContent='Không thể đăng ký nhận tin: '+err.message;
         btn.disabled=false;
       });

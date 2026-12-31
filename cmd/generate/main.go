@@ -985,10 +985,39 @@ button:disabled{cursor:default;color:#777}
   var authors=function(m){return m&&m.authors?m.authors.join(', '):''};
   var normalizeSearch=function(value){return String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[đĐ]/g,'d').toLocaleLowerCase('vi-VN').trim()};
   var editDistanceOne=function(a,b){if(a===b)return true;if(Math.abs(a.length-b.length)>1)return false;var i=0,j=0,edits=0;while(i<a.length&&j<b.length){if(a[i]===b[j]){i++;j++;continue;}if(++edits>1)return false;if(a.length>b.length)i++;else if(b.length>a.length)j++;else{i++;j++;}}if(i<a.length||j<b.length)edits++;return edits<=1};
-  var fuzzyMatch=function(query,target){var raw=String(query||'').trim();var quoted=raw.length>=2&&raw.charAt(0)==='"'&&raw.charAt(raw.length-1)==='"';if(quoted){var phrase=normalizeSearch(raw.slice(1,-1)).replace(/\s+/g,' ');return !!phrase&&normalizeSearch(target).replace(/\s+/g,' ').indexOf(phrase)!==-1;}var q=normalizeSearch(raw).split(/\s+/).filter(Boolean);var t=normalizeSearch(target).split(/[^a-z0-9]+/).filter(Boolean);if(!q.length)return true;return q.every(function(token){return t.some(function(word){return token.length>=3?editDistanceOne(token,word):token===word;});});};  var modal=function(title,body){$('modalTitle').textContent=title;$('modalBody').innerHTML=body;$('modalBackdrop').classList.add('open')};
-  var closeModal=function(){$('modalBackdrop').classList.remove('open')};
-  $('modalClose').onclick=closeModal;
-  $('modalBackdrop').onclick=function(e){if(e.target===$('modalBackdrop'))closeModal()};
+  var fuzzyMatch=function(query,target){var raw=String(query||'').trim();var quoted=raw.length>=2&&raw.charAt(0)==='"'&&raw.charAt(raw.length-1)==='"';if(quoted){var phrase=normalizeSearch(raw.slice(1,-1)).replace(/\s+/g,' ');return !!phrase&&normalizeSearch(target).replace(/\s+/g,' ').indexOf(phrase)!==-1;}var q=normalizeSearch(raw).split(/\s+/).filter(Boolean);var t=normalizeSearch(target).split(/[^a-z0-9]+/).filter(Boolean);if(!q.length)return true;return q.every(function(token){return t.some(function(word){return token.length>=3?editDistanceOne(token,word):token===word;});});};  var modalTaskBusy=false,modalTaskLabel='',modalGeneration=0;
+  var modalSetBusy=function(busy,label){
+    modalTaskBusy=!!busy;
+    modalTaskLabel=String(label||'tác vụ hiện tại');
+    window.__tangthuModalSetBusy=modalSetBusy;
+  window.__tangthuModalGeneration=modalGeneration;
+  };
+  var modal=function(title,body){
+    modalGeneration++;
+    window.__tangthuModalGeneration=modalGeneration;
+    modalSetBusy(false,'');
+    $('modalTitle').textContent=title;
+    $('modalBody').innerHTML=body;
+    $('modalBackdrop').classList.add('open');
+  };
+  var closeModal=function(force){
+    if(!force&&modalTaskBusy){
+      var label=modalTaskLabel||'tác vụ hiện tại';
+      if(!window.confirm('Đang '+label+'.\n\nĐóng cửa sổ sẽ không hủy tác vụ đã gửi lên máy chủ; tác vụ vẫn tiếp tục chạy ở chế độ nền. Mày có muốn đóng cửa sổ không?'))return false;
+    }
+    $('modalBackdrop').classList.remove('open');
+    modalGeneration++;
+    window.__tangthuModalGeneration=modalGeneration;
+    modalSetBusy(false,'');
+    return true;
+  };
+  window.__tangthuModalSetBusy=modalSetBusy;
+  window.__tangthuModalClose=closeModal;
+  $('modalClose').onclick=function(){closeModal(false)};
+  $('modalBackdrop').onclick=function(e){if(e.target===$('modalBackdrop'))e.preventDefault()};
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&$('modalBackdrop').classList.contains('open'))closeModal(false);
+  });
 
   function branches(){return state.catalog&&state.catalog.branches||[]}
   function currentBranch(){return branches().find(function(b){return b.id===state.branch})}

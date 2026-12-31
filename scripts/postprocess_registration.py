@@ -127,6 +127,7 @@ new_fn = r"""
           return r.json();
         })
         .then(function(data){
+          if(modalGeneration!==window.__tangthuModalGeneration)return;
           if(!data.ok){
             state={mode:'none',found:null,checkedId:'',folderName:'',check:data};
             setFolder(data.error||'Không thể kiểm tra folder.');
@@ -229,6 +230,8 @@ new_fn = r"""
         : action==='rename'
           ? 'Đang đổi tên tủ...'
           : 'Đang xóa tủ...');
+      var modalGeneration=window.__tangthuModalGeneration;
+      modalSetBusy(true,action==='create'?'đăng ký tủ sách':action==='rename'?'đổi tên tủ sách':'xóa tủ sách');
 
       fetch(apiUrl,{
         method:'POST',
@@ -249,6 +252,7 @@ new_fn = r"""
         })
         .then(function(data){
           if(!data.ok){
+            modalSetBusy(false,'');
             setMessage(data.error||'Không thể thực hiện thao tác.');
             if(data.next_mutation_at){
               setMessage((data.error||'Không thể thực hiện thao tác.')+
@@ -258,6 +262,7 @@ new_fn = r"""
           }
 
           if(!data.queued && !data.build_dispatched){
+            modalSetBusy(false,'');
             setMessage('Đã lưu tủ nhưng chưa xếp được luồng quét ưu tiên: '+(data.build_error||'lỗi không xác định')+'. Hãy thử lại thao tác đăng ký sau ít phút.');
             return;
           }
@@ -270,9 +275,11 @@ new_fn = r"""
               ? 'Đã đổi tên tủ. Đang chờ website cập nhật…'
               : 'Đã xóa tủ. Đang chờ website cập nhật…');
 
-          waitForCatalogMutation(apiUrl,setMessage,action,data.branch_id,data.display_name||name,0);
+          waitForCatalogMutation(apiUrl,setMessage,action,data.branch_id,data.display_name||name,0,modalGeneration);
         })
         .catch(function(err){
+          if(modalGeneration!==window.__tangthuModalGeneration)return;
+          modalSetBusy(false,'');
           setMessage('Lỗi: '+String(err));
         })
         .finally(function(){
@@ -282,10 +289,12 @@ new_fn = r"""
     };
   }
 
-  function waitForCatalogMutation(apiUrl,setMessage,action,branchId,expectedName,attempt){
+  function waitForCatalogMutation(apiUrl,setMessage,action,branchId,expectedName,attempt,modalGeneration){
+    if(modalGeneration!==window.__tangthuModalGeneration)return;
     attempt=attempt||0;
     if(attempt>=720){
-      closeModal();
+      modalSetBusy(false,'');
+      closeModal(true);
       $('statusLeft').textContent='Tủ vẫn đang được xử lý. Mày có thể tải lại trang sau; hệ thống sẽ tiếp tục quét theo checkpoint.';
       return;
     }
@@ -299,12 +308,13 @@ new_fn = r"""
           : action==='rename' ? !!shelf && shelf.name===expectedName
           : action==='delete' ? !shelf : false;
         if(!ready){
-          retryCatalogMutation(apiUrl,setMessage,action,branchId,expectedName,attempt);
+          retryCatalogMutation(apiUrl,setMessage,action,branchId,expectedName,attempt,modalGeneration);
           return;
         }
 
         if(action!=='create'){
-          closeModal();
+          modalSetBusy(false,'');
+          closeModal(true);
           location.reload();
           return;
         }
@@ -312,23 +322,25 @@ new_fn = r"""
         // The New Shelf Fast Lane publishes the catalog only after its first
         // Drive scan and R2 snapshot are complete. Validate before exposing it.
         shelfMetadataReady(shelf).then(function(complete){
+          if(modalGeneration!==window.__tangthuModalGeneration)return;
           if(!complete){
-            retryCatalogMutation(apiUrl,setMessage,action,branchId,expectedName,attempt);
+            retryCatalogMutation(apiUrl,setMessage,action,branchId,expectedName,attempt,modalGeneration);
             return;
           }
           publishNewShelf(apiUrl,catalog,shelf);
         }).catch(function(){
-          retryCatalogMutation(apiUrl,setMessage,action,branchId,expectedName,attempt);
+          retryCatalogMutation(apiUrl,setMessage,action,branchId,expectedName,attempt,modalGeneration);
         });
       })
       .catch(function(){
-        window.setTimeout(function(){waitForCatalogMutation(apiUrl,setMessage,action,branchId,expectedName,attempt+1);},5000);
+        window.setTimeout(function(){waitForCatalogMutation(apiUrl,setMessage,action,branchId,expectedName,attempt+1,modalGeneration);},5000);
       });
   }
 
-  function retryCatalogMutation(apiUrl,setMessage,action,branchId,expectedName,attempt){
+  function retryCatalogMutation(apiUrl,setMessage,action,branchId,expectedName,attempt,modalGeneration){
+    if(modalGeneration!==window.__tangthuModalGeneration)return;
     setMessage('Đã lưu. Đang chờ metadata và dữ liệu tủ được xuất bản… ('+(attempt+1)+'/720)');
-    window.setTimeout(function(){waitForCatalogMutation(apiUrl,setMessage,action,branchId,expectedName,attempt+1);},5000);
+    window.setTimeout(function(){waitForCatalogMutation(apiUrl,setMessage,action,branchId,expectedName,attempt+1,modalGeneration);},5000);
   }
 
   function shelfMetadataReady(shelf){
@@ -351,7 +363,8 @@ new_fn = r"""
     if(!state.branch){state.branch=shelf.id;state.parent=shelf.root_folder_id;}
     renderBranches();
     renderContent();
-    closeModal();
+    modalSetBusy(false,'');
+    closeModal(true);
     $('statusLeft').textContent='Tủ mới đã có nội dung đầu tiên và được xuất bản thành công.';
   }
 
