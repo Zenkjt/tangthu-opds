@@ -172,6 +172,41 @@ function setupDrivePriorityTrigger() {
   }
 }
 
+
+
+/** Pause/resume scan triggers without deleting or resetting any scan state. */
+function pauseDrivePriorityForQuota() {
+  var handlers = ['driveCheckPriority', 'driveCheckPriorityL3', PRIORITY_CONTINUATION_HANDLER];
+  var deleted = 0;
+  ScriptApp.getProjectTriggers().forEach(function(trigger) {
+    if (handlers.indexOf(trigger.getHandlerFunction()) >= 0) {
+      ScriptApp.deleteTrigger(trigger);
+      deleted++;
+    }
+  });
+  priorityLog_('QUOTA PAUSE | deleted_triggers=' + deleted + ' | checkpoint/state preserved');
+  return {ok:true, deleted_triggers:deleted, state_preserved:true};
+}
+
+function resumeDrivePriorityAfterQuota() {
+  var handlers = ['driveCheckPriority', 'driveCheckPriorityL3'];
+  var existing = {};
+  ScriptApp.getProjectTriggers().forEach(function(trigger) {
+    existing[trigger.getHandlerFunction()] = true;
+  });
+  if (!existing.driveCheckPriority) {
+    ScriptApp.newTrigger('driveCheckPriority').timeBased().everyMinutes(30).create();
+  }
+  if (!existing.driveCheckPriorityL3) {
+    [2, 10, 18, 26].forEach(function(day) {
+      ScriptApp.newTrigger('driveCheckPriorityL3').timeBased()
+        .onMonthDay(day).atHour(3).inTimezone('Asia/Ho_Chi_Minh').create();
+    });
+  }
+  priorityLog_('QUOTA RESUME | priority=30m | L3=days 2,10,18,26 at 03:00 Asia/Ho_Chi_Minh | state preserved');
+  return {ok:true, state_preserved:true};
+}
+
 function driveCheckPriority() {
   var startedAt = Date.now();
   var lock = LockService.getScriptLock();
@@ -698,9 +733,13 @@ function driveCheckContinuation() {
           false); // L3 publishes only one complete manifest after Full Scan.
       }
     } catch (err) {
-      job.error_count = Number(job.error_count || 0) + 1;
-      job.last_error = String(err);
-      job.status = job.error_count >= 5 ? 'paused_error' : 'retry_wait';
+      var errorText = String(err);
+      var dailyUrlFetchQuotaExceeded = /urlfetch/i.test(errorText) && /too many times|quá nhiều lần|bị gọi quá nhiều/i.test(errorText);
+      job.error_count = dailyUrlFetchQuotaExceeded
+        ? Math.max(5, Number(job.error_count || 0) + 1)
+        : Number(job.error_count || 0) + 1;
+      job.last_error = errorText;
+      job.status = (dailyUrlFetchQuotaExceeded || job.error_count >= 5) ? 'paused_error' : 'retry_wait';
       var recoveredQueue = jobType === 'refresh'
         ? queuePublishedSnapshot_(state, id, entry, false)
         : (jobType === 'new_shelf' && Number(entry.r2_snapshot_book_count || 0) > 0
@@ -732,12 +771,16 @@ function driveCheckContinuation() {
         return index !== newShelfIndex && ['queued', 'running', 'retry_wait'].indexOf(String((item || {}).status || '')) >= 0;
       });
       var l3RunnableAfterError = !!(l3Job && ['queued', 'running', 'retry_wait'].indexOf(String(l3Job.status || '')) >= 0);
-      if (job.error_count < 5 || otherRefreshRunnable || newShelfRunnableAfterError || l3RunnableAfterError) {
+      if (!dailyUrlFetchQuotaExceeded &&
+          (job.error_count < 5 || otherRefreshRunnable || newShelfRunnableAfterError || l3RunnableAfterError)) {
         schedulePriorityContinuation_();
       } else {
         removePriorityContinuationTriggers_();
       }
-      priorityLog_('CONTINUATION ERROR | type=' + jobType + ' | branch=' + id + ' | retry=' + job.error_count + '/5 | ' + String(err));
+      priorityLog_('CONTINUATION ERROR | type=' + jobType + ' | branch=' + id +
+        ' | retry=' + job.error_count + '/5' +
+        (dailyUrlFetchQuotaExceeded ? ' | DAILY_URLFETCH_QUOTA_STOP' : '') +
+        ' | ' + errorText);
       throw err;
     }
 

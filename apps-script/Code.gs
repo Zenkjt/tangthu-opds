@@ -1250,63 +1250,53 @@ function getDriveFolder_(folderId) {
 
 
 
+var TANGTHU_CONFIG_CACHE_KEY_ = 'TANGTHU_BRANCHES_CONFIG_V1';
+var TANGTHU_CONFIG_CACHE_TTL_SECONDS_ = 300;
+
 function readConfig_() {
-
-  var token = githubToken_();
-
-  var url = githubContentsUrl_();
-
-
-
-  var response = UrlFetchApp.fetch(url, {
-
-    method: 'get',
-
-    muteHttpExceptions: true,
-
-    headers: githubHeaders_(token)
-
-  });
-
-
-
-  var status = response.getResponseCode();
-
-  if (status !== 200) {
-
-    throw new Error('GitHub đọc branches.json thất bại: HTTP ' + status);
-
+  var cache = CacheService.getScriptCache();
+  var cached = cache.get(TANGTHU_CONFIG_CACHE_KEY_);
+  if (cached) {
+    try {
+      var cachedConfig = JSON.parse(cached);
+      if (cachedConfig && Array.isArray(cachedConfig.branches) && cachedConfig.sha) {
+        return cachedConfig;
+      }
+    } catch (cacheError) {
+      cache.remove(TANGTHU_CONFIG_CACHE_KEY_);
+    }
   }
 
-
+  var token = githubToken_();
+  var response = UrlFetchApp.fetch(githubContentsUrl_(), {
+    method: 'get',
+    muteHttpExceptions: true,
+    headers: githubHeaders_(token)
+  });
+  var status = response.getResponseCode();
+  if (status !== 200) {
+    throw new Error('GitHub đọc branches.json thất bại: HTTP ' + status);
+  }
 
   var data = JSON.parse(response.getContentText());
-
   var raw = Utilities.newBlob(
-
     Utilities.base64Decode(String(data.content || '').replace(/\n/g, ''))
-
   ).getDataAsString('UTF-8');
-
-
-
   var config = JSON.parse(raw);
-
   if (!config.branches) config.branches = [];
 
-
-
-  return {
-
-    branches: config.branches,
-
-    sha: data.sha
-
-  };
-
+  var result = {branches: config.branches, sha: data.sha};
+  try {
+    cache.put(TANGTHU_CONFIG_CACHE_KEY_, JSON.stringify(result), TANGTHU_CONFIG_CACHE_TTL_SECONDS_);
+  } catch (cacheWriteError) {
+    // Cache is an optimization only; a cache failure must not block the workflow.
+  }
+  return result;
 }
 
-
+function invalidateConfigCache_() {
+  CacheService.getScriptCache().remove(TANGTHU_CONFIG_CACHE_KEY_);
+}
 
 function writeConfig_(config, message) {
 
@@ -1361,6 +1351,8 @@ function writeConfig_(config, message) {
       ' ' + response.getContentText());
 
   }
+
+  invalidateConfigCache_();
 
 }
 
