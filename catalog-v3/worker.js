@@ -6,6 +6,7 @@ const BRANCH_NAME = "Sách Yến 3";
 // Verified live download endpoint. Do not use the obsolete tangthu-download-worker hostname.
 const DOWNLOAD_BASE = "https://tangthu-download-test.mienluonngon.workers.dev";
 const CACHE_SECONDS = 300;
+const PAGE_SIZE = 20;
 const xml = (v) => String(v ?? "").replace(/[&<>\"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&apos;"}[c]));
 const jsonHeaders = {"Content-Type":"application/json; charset=utf-8","Access-Control-Allow-Origin":"*","Cache-Control":`public, max-age=${CACHE_SECONDS}`};
 const atomHeaders = {"Content-Type":"application/atom+xml; charset=utf-8","Access-Control-Allow-Origin":"*","Cache-Control":`public, max-age=${CACHE_SECONDS}`};
@@ -69,12 +70,19 @@ function mimeFor(item) {
   return ({epub:"application/epub+zip",pdf:"application/pdf",mobi:"application/x-mobipocket-ebook",azw3:"application/vnd.amazon.ebook",txt:"text/plain",zip:"application/zip",rar:"application/vnd.rar",cbz:"application/vnd.comicbook+zip"})[ext] || "application/octet-stream";
 }
 function renderFeed(title, id, updated, parentId, rows, url, page) {
-  const folders = rows.filter(x=>x.folder), files = rows.filter(x=>!x.folder);
-  const pageSize = 50, all = [...folders, ...files], start=(page-1)*pageSize, slice=all.slice(start,start+pageSize);
+  const folders = rows.filter(x=>x.folder);
+  const files = rows.filter(x=>!x.folder);
+  // Match the storage Worker: folders and books share one 20-item page window.
+  const all = [...folders, ...files];
+  const totalPages = Math.max(1, Math.ceil(all.length / PAGE_SIZE));
+  const current = Math.min(Math.max(1, page), totalPages);
+  const start = (current - 1) * PAGE_SIZE;
+  const slice = all.slice(start, start + PAGE_SIZE);
   let out=feedStart(title,id,updated);
-  out += `<link rel="self" href="${xml(url)}" type="application/atom+xml;profile=opds-catalog"/>`;
+  out += `<link rel="self" href="${xml(url)}?page=${current}" type="application/atom+xml;profile=opds-catalog"/>`;
   if (parentId !== "") out += `<link rel="start" href="/opds/branch/${BRANCH_ID}/index.xml" type="application/atom+xml;profile=opds-catalog"/>`;
-  if (start+pageSize<all.length) out += `<link rel="next" href="${xml(url)}?page=${page+1}" type="application/atom+xml;profile=opds-catalog"/>`;
+  if (current > 1) out += `<link rel="previous" href="${xml(url)}?page=${current-1}" type="application/atom+xml;profile=opds-catalog"/>`;
+  if (current < totalPages) out += `<link rel="next" href="${xml(url)}?page=${current+1}" type="application/atom+xml;profile=opds-catalog"/>`;
   for (const item of slice) {
     const href = item.folder ? `/opds/branch/${BRANCH_ID}/${encodeURIComponent(item.id)}.xml` : `${DOWNLOAD_BASE}/download/${encodeURIComponent(item.id)}`;
     if (item.folder) out += `<entry><title>${xml(item.name)}</title><id>urn:tangthu:folder:${xml(item.id)}</id><updated>${xml(item.modified||updated)}</updated><content type="text">Folder</content><link rel="subsection" href="${xml(href)}" type="application/atom+xml;profile=opds-catalog"/></entry>`;

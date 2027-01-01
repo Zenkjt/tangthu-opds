@@ -38,7 +38,12 @@ export async function fetchOpdsRoot(request, upstreamPath = "/opds/index.xml") {
   const contentType = upstream.headers.get("content-type") || "";
   if (!/xml|atom/i.test(contentType)) return upstream;
   const original = await upstream.text();
-  const merged = mergeRoot(original);
+  // The storage Worker now includes Yến 3 in its globally paginated root feed.
+  // Keep the legacy fallback only on page 1; never inject Yến 3 on every page.
+  const incoming = new URL(request.url);
+  const pageRaw = Number(incoming.searchParams.get("page") || "1");
+  const page = Number.isInteger(pageRaw) && pageRaw > 0 ? pageRaw : 1;
+  const merged = page === 1 ? mergeRoot(original) : original;
   const headers = new Headers(upstream.headers);
   headers.delete("content-length");
   headers.delete("content-encoding");
