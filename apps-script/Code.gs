@@ -966,6 +966,17 @@ function mutate_(action, body) {
       config.branches.push(newBranch);
       writeConfig_(config, 'TÀNG THƯ: tạo tủ ' + displayName);
 
+      // Publish shelf metadata immediately; this build treats a missing R2
+      // snapshot as an empty shelf. Drive scanning remains a separate job.
+      var metadataBuildDispatched = false;
+      var metadataBuildError = '';
+      try {
+        dispatchShelfMetadataBuild_(newBranch.id);
+        metadataBuildDispatched = true;
+      } catch (metadataErr) {
+        metadataBuildError = String(metadataErr);
+      }
+
       var buildDispatched = false;
       var buildError = '';
       var fastLane = null;
@@ -983,6 +994,8 @@ function mutate_(action, body) {
         folder_id: folderId,
         folder_name: folder.name,
         display_name: displayName,
+        metadata_build_dispatched: metadataBuildDispatched,
+        metadata_build_error: metadataBuildError,
         build_dispatched: false,
         queued: !!(fastLane && fastLane.queued),
         queue_position: fastLane ? fastLane.queue_position : null,
@@ -1393,6 +1406,34 @@ function githubContentsUrl_() {
 }
 
 
+
+function dispatchShelfMetadataBuild_(branchId) {
+  var token = githubToken_();
+  var url = 'https://api.github.com/repos/' +
+    encodeURIComponent(REPO_OWNER) + '/' +
+    encodeURIComponent(REPO_NAME) + '/dispatches';
+  var payload = {
+    event_type: 'shelf_metadata_changed',
+    client_payload: {
+      source: 'tangthu-registration',
+      branch_id: String(branchId),
+      requested_at: new Date().toISOString()
+    }
+  };
+  var response = UrlFetchApp.fetch(url, {
+    method: 'post',
+    muteHttpExceptions: true,
+    contentType: 'application/json',
+    payload: JSON.stringify(payload),
+    headers: githubHeaders_(token)
+  });
+  var status = response.getResponseCode();
+  if (status !== 204) {
+    throw new Error('Không dispatch được metadata build: HTTP ' + status +
+      ' ' + response.getContentText());
+  }
+  return true;
+}
 
 function dispatchSingleShelfBuild_(branchId) {
   var token = githubToken_();

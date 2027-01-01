@@ -270,7 +270,7 @@ new_fn = r"""
           setMessage(data.already_registered
             ? 'Tủ này đã được đăng ký. Đang kiểm tra và hoàn tất lần build còn thiếu…'
             : action==='create'
-              ? 'Đã đăng ký tủ. Đang quét Drive theo luồng ưu tiên; tủ sẽ xuất hiện sau khi nội dung được xuất bản…'
+              ? 'Đã đăng ký tủ. Đang công bố metadata; tủ sẽ xuất hiện trước khi quét Drive hoàn tất…'
             : action==='rename'
               ? 'Đã đổi tên tủ. Đang chờ website cập nhật…'
               : 'Đã xóa tủ. Đang chờ website cập nhật…');
@@ -302,9 +302,9 @@ new_fn = r"""
       .then(function(r){if(!r.ok)throw new Error('catalog '+r.status);return r.json();})
       .then(function(catalog){
         var shelf=(catalog.branches||[]).find(function(x){return String(x.id)===String(branchId)});
-        var hasPublishedContent = !!shelf &&
-          (Number(shelf.book_count || 0) + Number(shelf.font_count || 0) > 0);
-        var ready=action==='create' ? !!shelf && hasPublishedContent
+        // Registration publication is independent from Drive scanning.
+        // An empty shelf is ready as soon as its catalog/root metadata is valid.
+        var ready=action==='create' ? !!shelf
           : action==='rename' ? !!shelf && shelf.name===expectedName
           : action==='delete' ? !shelf : false;
         if(!ready){
@@ -319,8 +319,8 @@ new_fn = r"""
           return;
         }
 
-        // The New Shelf Fast Lane publishes the catalog only after its first
-        // Drive scan and R2 snapshot are complete. Validate before exposing it.
+        // Metadata-only publication is valid: the root shard may contain no
+        // directories yet. Drive scanning and later Partial Build fill content.
         shelfMetadataReady(shelf).then(function(complete){
           if(modalGeneration!==window.__tangthuModalGeneration)return;
           if(!complete){
@@ -365,7 +365,7 @@ new_fn = r"""
     renderContent();
     modalSetBusy(false,'');
     closeModal(true);
-    $('statusLeft').textContent='Tủ mới đã có nội dung đầu tiên và được xuất bản thành công.';
+    $('statusLeft').textContent='Tủ mới đã được đăng ký và công bố. Nội dung sẽ được bổ sung khi quét Drive hoàn tất.';
   }
 
 """
