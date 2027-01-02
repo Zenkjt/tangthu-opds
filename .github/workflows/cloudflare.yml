@@ -89,6 +89,9 @@ jobs:
           TANGTHU_BASE_URL: https://tangthu.pages.dev
           TANGTHU_DOWNLOAD_WORKER_URL: ${{ vars.TANGTHU_DOWNLOAD_WORKER_URL }}
           TANGTHU_SHELVES: ${{ steps.resolve.outputs.shelves }}
+          # Temporary Pages-only exclusion. Shelf metadata remains published;
+          # the existing Tong Hop OPDS item index in R2 is not overwritten.
+          TANGTHU_STATIC_EXCLUDE_SHELVES: g-2ab587b2c5b9
         run: go run ./cmd/generate
 
       - name: Merge Yến 3 Catalog V3
