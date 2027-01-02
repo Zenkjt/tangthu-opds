@@ -281,6 +281,11 @@ func main() {
 	ctx := context.Background()
 	selected := selectedShelves(os.Getenv("TANGTHU_SHELVES"))
 	incremental := len(selected) > 0 && hasStaticCatalogStats(filepath.Join(outDir, "catalog.json"))
+	staticExcluded := selectedShelves(os.Getenv("TANGTHU_STATIC_EXCLUDE_SHELVES"))
+	staticExcludedSet := make(map[string]bool, len(staticExcluded))
+	for _, id := range staticExcluded {
+		staticExcludedSet[id] = true
+	}
 	selectedSet := make(map[string]bool, len(selected))
 	for _, id := range selected {
 		selectedSet[id] = true
@@ -289,6 +294,10 @@ func main() {
 	var branches []Branch
 	for _, bc := range cfg.Branches {
 		if !bc.Enabled || (incremental && !selectedSet[bc.ID]) {
+			continue
+		}
+		if staticExcludedSet[bc.ID] {
+			log.Printf("STATIC BUILD EXCLUDED shelf=%s; preserving configured metadata and existing OPDS index", bc.ID)
 			continue
 		}
 		converted, folderName, err := loadShelfSnapshot(ctx, r2Client, bc)
@@ -322,6 +331,19 @@ func main() {
 		fmt.Printf("Incrementally generated %d branches at %s (%s)\n", len(branches), outDir, time.Now().Format(time.RFC3339))
 		return
 	}
+
+	// Keep excluded shelves visible in the static website with an empty catalog
+	// placeholder. OPDS branch-list metadata is published from cfg.Branches above;
+	// because excluded shelves are absent from branches, their existing OPDS item
+	// index is deliberately left untouched in R2.
+	for _, bc := range cfg.Branches {
+		if bc.Enabled && staticExcludedSet[bc.ID] {
+			branches = append(branches, Branch{Config: bc, DriveFolderName: bc.DisplayName, Files: []FileEntry{}})
+		}
+	}
+	sort.SliceStable(branches, func(i, j int) bool {
+		return branchLess(branches[i].Config.DisplayName, branches[j].Config.DisplayName)
+	})
 
 	if err := os.RemoveAll(outDir); err != nil {
 		fatal(err.Error())
