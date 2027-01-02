@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "branch_id": "g-b1e89892d204",
+  "root_folder_id": "1y_nRxSoVQ7HWaRbPGNETvJ-YbymdfLDT",
+  "root_shards": [
+    "catalog/g-b1e89892d204/1y_nRxSoVQ7HWaRbPGNETvJ-YbymdfLDT-0001.json"
+  ],
+  "directories": [
+    {
+      "id": "1C2lcxXOYvQ37MrG4_h5yAJNrvJwgTW2k",
+      "name": "Doraemon - Long Stories Vol.1- Vol.24",
+      "parent_id": "1y_nRxSoVQ7HWaRbPGNETvJ-YbymdfLDT",
+      "shards": [
+        "catalog/g-b1e89892d204/dirs/1C2lcxXOYvQ37MrG4_h5yAJNrvJwgTW2k-0001.json"
+      ]
+    },
+    {
+      "id": "1axYtKIpkMSqdEpXGcUeKFOd685Mu6amo",
+      "name": "Doraemon - Short Stories Vol.1- Vol.9",
+      "parent_id": "1y_nRxSoVQ7HWaRbPGNETvJ-YbymdfLDT",
+      "shards": [
+        "catalog/g-b1e89892d204/dirs/1axYtKIpkMSqdEpXGcUeKFOd685Mu6amo-0001.json"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "branch_id": "g-9bcb0649445e",
+  "root_folder_id": "1CFjP_yH3ON3sHzz__qdj6tz4HQ25mrmx",
+  "root_shards": [
+    "catalog/g-9bcb0649445e/1CFjP_yH3ON3sHzz__qdj6tz4HQ25mrmx-0001.json"
+  ],
+  "directories": [
+    {
+      "id": "1TLQJIT2-qViHea_LSnLbMS18r3_pJysC",
+      "name": "Masterpiece",
+      "parent_id": "1z2xpBz5AQeXBXwNWE708CT6O9KTP9fna",
+      "shards": []
+    },
+    {
+      "id": "1ZQzJuHSnx-vZL2xPqzjX00eERL8wm8Oh",
+      "name": "People",
+      "parent_id": "1z2xpBz5AQeXBXwNWE708CT6O9KTP9fna",
+      "shards": []
+    },
+    {
+      "id": "1cyc5DpaCGWWg8Ec37H0S36TmtyEHsg7R",
+      "name": "Pet",
+      "parent_id": "1z2xpBz5AQeXBXwNWE708CT6O9KTP9fna",
+      "shards": []
+    },
+    {
+      "id": "1z2xpBz5AQeXBXwNWE708CT6O9KTP9fna",
+      "name": "X3",
+      "parent_id": "1CFjP_yH3ON3sHzz__qdj6tz4HQ25mrmx",
+      "shards": [
+        "catalog/g-9bcb0649445e/dirs/1z2xpBz5AQeXBXwNWE708CT6O9KTP9fna-0001.json"
+      ]
+    }
+  ]
+}

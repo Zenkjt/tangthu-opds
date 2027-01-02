@@ -1,0 +1,48 @@
+{
+  "version": 2,
+  "branch_id": "g-6429ddbd9b1c",
+  "root_folder_id": "1Isr5RyaXGKcjNuedzxrshnLWgT6Gii88",
+  "root_shards": [
+    "catalog/g-6429ddbd9b1c/1Isr5RyaXGKcjNuedzxrshnLWgT6Gii88-0001.json"
+  ],
+  "directories": [
+    {
+      "id": "1ECkrBY9WdRuk3TJfM2PNmAuA2vvFA5xg",
+      "name": "Bookerly",
+      "parent_id": "1qeRwDkj6XqMfNwBNYFIF6fyBsklZT8BL",
+      "shards": [
+        "catalog/g-6429ddbd9b1c/dirs/1ECkrBY9WdRuk3TJfM2PNmAuA2vvFA5xg-0001.json"
+      ]
+    },
+    {
+      "id": "1LbZTlNql4BQlBXcJTQQBaOM9zmZnhbbh",
+      "name": "ebook",
+      "parent_id": "1Isr5RyaXGKcjNuedzxrshnLWgT6Gii88",
+      "shards": [
+        "catalog/g-6429ddbd9b1c/dirs/1LbZTlNql4BQlBXcJTQQBaOM9zmZnhbbh-0001.json"
+      ]
+    },
+    {
+      "id": "1e2P1Ni23_VENlYVJz3M8kSRopPhXBlIH",
+      "name": "wall",
+      "parent_id": "1Isr5RyaXGKcjNuedzxrshnLWgT6Gii88",
+      "shards": []
+    },
+    {
+      "id": "1qeRwDkj6XqMfNwBNYFIF6fyBsklZT8BL",
+      "name": "font",
+      "parent_id": "1Isr5RyaXGKcjNuedzxrshnLWgT6Gii88",
+      "shards": [
+        "catalog/g-6429ddbd9b1c/dirs/1qeRwDkj6XqMfNwBNYFIF6fyBsklZT8BL-0001.json"
+      ]
+    },
+    {
+      "id": "1r2juFvJnLdpKfPbOqKdFILpkVKbmhOls",
+      "name": "Readerly",
+      "parent_id": "1qeRwDkj6XqMfNwBNYFIF6fyBsklZT8BL",
+      "shards": [
+        "catalog/g-6429ddbd9b1c/dirs/1r2juFvJnLdpKfPbOqKdFILpkVKbmhOls-0001.json"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "branch_id": "g-67a198dda7d3",
+  "root_folder_id": "1QsmTb4fr8RnF0nqO6PF6122Ywo5UivqU",
+  "root_shards": [
+    "catalog/g-67a198dda7d3/1QsmTb4fr8RnF0nqO6PF6122Ywo5UivqU-0001.json"
+  ],
+  "directories": [
+    {
+      "id": "1-k1gA7anw-lOY-D3AeCc25ux6uNFzTls",
+      "name": "Phần 1 (Tập 001 - 060)",
+      "parent_id": "1dinNQ8gKLLDqioJbi5OIrfUEJVkFAQwe",
+      "shards": [
+        "catalog/g-67a198dda7d3/dirs/1-k1gA7anw-lOY-D3AeCc25ux6uNFzTls-0001.json"
+      ]
+    },
+    {
+      "id": "1Bwg8jye8DnK8nXJ5lymWJ3UEF3L9aXTf",
+      "name": "Truyện ngắn",
+      "parent_id": "1iQYiWZfCjKn7VZhJpXM1UB6QJjRz9BTF",
+      "shards": [
+        "catalog/g-67a198dda7d3/dirs/1Bwg8jye8DnK8nXJ5lymWJ3UEF3L9aXTf-0001.json"
+      ]
+    },
+    {
+      "id": "1NsZDzIiRGjlV36APX8DbNrkswjuUEgF2",
+      "name": "Phần 2 (Tập 061 - 120)",
+      "parent_id": "1dinNQ8gKLLDqioJbi5OIrfUEJVkFAQwe",
+      "shards": [
+        "catalog/g-67a198dda7d3/dirs/1NsZDzIiRGjlV36APX8DbNrkswjuUEgF2-0001.json"
+      ]
+    },
+    {
+      "id": "1PLcTM4JI9wq3luQFIC-Y5r521YbfARgG",
+      "name": "Bóng chày",
+      "parent_id": "1iQYiWZfCjKn7VZhJpXM1UB6QJjRz9BTF",
+      "shards": [
+        "catalog/g-67a198dda7d3/dirs/1PLcTM4JI9wq3luQFIC-Y5r521YbfARgG-0001.json"
+      ]
+    },
+    {
+      "id": "1b-wFonMdp9xW904LGGXw-E9xy60qcksW",
+      "name": "Truyện dài",
+      "parent_id": "1iQYiWZfCjKn7VZhJpXM1UB6QJjRz9BTF",
+      "shards": [
+        "catalog/g-67a198dda7d3/dirs/1b-wFonMdp9xW904LGGXw-E9xy60qcksW-0001.json"
+      ]
+    },
+    {
+      "id": "1dgTz0NIGN4rLfFOnyyTzx0ZeY6p6YAL2",
+      "name": "Phần 3 (Tập 121 - 166)",
+      "parent_id": "1dinNQ8gKLLDqioJbi5OIrfUEJVkFAQwe",
+      "shards": [
+        "catalog/g-67a198dda7d3/dirs/1dgTz0NIGN4rLfFOnyyTzx0ZeY6p6YAL2-0001.json"
+      ]
+    },
+    {
+      "id": "1dinNQ8gKLLDqioJbi5OIrfUEJVkFAQwe",
+      "name": "Thần đồng Đất Việt",
+      "parent_id": "1QsmTb4fr8RnF0nqO6PF6122Ywo5UivqU",
+      "shards": [
+        "catalog/g-67a198dda7d3/dirs/1dinNQ8gKLLDqioJbi5OIrfUEJVkFAQwe-0001.json"
+      ]
+    },
+    {
+      "id": "1iQYiWZfCjKn7VZhJpXM1UB6QJjRz9BTF",
+      "name": "Doreamon",
+      "parent_id": "1QsmTb4fr8RnF0nqO6PF6122Ywo5UivqU",
+      "shards": [
+        "catalog/g-67a198dda7d3/dirs/1iQYiWZfCjKn7VZhJpXM1UB6QJjRz9BTF-0001.json"
+      ]
+    }
+  ]
+}
